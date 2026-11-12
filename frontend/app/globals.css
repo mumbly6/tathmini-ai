@@ -1,0 +1,5 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f5f7fb; color: #172033; }
+main { max-width: 720px; margin: 0 auto; padding: 3rem 1rem; }
+textarea { display: block; width: 100%; min-height: 180px; margin: 1.5rem 0; padding: 1rem; }
+button { padding: .75rem 1rem; background: #176b87; color: white; border: 0; border-radius: .4rem; }

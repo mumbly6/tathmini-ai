@@ -1,0 +1,9 @@
+{
+  "name": "Tathmini AI",
+  "short_name": "Tathmini",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#176b87",
+  "icons": []
+}
