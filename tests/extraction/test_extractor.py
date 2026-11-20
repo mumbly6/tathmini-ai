@@ -14,14 +14,14 @@ Use KICD's 4 Mastery Levels for all numeric scores:
 3 = Meeting Expectations (ME)
 4 = Exceeding Expectations (EE)
 
-Use ONLY these exact KICD 7 Core Competencies for 'primary_competency':
-- Communication and Collaboration
-- Critical Thinking and Problem Solving
-- Imagination and Creativity
-- Citizenship
-- Digital Literacy
-- Learning to Learn
-- Self-Efficacy
+Use ONLY these exact KICD 7 Core Competencies for 'primary_competency' (choose based on the definitions):
+- Communication and Collaboration (teamwork, organizing group members, peer explanations, listening)
+- Critical Thinking and Problem Solving (calculations, equations, logic, analyzing experiments)
+- Imagination and Creativity (original ideas, artistic expression, designing solutions)
+- Citizenship (civic responsibility, ethics, environmental care, community values)
+- Digital Literacy (using computers, tablets, software, or digital tools)
+- Learning to Learn (self-reflection, asking questions, independent study habits)
+- Self-Efficacy (confidence, persistence, overcoming frustration, resilience)
 
 Return ONLY a JSON object with these exact keys:
 {
