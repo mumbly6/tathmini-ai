@@ -236,17 +236,28 @@ for i in range(1, TOTAL_ROWS + 1):
     }
 
     if i % 5 != 0:
-        templates_risk = [
-            f"In {grade} {subject} ({res_desc}), {student_name} ({learner_id}) {gap}. Lakini during kazi ya kikundi, the learner {strength}. Competency focus: {comp['en']}.",
-            f"Today's {grade} {subject} lesson in our {resource}-resource {tier} school: {student_name} ({learner_id}) {gap}, though they {strength}. Assessed under {comp['en']}.",
-            f"Observation for {student_name} ({learner_id}, {grade} {subject}, {resource} resource tier): learner {gap}. On the positive side, they {strength}. Tag: {comp['en']}.",
-        ]
-        templates_strong = [
-            f"During {grade} {subject} ({res_desc}), {student_name} ({learner_id}) demonstrated strong {comp['en']} and {strength} vizuri without extra prompting.",
-            f"Great progress in {grade} {subject} at our {resource}-resource {tier} school: {student_name} ({learner_id}) {strength} consistently under {comp['en']}.",
-            f"{student_name} ({learner_id}, {grade} {subject}, {resource} resource level) excelled in {comp['en']} today—learner {strength} throughout the session.",
-        ]
-        prompt = random.choice(templates_risk if at_risk else templates_strong)
+        level_templates = {
+            1: (
+                f"In {grade} {subject} ({res_desc}), {student_name} ({learner_id}) was completely unable to "
+                f"attempt the task even with step-by-step teacher guidance and {gap}. Lakini during "
+                f"kazi ya kikundi, the learner {strength}. Competency focus: {comp['en']}."
+            ),
+            2: (
+                f"Today's {grade} {subject} lesson in our {resource}-resource {tier} school: {student_name} "
+                f"({learner_id}) made partial progress with heavy teacher prompting, though they still "
+                f"{gap}. On the positive side, they {strength}. Assessed under {comp['en']}."
+            ),
+            3: (
+                f"During {grade} {subject} ({res_desc}), {student_name} ({learner_id}) met all lesson "
+                f"objectives independently under {comp['en']} and {strength} vizuri."
+            ),
+            4: (
+                f"Outstanding work in {grade} {subject} at our {resource}-resource {tier} school: "
+                f"{student_name} ({learner_id}) went far beyond expectations in {comp['en']}, mastered "
+                f"extension tasks effortlessly, and {strength} while mentoring peers."
+            ),
+        }
+        prompt = level_templates[mastery]
         completion = json.dumps(record, ensure_ascii=False)
     elif i % 10 == 0:
         prompt = (

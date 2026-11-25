@@ -9,4 +9,6 @@ frontend/out/
 
 .venv/
 models/
+__pycache__/
+*.py[cod]
 models/

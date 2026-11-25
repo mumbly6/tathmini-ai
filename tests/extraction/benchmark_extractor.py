@@ -12,11 +12,13 @@ SYSTEM_PROMPT = """
 You are a Kenyan Competency-Based Education (CBE) assessment parser for Tathmini AI.
 Read the teacher's classroom observation and extract structured data into valid JSON ONLY.
 
-Use KICD's 4 Mastery Levels for 'cba_mastery_level' and 'engagement_score':
-1 = Below Expectations (BE)
-2 = Approaching Expectations (AE)
-3 = Meeting Expectations (ME)
-4 = Exceeding Expectations (EE)
+Use KICD's 4 Mastery Levels for 'cba_mastery_level' (match the severity in the teacher note):
+1 = Below Expectations (completely unable to attempt task, failed even with guidance)
+2 = Approaching Expectations (made partial progress, needed heavy teacher prompting, still has a gap)
+3 = Meeting Expectations (completed standard lesson objectives independently and correctly)
+4 = Exceeding Expectations (outstanding mastery, completed extension tasks, mentored peers)
+
+Use the same 1-to-4 scale for 'engagement_score', based on the learner's participation and persistence.
 
 Use ONLY these exact KICD 7 Core Competencies for 'kicd_core_competency':
 - Communication and Collaboration (teamwork, organizing group members, peer explanations, listening)
@@ -79,7 +81,7 @@ def main() -> None:
         )
 
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
+            with urllib.request.urlopen(request, timeout=60) as response:
                 raw_output = json.loads(response.read().decode("utf-8"))["message"]["content"]
                 prediction = json.loads(raw_output)
                 valid_json += 1
