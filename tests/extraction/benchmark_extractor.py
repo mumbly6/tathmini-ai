@@ -1,133 +1,256 @@
+"""Stratified local-Ollama extraction audit over synthetic development data.
+
+Passing this audit is a software smoke test only, not evidence of field accuracy.
+"""
+
 import json
+import sys
+import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
+import numpy as np
 import pandas as pd
+from sklearn.metrics import cohen_kappa_score, f1_score, mean_absolute_error
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from contracts.tathmini_contract import (  # noqa: E402
+    EXTRACTION_JSON_SCHEMA,
+    KICD_COMPETENCIES,
+    validate_and_sanitize_extraction,
+)
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
-DATASET_PATH = "tathmini_llm_dataset_3000.csv"
-SAMPLE_SIZE = 50
+DATASET_PATH = ROOT / "tathmini_llm_dataset_3000.csv"
+SAMPLES_PER_COMPETENCY_MASTERY = 5
 
 SYSTEM_PROMPT = """
-You are a Kenyan Competency-Based Education (CBE) assessment parser for Tathmini AI.
-Read the teacher's classroom observation and extract structured data into valid JSON ONLY.
+You extract a learner assessment from one teacher observation. Return only the
+requested JSON object; do not infer facts that are not stated.
 
-Use KICD's 4 Mastery Levels for 'cba_mastery_level' (match the severity in the teacher note):
-1 = Below Expectations (completely unable to attempt task, failed even with guidance)
-2 = Approaching Expectations (made partial progress, needed heavy teacher prompting, still has a gap)
-3 = Meeting Expectations (completed standard lesson objectives independently and correctly)
-4 = Exceeding Expectations (outstanding mastery, completed extension tasks, mentored peers)
+Mastery level is evidence about the assessed learning objective:
+1 (Below Expectations): could not begin or continue the core task even with
+step-by-step guidance.
+2 (Approaching Expectations): partial progress, frequent prompting, or an
+unfinished objective.
+3 (Meeting Expectations): lesson objectives completed independently and
+correctly.
+4 (Exceeding Expectations): standard objectives plus independent extension
+work and peer mentoring. Do not assign 4 for confidence or participation alone.
 
-Use the same 1-to-4 scale for 'engagement_score', based on the learner's participation and persistence.
+Rubric calibration examples:
+- "could not start the core task despite step-by-step help" => 1.
+- "made partial progress but needed frequent prompts" => 2.
+- "completed objectives independently and checked the work" => 3.
+- "completed extension challenges and mentored classmates" => 4.
 
-Use ONLY these exact KICD 7 Core Competencies for 'kicd_core_competency':
-- Communication and Collaboration (teamwork, organizing group members, peer explanations, listening)
-- Critical Thinking and Problem Solving (calculations, equations, logic, analyzing experiments)
-- Imagination and Creativity (original ideas, artistic expression, designing solutions)
-- Citizenship (civic responsibility, ethics, environmental care, community values)
-- Digital Literacy (using computers, tablets, software, or digital tools)
-- Learning to Learn (self-reflection, asking questions, independent study habits)
-- Self-Efficacy (confidence, persistence, overcoming frustration, resilience)
+Choose exactly one primary competency based on the demonstrated behavior:
+- Communication and Collaboration: listening, explaining, sharing, teamwork.
+- Critical Thinking and Problem Solving: reasoning, calculations, evidence.
+- Imagination and Creativity: original design, expression, novel solutions.
+- Citizenship: civic responsibility, ethics, community or environmental care.
+- Digital Literacy: competent use of digital devices, software, or tools.
+- Learning to Learn: reflection, study planning, using feedback independently.
+- Self-Efficacy: confidence, persistence, resilience after setbacks.
+Self-efficacy is confidence/resilience; learning to learn is study/reflection
+behavior. Do not confuse these. Ignore unrelated behaviors when choosing the
+primary competency.
 
-Return ONLY a JSON object with these exact keys:
-{
-  "national_learner_id": "string",
-  "student_name": "string",
-  "grade": "string",
-  "school_tier": "Primary | Junior Secondary | Senior Secondary",
-  "resource_level": "Low | Medium | High",
-  "learning_area": "string",
-  "kicd_core_competency": "string",
-  "cba_mastery_level": integer (1 to 4),
-  "engagement_score": integer (1 to 4),
-  "identified_gap": "string",
-  "observed_strength": "string"
-}
+Engagement is separate from mastery: 1=withdrawn, 2=participates with prompting,
+3=active participation, 4=initiative/leadership. Output integer scores 1-4.
 """
 
 
-def main() -> None:
-    df = pd.read_csv(DATASET_PATH)
-    task_a = df[df["completion"].str.strip().str.startswith("{")].sample(
-        n=SAMPLE_SIZE, random_state=42
+def build_sample(frame: pd.DataFrame) -> pd.DataFrame:
+    examples = frame[frame["completion"].str.strip().str.startswith("{")].copy()
+    examples["truth"] = examples["completion"].map(json.loads)
+    examples["competency"] = examples["truth"].map(
+        lambda value: value["kicd_core_competency"]
     )
+    examples["mastery"] = examples["truth"].map(
+        lambda value: int(value["cba_mastery_level"])
+    )
+    groups = []
+    for (competency, mastery), group in examples.groupby(["competency", "mastery"]):
+        if len(group) < SAMPLES_PER_COMPETENCY_MASTERY:
+            raise ValueError(
+                f"Insufficient examples for {competency}, mastery {mastery}: {len(group)}"
+            )
+        groups.append(
+            group.sample(n=SAMPLES_PER_COMPETENCY_MASTERY, random_state=42)
+        )
+    return pd.concat(groups).sample(frac=1, random_state=42).reset_index(drop=True)
 
-    valid_json = 0
-    comp_matches = 0
-    mastery_matches = 0
-    errors = []
+
+def percent(numerator: int, denominator: int) -> float:
+    return numerator / denominator * 100 if denominator else 0.0
+
+
+def main() -> int:
+    frame = pd.read_csv(DATASET_PATH)
+    sample = build_sample(frame)
+    total = len(sample)
+    syntax_valid = 0
+    schema_valid = 0
+    comp_truth: list[str] = []
+    comp_pred: list[str] = []
+    mastery_truth: list[int] = []
+    mastery_pred: list[int] = []
+    subgroups: list[dict] = []
+    latencies_ms: list[float] = []
+    failures: list[str] = []
 
     print(
-        f"Benchmarking llama3.2:1b on {len(task_a)} classroom observations...\n"
+        f"Auditing {total} synthetic rows across competency x mastery strata "
+        f"with Ollama JSON Schema enforcement.\n"
     )
-
-    for idx, row in task_a.iterrows():
-        ground_truth = json.loads(row["completion"])
-        payload = {
+    for index, row in sample.iterrows():
+        truth = row["truth"]
+        request_data = {
             "model": "llama3.2:1b",
             "messages": [
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": row["prompt"]},
             ],
-            "format": "json",
+            "format": EXTRACTION_JSON_SCHEMA,
             "stream": False,
-            "options": {"temperature": 0.1},
+            "options": {"temperature": 0.0, "seed": 42},
         }
-
         request = urllib.request.Request(
             OLLAMA_URL,
-            data=json.dumps(payload).encode("utf-8"),
+            data=json.dumps(request_data).encode("utf-8"),
             headers={"Content-Type": "application/json"},
         )
-
         try:
-            with urllib.request.urlopen(request, timeout=60) as response:
-                raw_output = json.loads(response.read().decode("utf-8"))["message"]["content"]
-                prediction = json.loads(raw_output)
-                valid_json += 1
+            request_started = time.perf_counter()
+            with urllib.request.urlopen(request, timeout=120) as response:
+                body = json.loads(response.read().decode("utf-8"))
+            latencies_ms.append((time.perf_counter() - request_started) * 1000)
+            raw_output = body["message"]["content"]
+            prediction = json.loads(raw_output)
+            syntax_valid += 1
+            valid, prediction, reason = validate_and_sanitize_extraction(prediction)
+            if not valid:
+                failures.append(f"{truth['national_learner_id']} schema error: {reason}")
+                continue
+            schema_valid += 1
+            comp_truth.append(truth["kicd_core_competency"])
+            comp_pred.append(prediction["kicd_core_competency"])
+            mastery_truth.append(int(truth["cba_mastery_level"]))
+            mastery_pred.append(int(prediction["cba_mastery_level"]))
+            subgroups.append({
+                "resource": row["resource_level"],
+                "swahili": int(row["has_swahili"]),
+                "comp_correct": int(
+                    truth["kicd_core_competency"]
+                    == prediction["kicd_core_competency"]
+                ),
+                "mastery_correct": int(
+                    int(truth["cba_mastery_level"])
+                    == int(prediction["cba_mastery_level"])
+                ),
+            })
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
+            failures.append(f"sample {index} request/response error: {exc}")
 
-                if (
-                    prediction.get("kicd_core_competency")
-                    == ground_truth["kicd_core_competency"]
-                ):
-                    comp_matches += 1
-                else:
-                    errors.append(
-                        f"ID {ground_truth['national_learner_id']}: expected "
-                        f"'{ground_truth['kicd_core_competency']}', got "
-                        f"'{prediction.get('kicd_core_competency')}'"
-                    )
+    comp_accuracy = float(np.mean(np.array(comp_truth) == np.array(comp_pred))) if comp_truth else 0.0
+    comp_macro_f1 = (
+        f1_score(
+            comp_truth,
+            comp_pred,
+            labels=KICD_COMPETENCIES,
+            average="macro",
+            zero_division=0,
+        )
+        if comp_truth else 0.0
+    )
+    mastery_exact = float(np.mean(np.array(mastery_truth) == np.array(mastery_pred))) if mastery_truth else 0.0
+    mastery_within_one = (
+        float(np.mean(np.abs(np.array(mastery_truth) - np.array(mastery_pred)) <= 1))
+        if mastery_truth else 0.0
+    )
+    mastery_qwk = (
+        cohen_kappa_score(mastery_truth, mastery_pred, weights="quadratic")
+        if len(set(mastery_truth)) > 1 and len(set(mastery_pred)) > 1 else 0.0
+    )
+    mastery_mae = (
+        mean_absolute_error(mastery_truth, mastery_pred) if mastery_truth else float("inf")
+    )
+    audit = pd.DataFrame(subgroups)
 
-                if (
-                    int(prediction.get("cba_mastery_level", -1))
-                    == int(ground_truth["cba_mastery_level"])
-                ):
-                    mastery_matches += 1
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as error:
-            errors.append(f"Row {idx} failed: {error}")
-        except Exception as error:
-            errors.append(f"Row {idx} failed: {error}")
+    def subgroup_accuracy(mask: pd.Series, column: str) -> float:
+        selected = audit.loc[mask, column]
+        return float(selected.mean() * 100) if len(selected) else 0.0
 
-    sample_size = len(task_a)
-    print("--- EXTRACTION BENCHMARK RESULTS ---")
+    low_comp = subgroup_accuracy(audit["resource"] == "Low", "comp_correct") if len(audit) else 0.0
+    high_comp = subgroup_accuracy(audit["resource"] == "High", "comp_correct") if len(audit) else 0.0
+    low_mastery = subgroup_accuracy(audit["resource"] == "Low", "mastery_correct") if len(audit) else 0.0
+    high_mastery = subgroup_accuracy(audit["resource"] == "High", "mastery_correct") if len(audit) else 0.0
+    swahili_comp = subgroup_accuracy(audit["swahili"] == 1, "comp_correct") if len(audit) else 0.0
+    english_comp = subgroup_accuracy(audit["swahili"] == 0, "comp_correct") if len(audit) else 0.0
+    swahili_mastery = subgroup_accuracy(audit["swahili"] == 1, "mastery_correct") if len(audit) else 0.0
+    english_mastery = subgroup_accuracy(audit["swahili"] == 0, "mastery_correct") if len(audit) else 0.0
+    resource_gap = max(abs(low_comp - high_comp), abs(low_mastery - high_mastery))
+    language_gap = max(abs(swahili_comp - english_comp), abs(swahili_mastery - english_mastery))
+    latency_p99 = float(np.percentile(latencies_ms, 99)) if latencies_ms else float("inf")
+
+    confusion = pd.crosstab(
+        pd.Series(mastery_truth, name="actual"),
+        pd.Series(mastery_pred, name="predicted"),
+        rownames=["actual"],
+        colnames=["predicted"],
+        dropna=False,
+    ).reindex(index=[1, 2, 3, 4], columns=[1, 2, 3, 4], fill_value=0)
+
+    gates = [
+        ("JSON syntax", syntax_valid == total),
+        ("strict schema", schema_valid == total),
+        ("competency accuracy", comp_accuracy >= 0.95),
+        ("competency macro-F1", comp_macro_f1 >= 0.94),
+        ("mastery exact accuracy", mastery_exact >= 0.90),
+        ("mastery within-one", mastery_within_one >= 0.99),
+        ("mastery QWK", mastery_qwk >= 0.92),
+        ("mastery MAE", mastery_mae <= 0.12),
+        ("resource competency gap", resource_gap <= 5.0),
+        ("resource/language subgroup sample size", len(audit) == total),
+        ("Swahili/English subgroup gap", language_gap <= 5.0),
+        ("request p99 latency <= 60s", latency_p99 <= 60000),
+    ]
+
+    print("--- SYNTHETIC DEVELOPMENT AUDIT (NOT FIELD VALIDATION) ---")
+    print(f"JSON syntax:              {syntax_valid}/{total} ({percent(syntax_valid,total):.1f}%)")
+    print(f"Strict schema:            {schema_valid}/{total} ({percent(schema_valid,total):.1f}%)")
+    print(f"Competency accuracy/F1:   {comp_accuracy*100:.1f}% / {comp_macro_f1:.3f}")
     print(
-        f"Valid JSON Rate:       {valid_json}/{sample_size} "
-        f"({valid_json/sample_size*100:.1f}%)"
+        f"Mastery exact/within-1:   {mastery_exact*100:.1f}% / "
+        f"{mastery_within_one*100:.1f}%"
+    )
+    print(f"Mastery QWK/MAE:          {mastery_qwk:.3f} / {mastery_mae:.3f}")
+    print(f"Mastery confusion matrix:\n{confusion.to_string()}")
+    print(
+        f"Subgroups competency: Low={low_comp:.1f}% High={high_comp:.1f}% "
+        f"Swahili={swahili_comp:.1f}%"
     )
     print(
-        f"Competency Accuracy:   {comp_matches}/{sample_size} "
-        f"({comp_matches/sample_size*100:.1f}%)"
+        f"Subgroups mastery:    Low={low_mastery:.1f}% High={high_mastery:.1f}% "
+        f"Swahili={swahili_mastery:.1f}% max resource gap={resource_gap:.1f}%"
     )
     print(
-        f"Mastery Level Accuracy:{mastery_matches}/{sample_size} "
-        f"({mastery_matches/sample_size*100:.1f}%)"
+        f"Language gap: competency={abs(swahili_comp-english_comp):.1f}% "
+        f"mastery={abs(swahili_mastery-english_mastery):.1f}% "
+        f"maximum={language_gap:.1f}% (threshold 5.0%)"
     )
-
-    if errors:
-        print("\nSample Mismatches (first 5):")
-        for error in errors[:5]:
-            print(" -", error)
+    print(f"Request latency p99: {latency_p99:.0f} ms")
+    for name, passed in gates:
+        print(f"[{'PASS' if passed else 'FAIL'}] {name}")
+    if failures:
+        print("\nFailures (first 10):")
+        for failure in failures[:10]:
+            print(f"- {failure}")
+    return 0 if all(passed for _, passed in gates) else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

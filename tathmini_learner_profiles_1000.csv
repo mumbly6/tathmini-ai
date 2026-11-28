@@ -1,0 +1,1001 @@
+national_learner_id,grade_num,resource_level,score_communication,score_critical_thinking,score_creativity,score_citizenship,score_digital_literacy,score_learning_to_learn,score_self_efficacy,attendance_rate,resource_normalized_index,true_archetype,senior_pathway_fit
+KE-P0001,8,Medium,3.15,3.24,2.6,2.89,3.7,3.55,3.38,0.93,3.216,STEM Analytical Cohort,STEM
+KE-P0002,8,High,3.69,2.68,2.72,4.0,2.51,3.45,3.61,0.88,3.075,Social and Civic Leaders,Social Sciences
+KE-P0003,11,Low,3.49,2.48,4.0,3.06,2.62,3.16,3.66,0.96,3.371,Creative and Applied Makers,Arts and Sports Science
+KE-P0004,7,High,1.89,1.65,1.46,2.63,1.08,1.88,1.63,0.7,1.658,Intensive Multi-Area Support,Social Sciences
+KE-P0005,11,High,2.76,3.78,3.09,2.69,3.62,2.8,3.72,0.88,3.048,STEM Analytical Cohort,STEM
+KE-P0006,8,High,3.9,2.77,2.87,4.0,3.2,3.28,3.8,0.93,3.233,Social and Civic Leaders,Social Sciences
+KE-P0007,8,Low,3.61,2.56,4.0,3.33,3.12,2.8,3.45,0.91,3.431,Creative and Applied Makers,Arts and Sports Science
+KE-P0008,7,Low,1.19,1.98,1.8,1.99,1.33,1.2,1.32,0.77,1.621,Intensive Multi-Area Support,STEM
+KE-P0009,7,Low,3.0,3.85,2.8,2.8,3.85,3.94,3.41,0.97,3.548,STEM Analytical Cohort,STEM
+KE-P0010,8,Low,3.89,2.35,2.59,3.94,2.7,3.33,4.0,0.95,3.42,Social and Civic Leaders,Social Sciences
+KE-P0011,7,Low,3.68,2.73,3.66,2.98,2.56,3.47,3.74,0.93,3.423,Creative and Applied Makers,Arts and Sports Science
+KE-P0012,7,Low,1.97,1.0,1.98,1.51,1.5,1.51,1.7,0.77,1.675,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0013,11,High,3.2,3.62,2.91,2.95,3.21,3.22,3.16,0.99,3.022,STEM Analytical Cohort,STEM
+KE-P0014,10,Medium,3.94,2.45,2.86,4.0,2.73,3.1,3.75,0.95,3.261,Social and Civic Leaders,Social Sciences
+KE-P0015,10,Medium,3.16,2.85,3.8,3.22,2.85,3.14,3.27,0.86,3.184,Creative and Applied Makers,Arts and Sports Science
+KE-P0016,7,Low,1.88,1.48,1.89,1.81,1.77,1.42,1.46,0.8,1.757,Intensive Multi-Area Support,Social Sciences
+KE-P0017,11,Low,3.15,3.64,3.29,2.99,3.39,3.61,3.09,0.95,3.474,STEM Analytical Cohort,STEM
+KE-P0018,11,High,3.79,2.82,2.63,4.0,2.35,2.87,3.71,0.99,3.009,Social and Civic Leaders,Social Sciences
+KE-P0019,11,High,3.19,2.91,4.0,3.24,2.71,2.67,2.84,0.89,2.926,Creative and Applied Makers,Arts and Sports Science
+KE-P0020,10,High,1.95,1.16,2.01,1.61,1.53,1.81,1.3,0.77,1.543,Intensive Multi-Area Support,Social Sciences
+KE-P0021,10,High,2.68,4.0,2.77,2.92,4.0,3.7,2.99,0.93,3.13,STEM Analytical Cohort,STEM
+KE-P0022,7,Low,3.78,2.82,3.66,3.91,2.09,3.04,3.02,0.89,3.348,Social and Civic Leaders,Social Sciences
+KE-P0023,7,High,2.7,2.44,3.44,3.12,2.8,3.09,3.47,0.83,2.858,Creative and Applied Makers,Arts and Sports Science
+KE-P0024,8,Medium,1.75,2.08,1.92,1.77,1.07,1.33,1.64,0.81,1.651,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0025,10,Medium,2.88,4.0,2.91,3.05,3.5,3.55,2.95,0.93,3.263,STEM Analytical Cohort,STEM
+KE-P0026,9,Low,3.9,3.3,2.51,3.94,3.14,3.43,3.85,0.94,3.611,Social and Civic Leaders,Social Sciences
+KE-P0027,12,Low,3.69,2.37,3.48,3.0,2.15,3.37,3.87,0.88,3.29,Creative and Applied Makers,Arts and Sports Science
+KE-P0028,11,Low,1.49,1.48,1.82,1.94,1.67,1.55,1.78,0.78,1.76,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0029,9,Medium,2.62,4.0,2.29,2.87,3.99,3.28,3.29,0.96,3.191,STEM Analytical Cohort,STEM
+KE-P0030,8,High,3.54,2.78,2.85,3.63,3.39,2.97,3.9,0.89,3.13,Social and Civic Leaders,Social Sciences
+KE-P0031,7,High,2.97,2.73,4.0,3.28,3.27,3.88,3.58,0.87,3.218,Creative and Applied Makers,Arts and Sports Science
+KE-P0032,11,High,1.74,1.42,2.08,1.51,2.21,1.86,1.0,0.72,1.604,Intensive Multi-Area Support,STEM
+KE-P0033,10,Low,3.04,4.0,2.32,3.11,3.12,3.47,3.53,0.9,3.389,STEM Analytical Cohort,STEM
+KE-P0034,10,Medium,3.35,2.84,2.72,3.99,2.43,2.97,2.99,0.92,3.041,Social and Civic Leaders,Social Sciences
+KE-P0035,12,High,3.25,2.34,3.96,3.31,2.74,3.08,3.58,0.84,3.021,Creative and Applied Makers,Arts and Sports Science
+KE-P0036,8,Low,2.22,1.36,2.0,2.13,1.46,1.78,1.57,0.69,1.878,Intensive Multi-Area Support,Social Sciences
+KE-P0037,9,Medium,2.7,3.62,2.56,2.51,4.0,3.98,3.49,0.99,3.266,STEM Analytical Cohort,STEM
+KE-P0038,11,Medium,3.7,2.61,2.67,3.99,2.77,3.18,3.99,0.93,3.273,Social and Civic Leaders,Social Sciences
+KE-P0039,12,Medium,3.05,2.5,4.0,3.31,2.97,3.57,3.99,0.92,3.341,Creative and Applied Makers,Arts and Sports Science
+KE-P0040,7,Low,1.35,1.11,1.68,2.13,2.05,1.73,1.85,0.75,1.785,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0041,8,Low,2.99,4.0,2.11,2.78,3.98,3.58,2.84,0.81,3.342,STEM Analytical Cohort,STEM
+KE-P0042,7,High,3.69,2.78,2.63,3.84,2.85,3.4,2.89,0.84,2.997,Social and Civic Leaders,Social Sciences
+KE-P0043,10,Medium,3.21,2.87,4.0,3.14,2.68,2.9,3.28,0.94,3.154,Creative and Applied Makers,Arts and Sports Science
+KE-P0044,7,Low,1.32,1.76,1.86,1.89,1.3,1.19,1.31,0.74,1.595,Intensive Multi-Area Support,Social Sciences
+KE-P0045,9,Medium,2.09,3.74,2.98,3.07,3.55,3.51,3.03,0.94,3.139,STEM Analytical Cohort,STEM
+KE-P0046,12,Medium,4.0,3.09,3.06,3.65,2.92,2.69,3.52,0.94,3.276,Social and Civic Leaders,Social Sciences
+KE-P0047,10,High,3.52,2.9,3.99,2.94,2.96,2.71,3.25,0.9,3.022,Creative and Applied Makers,Arts and Sports Science
+KE-P0048,7,Medium,1.65,1.0,1.94,2.13,1.48,2.31,1.3,0.74,1.687,Intensive Multi-Area Support,Social Sciences
+KE-P0049,7,Medium,2.68,3.78,2.6,2.48,3.54,3.47,3.57,1.0,3.16,STEM Analytical Cohort,STEM
+KE-P0050,7,High,4.0,2.57,2.69,3.75,3.24,3.15,3.2,0.88,3.067,Social and Civic Leaders,Social Sciences
+KE-P0051,10,Medium,3.53,2.91,3.84,3.21,2.12,3.03,3.76,0.86,3.2,Creative and Applied Makers,Arts and Sports Science
+KE-P0052,10,High,1.35,1.0,2.28,1.68,1.57,1.78,1.95,0.75,1.576,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0053,9,Medium,2.64,3.85,3.09,2.85,3.41,3.04,2.83,0.97,3.101,STEM Analytical Cohort,STEM
+KE-P0054,7,Low,3.7,2.62,2.69,3.83,2.63,3.12,4.0,0.99,3.389,Social and Civic Leaders,Social Sciences
+KE-P0055,12,Low,2.82,2.8,3.67,2.93,2.89,2.94,3.57,0.93,3.243,Creative and Applied Makers,Arts and Sports Science
+KE-P0056,9,Medium,1.69,1.31,1.61,1.47,1.24,2.19,1.26,0.7,1.539,Intensive Multi-Area Support,Social Sciences
+KE-P0057,7,Medium,2.9,3.77,2.64,3.32,3.86,3.34,3.07,0.9,3.271,STEM Analytical Cohort,STEM
+KE-P0058,7,High,4.0,2.71,2.36,3.79,2.24,3.86,3.31,0.9,3.022,Social and Civic Leaders,Social Sciences
+KE-P0059,8,High,3.38,2.61,3.81,3.13,3.26,3.23,3.94,0.85,3.17,Creative and Applied Makers,Arts and Sports Science
+KE-P0060,7,Medium,1.7,1.55,1.91,2.31,1.43,1.48,1.66,0.67,1.72,Intensive Multi-Area Support,Social Sciences
+KE-P0061,11,Medium,2.73,3.76,2.42,3.22,3.38,3.46,3.29,1.0,3.18,STEM Analytical Cohort,STEM
+KE-P0062,7,Medium,3.8,3.08,3.11,3.84,2.37,2.77,3.63,0.88,3.229,Social and Civic Leaders,Social Sciences
+KE-P0063,11,Medium,3.58,2.92,3.84,2.65,2.95,2.69,3.27,0.85,3.129,Creative and Applied Makers,Arts and Sports Science
+KE-P0064,9,High,1.56,1.85,1.8,1.77,1.04,1.77,1.27,0.77,1.501,Intensive Multi-Area Support,Social Sciences
+KE-P0065,10,High,2.69,4.0,2.65,2.88,3.85,4.0,3.47,0.93,3.195,STEM Analytical Cohort,STEM
+KE-P0066,11,Low,3.8,2.64,2.62,3.63,2.47,3.4,3.28,0.98,3.276,Social and Civic Leaders,Social Sciences
+KE-P0067,7,High,3.53,2.71,3.9,2.83,2.88,3.33,3.29,0.82,3.049,Creative and Applied Makers,Arts and Sports Science
+KE-P0068,11,Medium,1.81,1.6,1.46,1.68,1.24,1.38,1.4,0.75,1.51,Intensive Multi-Area Support,Social Sciences
+KE-P0069,10,Low,2.6,3.57,2.63,2.95,3.61,3.85,3.35,0.85,3.384,STEM Analytical Cohort,STEM
+KE-P0070,11,Medium,3.96,2.98,2.77,3.35,2.7,3.2,3.26,0.84,3.174,Social and Civic Leaders,Social Sciences
+KE-P0071,9,Low,3.27,2.63,3.77,2.97,2.47,2.87,3.66,0.88,3.246,Creative and Applied Makers,Arts and Sports Science
+KE-P0072,8,High,1.1,1.36,1.48,1.98,1.6,1.1,1.73,0.7,1.405,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0073,11,Medium,3.27,3.79,2.33,2.56,3.8,3.38,3.17,1.0,3.186,STEM Analytical Cohort,STEM
+KE-P0074,11,High,3.59,2.82,3.33,3.88,2.22,3.35,3.25,0.98,3.045,Social and Civic Leaders,Social Sciences
+KE-P0075,11,High,3.05,3.59,4.0,2.76,2.81,3.23,3.74,0.92,3.146,Creative and Applied Makers,Arts and Sports Science
+KE-P0076,8,Medium,1.98,1.46,1.69,1.8,1.76,1.71,1.59,0.8,1.713,Intensive Multi-Area Support,Social Sciences
+KE-P0077,11,Medium,2.18,3.89,2.77,3.4,3.24,3.97,3.22,0.95,3.239,STEM Analytical Cohort,STEM
+KE-P0078,7,Medium,4.0,2.97,3.02,3.87,2.55,3.19,3.39,0.91,3.284,Social and Civic Leaders,Social Sciences
+KE-P0079,8,High,2.6,2.83,3.86,2.9,2.87,2.57,4.0,0.89,2.935,Creative and Applied Makers,Arts and Sports Science
+KE-P0080,10,High,1.56,1.21,1.81,2.32,1.81,1.86,1.66,0.74,1.66,Intensive Multi-Area Support,Social Sciences
+KE-P0081,11,High,2.36,3.74,2.63,3.21,3.79,3.98,3.56,0.91,3.158,STEM Analytical Cohort,STEM
+KE-P0082,12,High,3.26,3.22,3.31,3.39,3.15,3.31,3.65,0.99,3.161,Social and Civic Leaders,Arts and Sports Science
+KE-P0083,7,High,3.7,2.9,4.0,3.18,2.68,2.98,3.23,0.88,3.077,Creative and Applied Makers,Arts and Sports Science
+KE-P0084,11,Medium,1.49,1.31,1.84,1.8,1.65,1.11,1.47,0.77,1.524,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0085,12,High,2.71,3.75,2.22,3.01,3.89,3.65,3.51,0.94,3.086,STEM Analytical Cohort,STEM
+KE-P0086,10,High,3.94,2.85,3.11,3.33,2.43,3.68,2.86,0.9,3.013,Social and Civic Leaders,Social Sciences
+KE-P0087,7,High,3.65,2.67,3.78,3.04,2.69,3.01,3.29,0.96,3.003,Creative and Applied Makers,Arts and Sports Science
+KE-P0088,7,Medium,2.03,1.46,1.38,1.74,1.44,1.75,1.2,0.72,1.571,Intensive Multi-Area Support,Social Sciences
+KE-P0089,11,Medium,2.95,4.0,2.51,2.5,4.0,3.73,3.12,0.97,3.259,STEM Analytical Cohort,STEM
+KE-P0090,8,Medium,3.76,3.06,2.95,3.83,2.67,2.77,4.0,0.86,3.291,Social and Civic Leaders,Social Sciences
+KE-P0091,10,Medium,2.89,2.64,3.61,2.98,3.01,3.3,3.74,0.88,3.167,Creative and Applied Makers,Arts and Sports Science
+KE-P0092,11,Low,1.61,1.62,1.27,2.07,1.06,2.21,1.38,0.75,1.683,Intensive Multi-Area Support,Social Sciences
+KE-P0093,10,Medium,2.57,3.61,3.38,3.18,3.24,3.95,3.56,0.92,3.356,STEM Analytical Cohort,Arts and Sports Science
+KE-P0094,12,Low,3.89,2.8,3.49,3.56,2.74,3.07,3.17,1.0,3.408,Social and Civic Leaders,Social Sciences
+KE-P0095,8,High,2.95,2.77,3.38,2.88,2.93,2.75,3.68,0.89,2.896,Creative and Applied Makers,Arts and Sports Science
+KE-P0096,7,Low,1.95,1.91,1.62,1.92,1.56,1.79,1.5,0.77,1.838,Intensive Multi-Area Support,Social Sciences
+KE-P0097,8,Low,2.73,3.83,3.09,3.09,3.91,3.72,3.15,0.95,3.528,STEM Analytical Cohort,STEM
+KE-P0098,12,Medium,3.47,3.18,2.07,3.77,3.04,2.79,3.72,0.88,3.149,Social and Civic Leaders,Social Sciences
+KE-P0099,10,Medium,3.19,2.98,3.96,2.39,2.51,3.29,3.63,0.99,3.136,Creative and Applied Makers,Arts and Sports Science
+KE-P0100,11,High,2.1,1.4,2.55,1.91,1.21,1.41,1.0,0.84,1.572,Intensive Multi-Area Support,Social Sciences
+KE-P0101,11,High,3.28,3.5,2.63,2.93,3.41,2.97,3.14,0.91,2.967,STEM Analytical Cohort,STEM
+KE-P0102,10,Low,3.68,2.87,3.33,3.71,2.75,3.42,3.77,0.88,3.53,Social and Civic Leaders,Social Sciences
+KE-P0103,9,Low,3.33,2.86,3.56,3.38,3.23,2.78,3.56,0.93,3.405,Creative and Applied Makers,Arts and Sports Science
+KE-P0104,11,Low,1.44,1.64,1.85,1.46,1.64,1.27,1.78,0.73,1.662,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0105,11,Low,2.75,4.0,2.85,2.58,3.4,3.32,3.32,0.95,3.333,STEM Analytical Cohort,STEM
+KE-P0106,8,Medium,3.55,2.45,2.98,3.75,3.35,3.21,4.0,0.85,3.327,Social and Civic Leaders,Social Sciences
+KE-P0107,10,Low,2.83,2.36,4.0,3.53,2.57,2.86,3.15,0.81,3.195,Creative and Applied Makers,Arts and Sports Science
+KE-P0108,9,Medium,1.82,1.57,1.8,1.48,1.99,1.45,1.66,0.69,1.681,Intensive Multi-Area Support,STEM
+KE-P0109,9,High,2.74,3.89,2.8,2.95,3.85,3.16,3.26,0.94,3.074,STEM Analytical Cohort,STEM
+KE-P0110,10,Low,3.87,2.82,2.52,3.4,2.04,3.45,3.85,0.95,3.292,Social and Civic Leaders,Social Sciences
+KE-P0111,10,Medium,3.39,2.06,3.59,3.05,2.84,2.93,3.61,0.9,3.067,Creative and Applied Makers,Arts and Sports Science
+KE-P0112,12,Medium,1.64,1.31,2.09,1.77,1.1,1.37,1.4,0.81,1.526,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0113,12,Low,2.79,3.74,2.33,3.14,3.5,3.47,3.64,0.96,3.392,STEM Analytical Cohort,STEM
+KE-P0114,8,High,3.31,2.27,2.88,3.44,2.89,3.21,3.65,0.87,2.938,Social and Civic Leaders,Social Sciences
+KE-P0115,9,Medium,3.82,3.55,3.82,3.11,2.83,2.92,3.25,0.85,3.329,Creative and Applied Makers,Arts and Sports Science
+KE-P0116,11,Medium,1.26,1.62,1.64,1.13,1.63,1.59,1.9,0.78,1.539,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0117,7,Low,2.36,3.13,2.48,2.71,3.98,3.5,3.54,0.86,3.255,STEM Analytical Cohort,STEM
+KE-P0118,11,Low,4.0,3.02,2.29,4.0,2.73,3.32,3.34,0.97,3.405,Social and Civic Leaders,Social Sciences
+KE-P0119,12,High,2.94,2.95,4.0,2.71,3.4,3.07,3.7,0.82,3.09,Creative and Applied Makers,Arts and Sports Science
+KE-P0120,8,High,2.24,1.13,2.11,1.6,1.31,1.84,1.81,0.7,1.634,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0121,7,Medium,3.13,4.0,2.42,3.38,3.26,3.31,3.34,0.89,3.263,STEM Analytical Cohort,STEM
+KE-P0122,12,High,3.88,2.87,2.84,4.0,2.63,3.27,3.94,0.95,3.18,Social and Civic Leaders,Social Sciences
+KE-P0123,10,High,3.54,2.36,4.0,2.74,2.42,2.98,3.23,0.94,2.887,Creative and Applied Makers,Arts and Sports Science
+KE-P0124,10,Low,1.84,1.0,1.55,1.46,1.36,1.74,1.43,0.73,1.557,Intensive Multi-Area Support,Social Sciences
+KE-P0125,8,Medium,3.19,3.11,3.07,2.74,3.68,3.34,3.66,0.87,3.256,STEM Analytical Cohort,STEM
+KE-P0126,8,Low,3.8,2.96,2.42,3.52,2.66,2.93,3.36,0.89,3.247,Social and Civic Leaders,Social Sciences
+KE-P0127,10,High,3.49,2.6,4.0,2.7,2.42,3.58,3.3,0.83,2.998,Creative and Applied Makers,Arts and Sports Science
+KE-P0128,11,Medium,1.08,1.82,1.7,1.82,1.45,1.9,1.45,0.88,1.603,Intensive Multi-Area Support,STEM
+KE-P0129,7,High,2.84,4.0,2.94,2.89,3.52,3.6,3.35,0.9,3.14,STEM Analytical Cohort,STEM
+KE-P0130,7,Medium,3.85,3.17,3.52,4.0,3.26,3.01,3.81,0.98,3.517,Social and Civic Leaders,Social Sciences
+KE-P0131,9,High,3.03,2.55,4.0,2.71,2.4,3.46,3.86,0.92,2.987,Creative and Applied Makers,Arts and Sports Science
+KE-P0132,12,High,1.59,1.37,1.88,2.37,1.57,2.25,1.23,0.76,1.664,Intensive Multi-Area Support,Social Sciences
+KE-P0133,9,Medium,2.69,3.47,2.65,3.03,3.86,4.0,3.34,0.99,3.291,STEM Analytical Cohort,STEM
+KE-P0134,7,Low,3.82,3.3,3.62,3.96,2.4,3.04,3.68,0.93,3.573,Social and Civic Leaders,Social Sciences
+KE-P0135,9,High,3.51,2.84,3.9,2.81,2.92,3.56,3.81,0.93,3.169,Creative and Applied Makers,Arts and Sports Science
+KE-P0136,9,High,1.91,1.39,1.65,1.68,1.46,1.47,1.86,0.74,1.55,Intensive Multi-Area Support,Social Sciences
+KE-P0137,10,Medium,2.56,4.0,2.56,2.95,3.84,3.16,3.57,0.96,3.234,STEM Analytical Cohort,STEM
+KE-P0138,9,Low,4.0,2.6,2.93,3.81,2.78,2.76,3.63,0.84,3.377,Social and Civic Leaders,Social Sciences
+KE-P0139,11,Medium,3.41,2.06,3.34,3.25,2.64,2.7,3.88,0.92,3.04,Creative and Applied Makers,Arts and Sports Science
+KE-P0140,7,Low,1.86,1.45,2.6,1.72,2.02,1.58,1.0,0.78,1.835,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0141,8,High,2.89,3.48,2.42,2.89,3.8,2.76,3.52,0.91,2.953,STEM Analytical Cohort,STEM
+KE-P0142,9,Low,3.4,3.08,2.89,4.0,2.83,3.2,3.55,0.93,3.443,Social and Civic Leaders,Social Sciences
+KE-P0143,7,Medium,3.18,2.44,4.0,2.96,2.81,3.33,3.47,0.9,3.17,Creative and Applied Makers,Arts and Sports Science
+KE-P0144,11,High,1.42,1.63,1.9,2.17,1.33,1.46,1.74,0.77,1.581,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0145,12,Low,2.53,4.0,2.19,3.14,3.32,4.0,2.74,0.99,3.288,STEM Analytical Cohort,STEM
+KE-P0146,7,Low,3.78,2.69,2.96,3.99,2.43,2.96,3.79,0.82,3.39,Social and Civic Leaders,Social Sciences
+KE-P0147,10,High,3.12,3.61,3.61,3.34,2.62,3.15,3.7,0.96,3.142,Creative and Applied Makers,Arts and Sports Science
+KE-P0148,12,Low,1.54,2.1,1.62,1.97,1.57,1.26,1.41,0.77,1.72,Intensive Multi-Area Support,STEM
+KE-P0149,10,Medium,2.67,4.0,2.45,3.25,3.96,3.5,2.94,0.89,3.253,STEM Analytical Cohort,STEM
+KE-P0150,7,Medium,3.64,2.26,2.6,3.36,3.1,3.39,3.84,0.94,3.17,Social and Civic Leaders,Social Sciences
+KE-P0151,8,Medium,3.35,3.14,3.72,3.03,3.02,2.6,4.0,0.9,3.266,Creative and Applied Makers,Arts and Sports Science
+KE-P0152,8,Low,1.64,1.88,2.07,1.91,1.54,1.15,1.33,0.79,1.728,Intensive Multi-Area Support,Social Sciences
+KE-P0153,10,Medium,2.93,4.0,2.66,2.48,4.0,3.93,3.47,0.92,3.353,STEM Analytical Cohort,STEM
+KE-P0154,11,Low,4.0,3.83,2.93,3.41,2.52,3.39,3.12,0.92,3.48,Social and Civic Leaders,Social Sciences
+KE-P0155,11,Low,3.41,3.16,4.0,3.26,2.15,3.28,3.71,0.91,3.446,Creative and Applied Makers,Arts and Sports Science
+KE-P0156,9,High,1.08,1.27,1.45,1.3,1.5,1.36,2.29,0.75,1.391,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0157,9,High,3.19,3.33,2.54,2.93,3.43,3.37,3.13,0.92,2.975,STEM Analytical Cohort,STEM
+KE-P0158,7,Low,4.0,2.91,3.04,3.96,2.88,3.18,3.5,0.92,3.521,Social and Civic Leaders,Social Sciences
+KE-P0159,10,Low,3.65,3.04,3.83,3.23,2.74,3.01,3.36,0.89,3.429,Creative and Applied Makers,Arts and Sports Science
+KE-P0160,12,High,2.0,1.53,1.84,1.47,1.41,1.53,1.25,0.76,1.497,Intensive Multi-Area Support,Social Sciences
+KE-P0161,8,High,2.67,3.82,2.74,2.61,3.58,3.52,3.56,0.94,3.054,STEM Analytical Cohort,STEM
+KE-P0162,12,Low,3.6,2.92,3.41,4.0,2.86,3.42,4.0,0.96,3.632,Social and Civic Leaders,Social Sciences
+KE-P0163,12,Medium,3.47,3.02,3.58,2.55,2.85,3.02,3.34,0.94,3.119,Creative and Applied Makers,Arts and Sports Science
+KE-P0164,8,Medium,1.04,1.34,1.65,1.41,1.95,1.19,1.32,0.81,1.414,Intensive Multi-Area Support,STEM
+KE-P0165,8,Low,2.99,3.47,2.9,2.99,4.0,3.62,3.16,0.89,3.47,STEM Analytical Cohort,STEM
+KE-P0166,7,Medium,3.58,2.55,3.31,3.81,2.87,3.65,2.89,0.97,3.237,Social and Civic Leaders,Social Sciences
+KE-P0167,11,Medium,3.32,2.83,3.65,2.77,2.95,3.72,3.8,0.96,3.291,Creative and Applied Makers,Arts and Sports Science
+KE-P0168,7,Medium,1.54,1.32,1.57,1.75,1.0,1.38,1.33,0.75,1.413,Intensive Multi-Area Support,Social Sciences
+KE-P0169,7,Medium,2.84,3.91,2.7,2.73,3.11,3.33,2.91,0.95,3.076,STEM Analytical Cohort,STEM
+KE-P0170,9,Low,4.0,3.08,3.13,3.76,2.54,2.98,3.15,0.96,3.396,Social and Civic Leaders,Social Sciences
+KE-P0171,12,High,3.25,2.33,3.65,2.74,2.81,3.32,3.4,0.79,2.918,Creative and Applied Makers,Arts and Sports Science
+KE-P0172,7,High,1.54,1.45,1.73,1.71,1.57,1.62,1.49,0.78,1.508,Intensive Multi-Area Support,Social Sciences
+KE-P0173,7,Low,2.67,3.65,3.11,3.07,3.95,3.87,3.36,0.98,3.552,STEM Analytical Cohort,STEM
+KE-P0174,9,High,3.33,2.86,2.85,4.0,2.98,3.01,3.71,0.92,3.086,Social and Civic Leaders,Social Sciences
+KE-P0175,11,Low,3.44,2.39,4.0,2.93,2.88,2.78,3.32,0.96,3.261,Creative and Applied Makers,Arts and Sports Science
+KE-P0176,10,Low,1.28,1.21,1.78,1.67,1.23,1.63,1.05,0.71,1.478,Intensive Multi-Area Support,Social Sciences
+KE-P0177,12,Low,3.42,3.94,2.48,3.03,3.87,3.8,3.16,0.98,3.555,STEM Analytical Cohort,STEM
+KE-P0178,9,Low,3.19,2.48,2.95,3.9,2.43,3.28,3.41,0.9,3.246,Social and Civic Leaders,Social Sciences
+KE-P0179,10,Low,3.61,2.97,3.6,2.68,2.68,2.99,3.3,0.95,3.275,Creative and Applied Makers,Arts and Sports Science
+KE-P0180,12,Low,1.7,1.62,1.42,2.25,1.0,1.85,1.78,0.74,1.743,Intensive Multi-Area Support,Social Sciences
+KE-P0181,12,Low,3.18,3.78,2.72,3.0,4.0,3.9,3.41,0.88,3.599,STEM Analytical Cohort,STEM
+KE-P0182,8,Medium,3.84,2.56,3.15,3.84,2.36,3.22,3.35,0.92,3.189,Social and Civic Leaders,Social Sciences
+KE-P0183,7,Medium,3.04,2.71,4.0,2.98,2.68,3.06,3.71,0.84,3.169,Creative and Applied Makers,Arts and Sports Science
+KE-P0184,8,High,1.68,1.9,1.97,1.92,1.69,1.74,1.73,0.66,1.714,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0185,7,Low,2.33,4.0,2.25,3.02,3.59,3.2,3.3,0.94,3.254,STEM Analytical Cohort,STEM
+KE-P0186,10,Low,4.0,2.61,3.33,3.91,2.5,3.44,3.77,0.91,3.534,Social and Civic Leaders,Social Sciences
+KE-P0187,10,Low,3.38,2.52,3.65,3.23,2.73,2.98,3.58,0.91,3.311,Creative and Applied Makers,Arts and Sports Science
+KE-P0188,9,High,1.17,1.89,1.84,1.84,1.63,1.67,1.73,0.79,1.597,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0189,7,High,3.02,4.0,2.97,2.85,3.36,4.0,3.13,0.91,3.166,STEM Analytical Cohort,STEM
+KE-P0190,10,Low,3.28,2.9,2.94,3.35,2.84,3.05,4.0,0.88,3.354,Social and Civic Leaders,Arts and Sports Science
+KE-P0191,12,Medium,3.17,2.44,4.0,2.89,2.58,3.21,3.09,0.93,3.054,Creative and Applied Makers,Arts and Sports Science
+KE-P0192,7,High,2.13,1.67,1.99,2.16,2.01,1.96,1.63,0.81,1.839,Intensive Multi-Area Support,Social Sciences
+KE-P0193,11,High,2.53,4.0,2.4,2.79,2.78,3.62,3.01,0.99,2.868,STEM Analytical Cohort,STEM
+KE-P0194,11,Medium,3.92,3.14,2.57,4.0,3.33,3.43,3.84,0.92,3.461,Social and Civic Leaders,Social Sciences
+KE-P0195,9,High,3.14,2.93,3.45,2.87,2.27,2.79,3.69,0.93,2.869,Creative and Applied Makers,Arts and Sports Science
+KE-P0196,9,High,1.62,1.55,1.23,1.79,1.3,1.4,1.68,0.72,1.434,Intensive Multi-Area Support,Social Sciences
+KE-P0197,12,Low,2.62,3.17,2.61,2.57,3.72,3.21,3.23,0.92,3.17,STEM Analytical Cohort,STEM
+KE-P0198,11,Low,4.0,2.95,2.35,3.42,2.72,2.92,2.71,0.98,3.161,Social and Civic Leaders,Social Sciences
+KE-P0199,10,High,3.52,2.86,3.72,3.13,2.59,3.06,3.22,0.98,2.999,Creative and Applied Makers,Arts and Sports Science
+KE-P0200,11,Medium,1.13,1.87,1.81,1.75,1.55,1.82,1.91,0.78,1.691,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0201,11,High,2.53,3.82,3.25,3.3,3.97,3.74,3.41,0.99,3.26,STEM Analytical Cohort,STEM
+KE-P0202,10,Low,3.66,2.39,2.92,3.55,2.38,2.98,4.0,0.92,3.282,Social and Civic Leaders,Social Sciences
+KE-P0203,8,Medium,3.41,2.33,3.35,2.75,3.23,3.1,3.68,0.94,3.121,Creative and Applied Makers,Arts and Sports Science
+KE-P0204,9,High,1.42,1.92,1.61,2.32,1.63,1.06,1.28,0.67,1.525,Intensive Multi-Area Support,Social Sciences
+KE-P0205,10,Medium,3.15,3.79,2.03,3.01,3.54,3.05,3.7,0.94,3.181,STEM Analytical Cohort,STEM
+KE-P0206,10,Low,3.71,2.68,2.45,3.41,3.09,3.06,3.61,0.81,3.301,Social and Civic Leaders,Social Sciences
+KE-P0207,7,High,2.9,2.88,4.0,3.53,3.2,2.93,3.64,0.88,3.132,Creative and Applied Makers,Arts and Sports Science
+KE-P0208,12,High,2.22,1.84,1.85,1.96,1.93,1.77,1.97,0.65,1.838,Intensive Multi-Area Support,Social Sciences
+KE-P0209,8,High,2.94,3.65,3.23,3.36,3.71,3.96,3.73,0.93,3.336,STEM Analytical Cohort,STEM
+KE-P0210,8,Medium,4.0,2.79,2.84,4.0,2.59,3.23,4.0,0.91,3.35,Social and Civic Leaders,Social Sciences
+KE-P0211,11,Medium,2.79,2.81,3.69,3.26,3.01,3.44,3.77,0.95,3.253,Creative and Applied Makers,Arts and Sports Science
+KE-P0212,8,Low,1.4,1.74,2.39,1.69,2.04,1.44,1.24,0.77,1.791,Intensive Multi-Area Support,STEM
+KE-P0213,7,High,3.01,4.0,2.41,3.03,3.49,3.05,2.92,0.89,2.973,STEM Analytical Cohort,STEM
+KE-P0214,9,Low,3.96,3.15,2.46,3.91,2.35,3.39,3.41,0.86,3.394,Social and Civic Leaders,Social Sciences
+KE-P0215,7,Medium,3.54,2.52,3.81,2.33,3.08,3.25,3.5,0.82,3.147,Creative and Applied Makers,Arts and Sports Science
+KE-P0216,9,Low,1.96,1.3,1.66,2.59,1.29,1.82,1.67,0.78,1.844,Intensive Multi-Area Support,Social Sciences
+KE-P0217,12,High,2.88,3.91,2.78,2.88,4.0,3.11,3.51,0.97,3.131,STEM Analytical Cohort,STEM
+KE-P0218,10,High,4.0,3.14,2.87,3.24,2.68,2.9,3.38,0.85,3.014,Social and Civic Leaders,Social Sciences
+KE-P0219,12,Low,3.16,2.52,3.19,3.21,3.47,3.18,3.44,0.9,3.326,Creative and Applied Makers,Arts and Sports Science
+KE-P0220,7,Low,1.47,1.53,1.79,1.65,2.0,1.15,1.72,0.75,1.697,Intensive Multi-Area Support,STEM
+KE-P0221,9,Medium,3.37,3.9,2.59,2.83,3.71,3.16,2.97,0.84,3.219,STEM Analytical Cohort,STEM
+KE-P0222,12,Low,3.52,2.83,2.99,3.21,2.66,3.37,3.55,0.88,3.32,Social and Civic Leaders,Social Sciences
+KE-P0223,10,Medium,3.18,2.54,3.71,3.05,3.49,2.78,3.4,0.9,3.164,Creative and Applied Makers,Arts and Sports Science
+KE-P0224,11,Medium,1.39,1.83,1.09,1.74,1.75,1.51,1.25,0.78,1.509,Intensive Multi-Area Support,STEM
+KE-P0225,9,Low,3.07,3.86,2.46,3.04,3.58,3.72,3.64,0.8,3.505,STEM Analytical Cohort,STEM
+KE-P0226,10,Low,3.83,2.28,3.63,3.66,2.92,3.19,3.36,0.86,3.431,Social and Civic Leaders,Social Sciences
+KE-P0227,7,High,3.78,2.99,4.0,3.02,2.89,2.92,3.41,0.85,3.123,Creative and Applied Makers,Arts and Sports Science
+KE-P0228,9,Medium,1.63,1.26,1.93,1.95,1.59,2.1,1.49,0.8,1.707,Intensive Multi-Area Support,Social Sciences
+KE-P0229,10,High,3.42,4.0,3.05,2.81,3.77,3.1,3.35,0.94,3.189,STEM Analytical Cohort,STEM
+KE-P0230,12,Low,3.81,3.11,2.54,4.0,2.97,3.18,3.56,0.93,3.475,Social and Civic Leaders,Social Sciences
+KE-P0231,10,Medium,3.76,2.73,3.94,3.01,3.33,2.89,3.49,0.97,3.307,Creative and Applied Makers,Arts and Sports Science
+KE-P0232,11,Low,1.64,1.84,1.53,1.84,1.95,1.4,1.45,0.77,1.747,Intensive Multi-Area Support,STEM
+KE-P0233,8,High,2.5,3.68,2.73,2.91,4.0,3.96,2.94,0.94,3.083,STEM Analytical Cohort,STEM
+KE-P0234,9,High,4.0,3.25,3.12,3.89,2.9,3.4,3.32,0.92,3.241,Social and Civic Leaders,Social Sciences
+KE-P0235,11,Medium,3.74,2.64,3.94,2.93,2.11,3.01,3.59,0.87,3.137,Creative and Applied Makers,Arts and Sports Science
+KE-P0236,8,High,1.25,1.24,2.03,2.49,1.91,1.2,1.76,0.73,1.612,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0237,9,High,2.63,3.66,2.91,3.19,3.67,3.48,3.34,0.96,3.105,STEM Analytical Cohort,STEM
+KE-P0238,9,Low,4.0,2.41,2.91,3.48,2.68,3.13,3.59,0.87,3.33,Social and Civic Leaders,Social Sciences
+KE-P0239,10,Low,2.85,2.07,3.86,2.87,2.6,3.4,3.24,0.97,3.134,Creative and Applied Makers,Arts and Sports Science
+KE-P0240,9,High,2.09,1.0,1.83,1.78,1.0,1.17,1.73,0.86,1.439,Intensive Multi-Area Support,Social Sciences
+KE-P0241,8,Medium,3.07,3.9,2.69,3.4,4.0,3.32,2.6,0.83,3.283,STEM Analytical Cohort,STEM
+KE-P0242,7,High,4.0,2.79,2.95,3.26,2.47,3.11,3.66,0.89,3.018,Social and Civic Leaders,Social Sciences
+KE-P0243,9,Medium,2.99,2.46,4.0,3.07,2.98,2.73,2.61,0.87,2.977,Creative and Applied Makers,Arts and Sports Science
+KE-P0244,10,Low,1.34,1.6,2.79,2.11,2.32,1.77,1.31,0.78,1.986,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0245,9,Medium,3.33,4.0,2.53,2.98,3.27,3.75,3.67,0.93,3.361,STEM Analytical Cohort,STEM
+KE-P0246,7,High,3.6,2.91,3.03,3.82,2.75,3.15,3.9,0.95,3.143,Social and Civic Leaders,Social Sciences
+KE-P0247,9,Medium,3.01,2.4,3.82,3.22,2.84,2.81,3.58,0.88,3.097,Creative and Applied Makers,Arts and Sports Science
+KE-P0248,11,Medium,1.86,1.6,1.71,1.97,1.89,1.43,1.62,0.76,1.726,Intensive Multi-Area Support,Social Sciences
+KE-P0249,9,Medium,2.93,3.6,2.73,3.23,3.42,3.1,2.81,0.87,3.117,STEM Analytical Cohort,STEM
+KE-P0250,9,Low,3.98,2.38,2.81,3.99,2.82,3.08,3.66,0.92,3.408,Social and Civic Leaders,Social Sciences
+KE-P0251,8,Medium,3.23,2.64,4.0,3.24,3.54,2.85,3.47,0.83,3.281,Creative and Applied Makers,Arts and Sports Science
+KE-P0252,11,Low,1.36,2.07,1.64,2.48,1.13,1.28,1.4,0.76,1.704,Intensive Multi-Area Support,Social Sciences
+KE-P0253,12,Low,3.08,3.94,2.58,2.86,3.6,3.23,2.93,0.98,3.333,STEM Analytical Cohort,STEM
+KE-P0254,11,Low,3.25,3.29,2.8,3.57,2.92,3.65,3.94,0.94,3.513,Social and Civic Leaders,Social Sciences
+KE-P0255,11,Low,3.63,2.19,3.74,2.73,3.17,2.88,3.75,0.93,3.314,Creative and Applied Makers,Arts and Sports Science
+KE-P0256,9,Medium,1.34,1.32,2.19,1.67,1.54,1.37,1.41,0.76,1.549,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0257,7,Low,2.57,3.51,2.79,2.65,3.46,3.22,3.18,0.98,3.207,STEM Analytical Cohort,STEM
+KE-P0258,12,Medium,4.0,2.58,3.55,3.5,3.03,2.98,3.34,0.87,3.283,Social and Civic Leaders,Social Sciences
+KE-P0259,9,High,3.28,2.87,4.0,2.72,2.5,2.73,3.47,0.89,2.927,Creative and Applied Makers,Arts and Sports Science
+KE-P0260,7,High,1.31,1.58,2.48,1.75,1.37,1.77,1.33,0.79,1.573,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0261,11,High,2.58,4.0,2.8,2.71,3.52,3.35,3.61,0.87,3.063,STEM Analytical Cohort,STEM
+KE-P0262,8,Low,3.6,2.63,2.9,3.72,2.25,3.08,3.57,0.88,3.263,Social and Civic Leaders,Social Sciences
+KE-P0263,7,Low,3.51,2.98,3.88,3.07,2.15,2.87,3.8,0.88,3.339,Creative and Applied Makers,Arts and Sports Science
+KE-P0264,10,Low,1.38,2.18,2.35,2.04,1.84,1.0,1.26,0.74,1.808,Intensive Multi-Area Support,STEM
+KE-P0265,10,High,2.73,3.65,1.93,3.02,3.86,3.98,2.96,0.89,3.003,STEM Analytical Cohort,STEM
+KE-P0266,11,Low,3.0,2.71,3.17,3.62,3.34,3.12,3.64,0.84,3.39,Social and Civic Leaders,Arts and Sports Science
+KE-P0267,7,High,3.39,2.11,4.0,3.22,3.21,2.69,3.55,0.93,3.009,Creative and Applied Makers,Arts and Sports Science
+KE-P0268,9,Low,1.73,1.24,1.08,2.0,1.45,1.43,1.73,0.76,1.599,Intensive Multi-Area Support,Social Sciences
+KE-P0269,12,Medium,2.4,3.22,2.36,3.62,3.92,3.56,3.15,0.92,3.176,STEM Analytical Cohort,STEM
+KE-P0270,12,Medium,4.0,2.65,3.07,3.7,3.28,3.42,3.97,0.88,3.441,Social and Civic Leaders,Social Sciences
+KE-P0271,7,Medium,3.62,2.61,3.93,3.49,2.49,3.06,3.63,0.93,3.261,Creative and Applied Makers,Arts and Sports Science
+KE-P0272,12,High,1.46,2.13,1.41,2.34,1.86,2.17,1.02,0.72,1.681,Intensive Multi-Area Support,STEM
+KE-P0273,8,Low,3.25,3.24,2.22,2.75,3.76,3.98,3.14,0.9,3.351,STEM Analytical Cohort,STEM
+KE-P0274,7,High,3.89,2.94,3.03,3.75,2.11,2.92,4.0,0.92,3.073,Social and Civic Leaders,Social Sciences
+KE-P0275,12,Medium,3.2,3.04,3.56,2.93,2.84,2.87,3.53,0.89,3.139,Creative and Applied Makers,Arts and Sports Science
+KE-P0276,9,High,1.18,1.55,1.4,1.95,1.91,1.52,1.15,0.75,1.447,Intensive Multi-Area Support,STEM
+KE-P0277,9,Low,2.55,3.98,2.66,3.41,4.0,3.45,3.41,0.91,3.519,STEM Analytical Cohort,STEM
+KE-P0278,12,Medium,3.81,2.69,3.13,4.0,2.94,3.48,3.88,0.94,3.419,Social and Civic Leaders,Social Sciences
+KE-P0279,12,Low,2.96,3.21,4.0,2.93,2.69,3.18,3.67,0.89,3.396,Creative and Applied Makers,Arts and Sports Science
+KE-P0280,7,Low,1.22,1.59,1.97,2.12,1.6,1.52,1.8,0.76,1.773,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0281,12,Low,2.66,3.75,2.18,2.85,3.91,3.6,3.66,0.92,3.392,STEM Analytical Cohort,STEM
+KE-P0282,8,Low,3.95,3.04,3.6,3.84,2.39,3.45,4.0,0.89,3.641,Social and Civic Leaders,Social Sciences
+KE-P0283,9,Medium,3.55,3.07,4.0,3.04,2.59,2.98,3.64,0.95,3.267,Creative and Applied Makers,Arts and Sports Science
+KE-P0284,9,High,1.7,1.39,1.97,2.16,1.61,1.35,1.45,0.81,1.578,Intensive Multi-Area Support,Social Sciences
+KE-P0285,7,Low,2.39,3.17,3.15,3.05,3.88,3.18,3.42,0.94,3.336,STEM Analytical Cohort,STEM
+KE-P0286,10,Low,3.32,3.23,2.95,3.68,2.59,2.6,3.78,0.92,3.323,Social and Civic Leaders,Social Sciences
+KE-P0287,7,High,3.24,3.08,3.48,2.82,2.54,2.92,3.52,0.92,2.931,Creative and Applied Makers,Arts and Sports Science
+KE-P0288,9,Low,1.5,1.24,2.31,2.62,1.54,1.37,1.94,0.69,1.878,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0289,9,Low,2.7,3.59,2.35,2.82,3.44,3.5,3.21,0.9,3.242,STEM Analytical Cohort,STEM
+KE-P0290,12,Low,3.69,2.73,3.14,3.76,2.95,3.38,3.77,0.98,3.513,Social and Civic Leaders,Social Sciences
+KE-P0291,9,Low,2.96,2.56,4.0,2.92,1.96,2.94,3.54,0.77,3.132,Creative and Applied Makers,Arts and Sports Science
+KE-P0292,12,High,2.0,1.29,1.9,1.83,1.11,1.28,1.22,0.81,1.443,Intensive Multi-Area Support,Social Sciences
+KE-P0293,11,High,2.76,3.64,2.42,3.26,4.0,3.86,3.35,0.94,3.161,STEM Analytical Cohort,STEM
+KE-P0294,10,Medium,3.44,2.73,2.69,3.25,3.02,2.99,3.96,0.95,3.154,Social and Civic Leaders,Social Sciences
+KE-P0295,11,High,3.47,2.88,3.72,3.56,2.81,3.09,3.31,0.85,3.1,Creative and Applied Makers,Social Sciences
+KE-P0296,7,Medium,1.74,1.57,1.56,1.47,1.12,1.96,1.32,0.74,1.534,Intensive Multi-Area Support,Social Sciences
+KE-P0297,9,Medium,3.24,3.46,2.48,2.67,4.0,4.0,3.43,0.97,3.326,STEM Analytical Cohort,STEM
+KE-P0298,10,Low,3.63,3.38,2.98,4.0,2.67,3.12,4.0,0.94,3.567,Social and Civic Leaders,Social Sciences
+KE-P0299,10,Low,3.74,2.78,3.65,2.82,2.83,2.81,3.17,0.96,3.27,Creative and Applied Makers,Arts and Sports Science
+KE-P0300,8,High,1.44,1.54,1.89,1.72,1.94,1.26,1.58,0.77,1.543,Intensive Multi-Area Support,STEM
+KE-P0301,10,Low,2.78,3.41,2.96,3.12,3.5,3.71,3.31,0.87,3.419,STEM Analytical Cohort,STEM
+KE-P0302,11,High,3.54,3.14,2.99,3.63,2.44,3.05,3.47,0.87,3.021,Social and Civic Leaders,Social Sciences
+KE-P0303,9,Low,2.78,3.04,4.0,2.62,2.84,2.73,3.42,0.88,3.215,Creative and Applied Makers,Arts and Sports Science
+KE-P0304,12,High,1.47,2.1,1.67,1.66,1.27,1.91,1.0,0.72,1.504,Intensive Multi-Area Support,STEM
+KE-P0305,12,High,3.23,3.87,2.76,3.54,3.77,3.29,3.12,0.87,3.2,STEM Analytical Cohort,STEM
+KE-P0306,12,Medium,4.0,2.97,3.24,4.0,2.58,2.92,3.58,0.87,3.327,Social and Civic Leaders,Social Sciences
+KE-P0307,8,Low,3.35,3.04,3.85,3.04,2.77,3.24,3.3,0.79,3.389,Creative and Applied Makers,Arts and Sports Science
+KE-P0308,7,High,1.74,1.8,1.93,1.71,1.16,1.75,1.54,0.75,1.578,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0309,7,Low,3.35,3.52,3.23,2.91,3.15,3.45,3.49,0.91,3.465,STEM Analytical Cohort,Arts and Sports Science
+KE-P0310,9,Medium,3.36,2.75,2.64,3.95,2.93,2.88,3.39,0.95,3.129,Social and Civic Leaders,Social Sciences
+KE-P0311,11,High,3.04,2.38,3.55,3.11,2.89,2.79,3.5,0.98,2.885,Creative and Applied Makers,Arts and Sports Science
+KE-P0312,9,Low,1.31,1.0,1.94,1.87,1.29,1.8,1.75,0.65,1.644,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0313,7,High,2.6,4.0,2.88,3.1,4.0,3.51,3.44,0.97,3.193,STEM Analytical Cohort,STEM
+KE-P0314,12,Low,3.96,2.7,2.95,3.62,2.7,2.85,3.36,0.9,3.321,Social and Civic Leaders,Social Sciences
+KE-P0315,7,High,3.02,2.55,3.85,3.12,3.08,2.86,3.9,0.95,3.037,Creative and Applied Makers,Arts and Sports Science
+KE-P0316,9,Low,1.75,1.55,1.9,2.26,1.87,2.0,1.51,0.79,1.926,Intensive Multi-Area Support,Social Sciences
+KE-P0317,8,Medium,3.2,3.61,2.6,2.9,3.97,3.77,3.13,0.85,3.311,STEM Analytical Cohort,STEM
+KE-P0318,8,Low,3.87,2.52,2.45,3.42,2.8,3.61,3.61,0.92,3.342,Social and Civic Leaders,Social Sciences
+KE-P0319,7,Medium,3.65,2.24,4.0,3.0,2.97,2.85,3.25,0.91,3.137,Creative and Applied Makers,Arts and Sports Science
+KE-P0320,11,High,2.09,1.76,1.65,1.5,1.0,1.99,1.21,0.74,1.52,Intensive Multi-Area Support,Social Sciences
+KE-P0321,9,High,3.2,3.32,3.15,2.82,3.36,3.43,2.98,0.95,3.021,STEM Analytical Cohort,STEM
+KE-P0322,7,Low,3.61,2.23,2.83,3.39,2.76,2.84,3.45,0.92,3.167,Social and Civic Leaders,Social Sciences
+KE-P0323,9,High,3.24,2.78,4.0,2.65,2.78,2.0,3.57,0.88,2.853,Creative and Applied Makers,Arts and Sports Science
+KE-P0324,11,High,1.3,1.59,2.15,1.76,1.22,1.65,1.1,0.73,1.462,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0325,8,Low,3.17,3.82,2.14,2.36,3.75,3.76,2.71,0.95,3.256,STEM Analytical Cohort,STEM
+KE-P0326,9,High,4.0,3.37,3.0,3.95,2.06,3.83,3.43,0.86,3.208,Social and Civic Leaders,Social Sciences
+KE-P0327,11,High,3.22,3.15,4.0,3.04,3.1,3.01,3.19,0.97,3.082,Creative and Applied Makers,Arts and Sports Science
+KE-P0328,11,Low,1.41,1.96,2.19,2.08,2.05,2.27,1.45,0.72,2.012,Intensive Multi-Area Support,STEM
+KE-P0329,9,Medium,2.24,4.0,2.57,3.24,3.48,3.96,2.99,0.87,3.211,STEM Analytical Cohort,STEM
+KE-P0330,9,Low,3.74,2.64,3.08,3.78,2.89,3.11,3.4,0.88,3.396,Social and Civic Leaders,Social Sciences
+KE-P0331,11,High,3.91,2.77,3.3,2.84,2.83,3.55,3.81,0.85,3.123,Creative and Applied Makers,Arts and Sports Science
+KE-P0332,8,Medium,2.33,1.49,2.17,1.55,1.0,1.18,1.0,0.87,1.531,Intensive Multi-Area Support,Social Sciences
+KE-P0333,9,Low,2.86,3.52,2.84,2.96,3.89,3.86,3.11,0.89,3.456,STEM Analytical Cohort,STEM
+KE-P0334,7,Medium,4.0,3.04,2.93,4.0,2.57,2.93,3.73,0.88,3.314,Social and Civic Leaders,Social Sciences
+KE-P0335,7,Low,3.45,2.45,3.78,3.57,2.68,2.76,3.85,0.85,3.381,Creative and Applied Makers,Arts and Sports Science
+KE-P0336,10,Medium,1.39,1.67,2.08,2.27,1.28,1.78,1.36,0.73,1.69,Intensive Multi-Area Support,Social Sciences
+KE-P0337,11,High,3.16,3.64,2.78,2.95,3.38,3.79,3.37,0.83,3.131,STEM Analytical Cohort,STEM
+KE-P0338,12,Low,3.88,2.57,3.23,3.37,2.59,3.31,3.62,0.95,3.385,Social and Civic Leaders,Social Sciences
+KE-P0339,10,Low,2.84,3.2,4.0,3.41,3.06,3.0,3.11,0.87,3.393,Creative and Applied Makers,Arts and Sports Science
+KE-P0340,10,High,2.08,1.92,1.61,1.05,1.44,1.51,1.43,0.79,1.498,Intensive Multi-Area Support,STEM
+KE-P0341,7,High,3.06,4.0,2.83,2.36,3.6,4.0,3.31,0.95,3.143,STEM Analytical Cohort,STEM
+KE-P0342,11,Low,3.91,2.92,2.19,3.73,2.69,3.58,3.61,0.83,3.394,Social and Civic Leaders,Social Sciences
+KE-P0343,12,Medium,3.43,2.46,3.53,2.75,2.96,3.38,3.64,0.93,3.164,Creative and Applied Makers,Arts and Sports Science
+KE-P0344,10,Medium,1.74,1.53,2.01,1.17,1.53,1.29,1.85,0.75,1.589,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0345,7,Medium,2.81,3.35,3.01,3.09,3.87,3.26,2.97,0.94,3.194,STEM Analytical Cohort,STEM
+KE-P0346,8,High,3.59,2.93,2.25,3.65,3.24,3.33,3.65,1.0,3.073,Social and Civic Leaders,Social Sciences
+KE-P0347,11,Medium,2.6,2.46,3.78,3.26,3.06,2.74,3.8,0.88,3.1,Creative and Applied Makers,Arts and Sports Science
+KE-P0348,12,Medium,1.96,1.19,1.76,1.75,1.82,1.44,1.49,0.79,1.63,Intensive Multi-Area Support,Social Sciences
+KE-P0349,8,High,2.96,4.0,2.76,2.77,3.6,3.51,3.27,0.92,3.104,STEM Analytical Cohort,STEM
+KE-P0350,8,High,3.81,2.34,3.1,3.85,3.0,3.2,3.08,0.89,3.037,Social and Civic Leaders,Social Sciences
+KE-P0351,8,High,3.24,2.92,3.28,3.01,2.95,2.8,3.52,0.87,2.948,Creative and Applied Makers,Arts and Sports Science
+KE-P0352,9,High,1.38,1.38,1.59,2.11,1.28,1.33,2.03,0.81,1.506,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0353,11,Medium,2.24,3.57,2.77,3.0,3.25,3.85,3.45,0.95,3.161,STEM Analytical Cohort,STEM
+KE-P0354,9,High,4.0,2.94,3.03,4.0,3.03,2.95,3.79,0.88,3.222,Social and Civic Leaders,Social Sciences
+KE-P0355,7,Low,3.45,2.84,3.48,2.96,2.88,2.87,3.59,0.94,3.311,Creative and Applied Makers,Arts and Sports Science
+KE-P0356,10,Low,1.59,1.57,2.22,2.04,1.56,1.31,1.7,0.78,1.798,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0357,10,Medium,3.19,3.81,2.16,2.39,3.92,3.33,3.33,0.94,3.161,STEM Analytical Cohort,STEM
+KE-P0358,8,Medium,3.75,2.77,2.64,3.8,2.52,3.09,3.5,0.9,3.153,Social and Civic Leaders,Social Sciences
+KE-P0359,9,Medium,3.58,2.66,4.0,3.46,3.06,3.16,3.6,0.94,3.36,Creative and Applied Makers,Arts and Sports Science
+KE-P0360,8,Low,1.63,1.8,1.98,1.79,1.77,1.63,1.47,0.74,1.811,Intensive Multi-Area Support,STEM
+KE-P0361,12,Low,2.85,4.0,2.97,3.01,3.88,3.88,3.16,0.87,3.562,STEM Analytical Cohort,STEM
+KE-P0362,7,Medium,4.0,2.64,2.69,3.26,2.87,2.71,3.37,0.94,3.077,Social and Civic Leaders,Social Sciences
+KE-P0363,10,Low,3.52,2.5,3.86,2.74,2.64,3.08,3.35,0.89,3.254,Creative and Applied Makers,Arts and Sports Science
+KE-P0364,10,Low,1.16,1.84,1.95,2.14,1.89,1.35,1.39,0.67,1.758,Intensive Multi-Area Support,STEM
+KE-P0365,9,Medium,3.74,3.76,3.01,2.53,4.0,4.0,3.18,0.88,3.46,STEM Analytical Cohort,STEM
+KE-P0366,10,Low,3.76,2.13,2.89,4.0,2.69,3.11,3.76,0.94,3.351,Social and Civic Leaders,Social Sciences
+KE-P0367,9,Low,2.8,2.73,4.0,2.6,2.77,3.58,3.83,0.87,3.346,Creative and Applied Makers,Arts and Sports Science
+KE-P0368,10,Low,1.66,1.5,1.58,1.88,1.42,1.63,1.28,0.7,1.642,Intensive Multi-Area Support,Social Sciences
+KE-P0369,9,High,2.79,4.0,2.72,2.8,3.93,3.45,3.76,0.93,3.182,STEM Analytical Cohort,STEM
+KE-P0370,11,Low,4.0,2.57,3.05,3.88,2.68,3.05,3.41,0.92,3.396,Social and Civic Leaders,Social Sciences
+KE-P0371,12,Low,3.49,2.66,3.99,2.99,2.83,2.94,3.51,1.0,3.362,Creative and Applied Makers,Arts and Sports Science
+KE-P0372,12,Low,1.69,1.69,1.93,1.82,1.89,1.51,1.82,0.74,1.853,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0373,12,High,2.51,3.91,2.37,3.06,3.34,3.4,2.77,1.0,2.899,STEM Analytical Cohort,STEM
+KE-P0374,8,Low,3.3,2.8,3.24,4.0,2.96,3.1,4.0,0.96,3.51,Social and Civic Leaders,Social Sciences
+KE-P0375,9,Low,3.36,2.77,3.81,2.73,3.17,3.39,3.23,0.89,3.369,Creative and Applied Makers,Arts and Sports Science
+KE-P0376,7,Medium,1.56,1.49,1.82,2.18,1.28,1.35,1.87,0.74,1.65,Intensive Multi-Area Support,Social Sciences
+KE-P0377,7,Low,2.42,3.65,2.6,3.37,3.98,3.84,3.45,0.98,3.496,STEM Analytical Cohort,STEM
+KE-P0378,7,High,3.59,2.74,2.6,3.74,2.91,3.24,3.99,0.85,3.096,Social and Civic Leaders,Social Sciences
+KE-P0379,7,High,3.45,2.33,3.93,3.22,2.74,3.17,3.21,0.82,2.993,Creative and Applied Makers,Arts and Sports Science
+KE-P0380,10,High,1.77,2.02,1.5,2.27,1.51,1.2,1.16,0.76,1.551,Intensive Multi-Area Support,Social Sciences
+KE-P0381,7,High,2.68,3.41,2.19,2.65,3.76,3.5,3.05,0.94,2.883,STEM Analytical Cohort,STEM
+KE-P0382,8,Medium,4.0,2.92,2.86,4.0,2.41,3.13,3.54,0.85,3.266,Social and Civic Leaders,Social Sciences
+KE-P0383,12,Low,3.17,2.08,4.0,2.72,3.28,3.01,3.67,0.88,3.29,Creative and Applied Makers,Arts and Sports Science
+KE-P0384,11,High,1.66,1.7,2.0,2.13,1.39,1.46,1.02,0.79,1.542,Intensive Multi-Area Support,Social Sciences
+KE-P0385,11,Medium,3.12,4.0,2.79,2.67,3.19,3.81,2.66,0.91,3.177,STEM Analytical Cohort,STEM
+KE-P0386,8,Medium,3.73,2.78,2.91,3.84,1.98,3.2,2.93,0.95,3.053,Social and Civic Leaders,Social Sciences
+KE-P0387,8,Low,3.13,2.05,3.66,2.83,3.16,3.06,3.6,0.96,3.224,Creative and Applied Makers,Arts and Sports Science
+KE-P0388,7,Low,1.57,1.73,2.01,1.51,1.94,1.17,1.78,0.68,1.756,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0389,10,Medium,2.98,4.0,2.64,2.82,3.88,3.4,3.75,0.94,3.353,STEM Analytical Cohort,STEM
+KE-P0390,8,Medium,3.7,2.64,2.62,3.61,2.59,3.05,3.4,1.0,3.087,Social and Civic Leaders,Social Sciences
+KE-P0391,11,Low,2.99,2.74,4.0,3.19,2.78,2.93,3.64,0.91,3.341,Creative and Applied Makers,Arts and Sports Science
+KE-P0392,9,Low,1.52,1.03,1.66,1.56,1.3,1.61,1.61,0.85,1.544,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0393,9,High,2.64,4.0,2.79,3.29,3.87,3.2,2.68,0.95,3.049,STEM Analytical Cohort,STEM
+KE-P0394,9,Medium,3.64,2.51,2.52,3.85,3.15,3.08,3.78,0.9,3.219,Social and Civic Leaders,Social Sciences
+KE-P0395,11,High,2.91,2.92,3.57,3.01,2.7,3.27,3.18,0.92,2.926,Creative and Applied Makers,Arts and Sports Science
+KE-P0396,10,High,1.35,1.35,1.0,2.53,1.67,1.37,1.16,0.74,1.415,Intensive Multi-Area Support,Social Sciences
+KE-P0397,11,Medium,3.02,3.23,2.66,3.43,3.36,3.52,3.86,0.96,3.297,STEM Analytical Cohort,STEM
+KE-P0398,7,Low,3.84,2.95,2.78,4.0,2.58,2.61,3.48,0.86,3.336,Social and Civic Leaders,Social Sciences
+KE-P0399,11,Low,3.22,2.62,4.0,3.21,2.88,3.0,3.18,0.79,3.317,Creative and Applied Makers,Arts and Sports Science
+KE-P0400,11,High,1.63,1.74,1.77,1.74,1.64,1.58,2.01,0.82,1.644,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0401,9,Medium,3.09,4.0,2.31,3.1,3.81,3.68,3.35,0.95,3.334,STEM Analytical Cohort,STEM
+KE-P0402,10,Low,4.0,2.78,3.18,3.66,2.94,3.48,3.71,0.99,3.562,Social and Civic Leaders,Social Sciences
+KE-P0403,8,Low,3.03,2.55,3.96,3.26,2.85,3.39,3.3,0.84,3.351,Creative and Applied Makers,Arts and Sports Science
+KE-P0404,10,Low,1.69,1.48,1.96,1.89,1.4,1.58,1.51,0.74,1.727,Intensive Multi-Area Support,Social Sciences
+KE-P0405,8,High,2.74,3.68,2.96,2.96,4.0,3.55,3.03,1.0,3.111,STEM Analytical Cohort,STEM
+KE-P0406,12,Low,3.92,3.1,3.08,3.99,2.86,2.87,3.71,0.84,3.53,Social and Civic Leaders,Social Sciences
+KE-P0407,10,Low,3.25,2.48,4.0,3.1,2.94,3.09,3.32,0.89,3.327,Creative and Applied Makers,Arts and Sports Science
+KE-P0408,9,Medium,1.88,1.82,1.46,1.44,1.28,1.91,1.86,0.71,1.664,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0409,8,High,2.89,4.0,2.82,3.33,4.0,3.23,3.14,0.93,3.177,STEM Analytical Cohort,STEM
+KE-P0410,9,Low,3.83,3.07,3.02,2.92,2.31,2.54,3.65,0.92,3.201,Social and Civic Leaders,Social Sciences
+KE-P0411,10,Medium,3.38,2.41,4.0,3.21,2.42,2.56,3.5,0.99,3.069,Creative and Applied Makers,Arts and Sports Science
+KE-P0412,12,Low,2.11,1.67,1.58,2.17,1.36,1.37,1.0,0.77,1.689,Intensive Multi-Area Support,Social Sciences
+KE-P0413,8,High,2.61,3.83,2.01,2.95,2.97,3.83,3.36,0.92,2.926,STEM Analytical Cohort,STEM
+KE-P0414,10,Low,3.97,2.51,2.92,4.0,1.77,3.07,3.59,0.9,3.274,Social and Civic Leaders,Social Sciences
+KE-P0415,7,Low,3.74,2.36,3.71,2.43,3.25,2.93,3.37,0.9,3.268,Creative and Applied Makers,Arts and Sports Science
+KE-P0416,8,Medium,1.79,1.6,2.59,2.04,1.36,1.43,1.38,0.68,1.741,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0417,12,Low,2.81,4.0,2.52,2.66,4.0,3.07,2.58,0.87,3.246,STEM Analytical Cohort,STEM
+KE-P0418,7,High,3.34,2.92,2.79,3.73,3.05,2.99,3.83,0.99,3.074,Social and Civic Leaders,Social Sciences
+KE-P0419,8,Low,3.16,2.92,3.83,3.28,2.33,2.51,3.38,0.86,3.212,Creative and Applied Makers,Arts and Sports Science
+KE-P0420,12,Medium,1.44,1.43,2.02,1.78,1.25,1.49,1.27,0.71,1.526,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0421,7,Low,2.32,3.82,2.53,3.19,3.27,3.34,3.74,0.88,3.332,STEM Analytical Cohort,STEM
+KE-P0422,11,High,3.73,2.44,2.5,4.0,2.75,3.24,3.09,0.93,2.952,Social and Civic Leaders,Social Sciences
+KE-P0423,12,High,3.65,3.04,4.0,2.66,2.89,3.2,2.96,0.84,3.04,Creative and Applied Makers,Arts and Sports Science
+KE-P0424,7,Low,1.87,1.76,1.34,2.14,1.53,1.83,1.31,0.79,1.767,Intensive Multi-Area Support,Social Sciences
+KE-P0425,11,Medium,3.05,3.69,2.71,2.71,4.0,3.46,2.92,0.89,3.22,STEM Analytical Cohort,STEM
+KE-P0426,11,Low,3.84,3.03,2.5,4.0,2.79,3.34,3.57,0.91,3.461,Social and Civic Leaders,Social Sciences
+KE-P0427,10,High,3.26,3.01,3.9,3.23,2.67,3.06,3.26,0.96,3.039,Creative and Applied Makers,Arts and Sports Science
+KE-P0428,7,High,1.35,1.4,1.71,1.79,1.72,1.51,1.92,0.72,1.547,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0429,9,High,2.85,3.57,2.83,2.9,3.65,3.86,3.0,0.96,3.075,STEM Analytical Cohort,STEM
+KE-P0430,7,High,3.57,2.83,2.54,3.6,2.68,3.74,3.63,0.99,3.066,Social and Civic Leaders,Social Sciences
+KE-P0431,7,Medium,3.37,2.58,4.0,3.13,2.61,3.14,3.41,0.8,3.177,Creative and Applied Makers,Arts and Sports Science
+KE-P0432,11,Low,1.88,1.83,2.35,2.03,1.43,1.85,1.75,0.84,1.968,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0433,8,Medium,2.79,3.75,2.49,3.06,3.24,3.73,3.38,0.96,3.206,STEM Analytical Cohort,STEM
+KE-P0434,9,High,3.84,3.26,3.16,3.62,2.52,2.94,3.77,0.86,3.136,Social and Civic Leaders,Social Sciences
+KE-P0435,11,Medium,3.63,3.1,3.64,2.94,2.8,3.27,3.98,0.82,3.337,Creative and Applied Makers,Arts and Sports Science
+KE-P0436,7,High,1.5,1.42,1.38,1.75,1.63,1.52,1.04,0.9,1.39,Intensive Multi-Area Support,Social Sciences
+KE-P0437,11,High,2.88,3.83,2.37,2.98,3.65,2.93,2.88,0.97,2.921,STEM Analytical Cohort,STEM
+KE-P0438,11,Medium,4.0,2.91,3.23,3.75,2.67,3.53,4.0,0.98,3.441,Social and Civic Leaders,Social Sciences
+KE-P0439,10,High,2.98,2.68,3.98,2.92,2.92,3.25,3.8,0.98,3.058,Creative and Applied Makers,Arts and Sports Science
+KE-P0440,10,High,1.5,1.09,1.91,2.47,1.36,1.81,1.71,0.77,1.608,Intensive Multi-Area Support,Social Sciences
+KE-P0441,12,Low,2.8,3.52,2.02,2.57,3.58,3.83,3.17,0.9,3.224,STEM Analytical Cohort,STEM
+KE-P0442,7,High,3.53,3.0,3.31,4.0,2.88,2.76,3.49,1.0,3.117,Social and Civic Leaders,Social Sciences
+KE-P0443,11,Medium,3.64,2.24,3.88,3.11,2.57,2.31,3.53,0.86,3.04,Creative and Applied Makers,Arts and Sports Science
+KE-P0444,7,High,1.36,1.39,1.76,1.9,1.23,1.53,1.0,0.78,1.38,Intensive Multi-Area Support,Social Sciences
+KE-P0445,7,High,1.94,3.71,2.98,2.58,3.91,3.85,2.21,0.92,2.874,STEM Analytical Cohort,STEM
+KE-P0446,8,Medium,2.94,2.76,2.9,3.06,3.28,3.29,3.35,0.98,3.083,Social and Civic Leaders,Arts and Sports Science
+KE-P0447,11,Medium,2.76,2.33,3.21,3.54,2.9,3.2,3.59,0.93,3.076,Creative and Applied Makers,Arts and Sports Science
+KE-P0448,11,High,1.62,1.58,1.83,1.72,1.49,1.68,1.53,0.69,1.554,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0449,7,Low,2.4,4.0,2.61,3.08,3.37,3.06,2.95,0.92,3.221,STEM Analytical Cohort,STEM
+KE-P0450,10,High,3.6,3.19,2.95,4.0,2.82,2.48,3.92,0.83,3.116,Social and Civic Leaders,Social Sciences
+KE-P0451,8,High,3.37,2.47,4.0,3.43,2.58,2.96,3.57,0.94,3.037,Creative and Applied Makers,Arts and Sports Science
+KE-P0452,11,High,1.61,1.19,1.58,1.9,1.87,1.73,1.27,0.79,1.513,Intensive Multi-Area Support,Social Sciences
+KE-P0453,8,Medium,2.68,4.0,3.46,2.79,3.94,3.28,3.17,0.93,3.331,STEM Analytical Cohort,STEM
+KE-P0454,9,High,3.74,3.54,2.81,3.98,2.12,3.33,3.94,0.88,3.184,Social and Civic Leaders,Social Sciences
+KE-P0455,9,Medium,2.55,2.69,3.91,3.22,3.4,2.89,3.24,0.84,3.129,Creative and Applied Makers,Arts and Sports Science
+KE-P0456,12,Low,1.66,1.64,1.64,2.13,1.64,1.61,1.23,0.74,1.732,Intensive Multi-Area Support,Social Sciences
+KE-P0457,11,Low,2.07,3.87,2.71,2.96,3.85,3.62,3.17,0.93,3.337,STEM Analytical Cohort,STEM
+KE-P0458,8,Low,3.38,2.62,2.92,3.58,2.96,3.0,3.66,0.92,3.318,Social and Civic Leaders,Social Sciences
+KE-P0459,10,High,3.52,2.97,4.0,2.37,3.16,3.46,3.36,0.91,3.1,Creative and Applied Makers,Arts and Sports Science
+KE-P0460,7,Low,1.33,1.0,1.58,1.74,1.39,1.31,1.28,0.76,1.445,Intensive Multi-Area Support,Social Sciences
+KE-P0461,8,Low,2.57,3.96,2.9,3.61,4.0,3.57,3.01,0.94,3.543,STEM Analytical Cohort,STEM
+KE-P0462,8,High,3.9,2.65,3.14,3.38,2.63,3.37,3.51,0.9,3.064,Social and Civic Leaders,Social Sciences
+KE-P0463,9,High,3.26,2.45,4.0,2.69,2.9,3.12,3.22,0.9,2.937,Creative and Applied Makers,Arts and Sports Science
+KE-P0464,8,High,1.33,1.92,1.46,1.7,1.13,1.19,1.98,0.79,1.454,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0465,8,High,2.84,3.6,2.97,2.65,3.94,3.24,3.01,0.97,3.02,STEM Analytical Cohort,STEM
+KE-P0466,12,Low,4.0,2.98,2.59,3.67,2.75,2.95,4.0,0.79,3.441,Social and Civic Leaders,Social Sciences
+KE-P0467,7,Low,3.07,2.55,3.05,2.58,2.99,3.01,3.97,0.98,3.183,Creative and Applied Makers,Arts and Sports Science
+KE-P0468,7,Medium,1.73,1.59,1.82,1.1,1.08,1.63,1.68,0.77,1.519,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0469,9,Medium,2.53,4.0,3.14,3.18,4.0,3.33,3.52,0.94,3.386,STEM Analytical Cohort,STEM
+KE-P0470,9,Medium,3.95,2.91,2.86,3.54,2.68,3.5,3.47,0.95,3.273,Social and Civic Leaders,Social Sciences
+KE-P0471,8,High,3.52,2.61,4.0,2.89,3.25,3.13,3.5,0.86,3.108,Creative and Applied Makers,Arts and Sports Science
+KE-P0472,8,High,1.57,1.44,1.42,1.83,1.26,1.78,1.89,0.7,1.519,Intensive Multi-Area Support,Social Sciences
+KE-P0473,11,High,3.31,3.76,2.41,3.13,3.57,3.48,3.08,0.89,3.086,STEM Analytical Cohort,STEM
+KE-P0474,7,High,4.0,2.71,2.47,3.97,2.34,2.85,3.96,0.85,3.026,Social and Civic Leaders,Social Sciences
+KE-P0475,10,Low,2.61,2.89,3.81,2.93,2.71,3.07,3.27,0.97,3.194,Creative and Applied Makers,Arts and Sports Science
+KE-P0476,11,Medium,1.16,1.63,1.99,1.67,1.19,1.91,1.2,0.73,1.536,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0477,12,High,3.07,3.81,2.16,3.42,3.54,3.38,3.28,0.96,3.075,STEM Analytical Cohort,STEM
+KE-P0478,12,Low,4.0,2.3,3.15,4.0,2.66,3.44,3.88,0.84,3.514,Social and Civic Leaders,Social Sciences
+KE-P0479,12,Low,3.82,2.23,3.56,2.92,3.38,2.91,3.49,0.97,3.347,Creative and Applied Makers,Arts and Sports Science
+KE-P0480,12,Low,1.51,1.15,1.67,2.31,1.52,2.18,1.72,0.73,1.809,Intensive Multi-Area Support,Social Sciences
+KE-P0481,12,High,2.82,3.54,2.5,4.0,4.0,3.76,3.01,1.0,3.207,STEM Analytical Cohort,STEM
+KE-P0482,8,Low,4.0,3.36,3.45,3.36,2.37,2.9,3.32,0.93,3.414,Social and Civic Leaders,Social Sciences
+KE-P0483,12,Low,3.13,3.32,4.0,3.0,3.39,3.45,3.36,0.8,3.548,Creative and Applied Makers,Arts and Sports Science
+KE-P0484,7,Low,1.53,1.31,1.86,1.93,1.52,1.76,1.14,0.78,1.658,Intensive Multi-Area Support,Social Sciences
+KE-P0485,12,Medium,2.67,3.86,2.99,2.53,3.62,3.46,3.05,0.97,3.169,STEM Analytical Cohort,STEM
+KE-P0486,8,High,3.58,2.63,2.69,4.0,2.55,3.34,4.0,0.91,3.093,Social and Civic Leaders,Social Sciences
+KE-P0487,8,Low,3.63,3.2,4.0,2.99,2.99,2.61,3.27,0.87,3.404,Creative and Applied Makers,Arts and Sports Science
+KE-P0488,12,Low,2.27,1.26,1.55,1.59,1.67,1.64,1.83,0.79,1.772,Intensive Multi-Area Support,Social Sciences
+KE-P0489,10,Medium,2.39,3.56,3.11,2.84,4.0,3.46,2.91,0.91,3.181,STEM Analytical Cohort,STEM
+KE-P0490,8,Medium,3.51,2.63,2.96,3.95,2.22,3.19,3.42,0.88,3.126,Social and Civic Leaders,Social Sciences
+KE-P0491,7,High,3.34,2.53,4.0,3.36,3.15,2.85,3.21,0.9,3.045,Creative and Applied Makers,Arts and Sports Science
+KE-P0492,9,Low,1.55,1.32,1.45,1.89,1.38,1.81,1.7,0.82,1.665,Intensive Multi-Area Support,Social Sciences
+KE-P0493,8,High,2.42,3.92,2.48,2.53,3.57,3.82,3.09,1.0,2.963,STEM Analytical Cohort,STEM
+KE-P0494,8,Low,3.96,2.68,3.25,3.93,2.42,3.76,3.68,0.91,3.552,Social and Civic Leaders,Social Sciences
+KE-P0495,7,High,3.04,3.05,4.0,3.19,2.65,3.25,3.77,0.87,3.115,Creative and Applied Makers,Arts and Sports Science
+KE-P0496,9,Medium,1.17,1.67,1.33,1.95,1.37,1.97,1.38,0.82,1.549,Intensive Multi-Area Support,Social Sciences
+KE-P0497,10,Low,2.65,4.0,3.32,2.58,3.79,4.0,3.22,0.93,3.534,STEM Analytical Cohort,STEM
+KE-P0498,10,Medium,4.0,2.81,2.39,4.0,2.1,3.07,3.96,0.89,3.19,Social and Civic Leaders,Social Sciences
+KE-P0499,7,Low,3.09,2.96,3.64,2.63,2.88,2.95,3.13,0.93,3.192,Creative and Applied Makers,Arts and Sports Science
+KE-P0500,7,High,1.74,1.39,1.71,2.04,1.86,1.52,1.7,0.79,1.623,Intensive Multi-Area Support,Social Sciences
+KE-P0501,12,Medium,3.06,3.81,2.43,2.76,3.8,4.0,3.05,0.97,3.273,STEM Analytical Cohort,STEM
+KE-P0502,8,High,3.7,2.83,3.35,4.0,2.33,3.03,3.98,0.92,3.151,Social and Civic Leaders,Social Sciences
+KE-P0503,10,Medium,2.96,2.45,4.0,3.3,2.81,3.74,3.75,0.89,3.287,Creative and Applied Makers,Arts and Sports Science
+KE-P0504,9,Medium,1.36,1.21,1.9,1.75,2.0,2.04,1.69,0.7,1.707,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0505,11,Medium,2.6,4.0,2.53,3.24,3.84,3.52,2.99,0.93,3.246,STEM Analytical Cohort,STEM
+KE-P0506,11,Low,3.86,3.11,2.63,3.72,2.71,3.4,3.33,0.84,3.414,Social and Civic Leaders,Social Sciences
+KE-P0507,8,High,3.5,2.24,4.0,2.95,2.34,2.86,3.61,0.87,2.918,Creative and Applied Makers,Arts and Sports Science
+KE-P0508,7,Low,1.61,1.72,1.74,1.62,1.41,2.02,2.01,0.66,1.819,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0509,7,High,3.13,3.88,2.98,2.73,3.17,3.68,2.92,0.86,3.052,STEM Analytical Cohort,STEM
+KE-P0510,8,High,3.4,2.98,2.94,4.0,2.9,3.07,3.58,0.88,3.104,Social and Civic Leaders,Social Sciences
+KE-P0511,7,High,3.24,2.41,4.0,3.32,2.56,3.38,3.53,0.91,3.045,Creative and Applied Makers,Arts and Sports Science
+KE-P0512,12,Medium,1.09,1.0,1.84,2.14,1.3,2.1,1.72,0.71,1.599,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0513,12,High,2.81,4.0,2.33,3.06,3.6,3.71,3.58,0.91,3.134,STEM Analytical Cohort,STEM
+KE-P0514,10,Low,4.0,3.47,2.92,4.0,2.52,3.21,3.55,0.95,3.551,Social and Civic Leaders,Social Sciences
+KE-P0515,10,Medium,3.66,2.67,4.0,3.46,3.05,2.85,3.32,0.86,3.287,Creative and Applied Makers,Arts and Sports Science
+KE-P0516,7,High,1.88,1.14,2.0,1.58,1.75,1.61,1.9,0.82,1.61,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0517,11,Low,3.23,4.0,2.74,2.55,3.38,2.87,2.87,0.93,3.246,STEM Analytical Cohort,STEM
+KE-P0518,11,High,3.63,2.75,3.05,3.71,2.36,3.18,3.33,0.9,2.987,Social and Civic Leaders,Social Sciences
+KE-P0519,7,Low,3.7,2.62,4.0,3.43,2.63,2.67,3.48,0.96,3.38,Creative and Applied Makers,Arts and Sports Science
+KE-P0520,9,Low,1.45,1.77,2.16,1.67,1.3,1.81,1.55,0.73,1.757,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0521,12,Low,2.69,3.78,2.23,3.13,3.56,2.66,3.19,0.89,3.186,STEM Analytical Cohort,STEM
+KE-P0522,9,High,4.0,2.62,2.57,3.95,2.5,2.97,3.75,0.86,3.035,Social and Civic Leaders,Social Sciences
+KE-P0523,11,Low,2.86,3.22,4.0,2.92,2.8,3.15,3.79,0.86,3.411,Creative and Applied Makers,Arts and Sports Science
+KE-P0524,10,Medium,1.71,1.35,1.74,1.95,1.5,1.82,1.65,0.68,1.674,Intensive Multi-Area Support,Social Sciences
+KE-P0525,8,Low,2.39,3.69,3.25,2.64,3.64,3.34,3.03,0.94,3.297,STEM Analytical Cohort,STEM
+KE-P0526,7,High,4.0,2.94,2.66,4.0,2.72,3.03,4.0,0.89,3.169,Social and Civic Leaders,Social Sciences
+KE-P0527,7,Low,3.8,2.44,4.0,3.06,3.19,3.57,3.16,0.96,3.483,Creative and Applied Makers,Arts and Sports Science
+KE-P0528,10,Medium,1.18,1.19,1.56,2.05,1.51,1.55,1.54,0.79,1.511,Intensive Multi-Area Support,Social Sciences
+KE-P0529,11,Low,3.0,4.0,3.25,2.89,3.54,3.68,2.86,0.9,3.483,STEM Analytical Cohort,STEM
+KE-P0530,9,Low,4.0,2.76,2.54,3.35,2.71,3.54,3.94,0.92,3.426,Social and Civic Leaders,Social Sciences
+KE-P0531,11,Medium,3.9,2.67,3.86,2.23,2.67,3.26,3.97,0.86,3.223,Creative and Applied Makers,Arts and Sports Science
+KE-P0532,10,Medium,1.74,1.81,1.8,1.22,1.57,1.83,1.22,0.75,1.599,Intensive Multi-Area Support,STEM
+KE-P0533,10,Medium,2.45,3.03,3.01,2.9,4.0,3.76,3.09,0.93,3.177,STEM Analytical Cohort,STEM
+KE-P0534,10,Low,3.97,3.09,3.0,4.0,2.61,2.9,3.58,0.92,3.473,Social and Civic Leaders,Social Sciences
+KE-P0535,12,Low,2.94,2.3,4.0,2.88,2.75,2.89,3.96,0.96,3.258,Creative and Applied Makers,Arts and Sports Science
+KE-P0536,8,Medium,1.23,1.34,2.06,2.08,1.49,1.26,1.3,0.73,1.537,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0537,11,Low,2.88,4.0,2.49,2.59,3.67,3.81,2.77,1.0,3.332,STEM Analytical Cohort,STEM
+KE-P0538,10,High,3.75,2.58,2.42,4.0,2.65,3.25,3.33,0.89,2.983,Social and Civic Leaders,Social Sciences
+KE-P0539,9,Medium,3.15,2.67,3.7,2.54,3.62,2.59,3.55,0.81,3.117,Creative and Applied Makers,Arts and Sports Science
+KE-P0540,9,Low,1.0,1.53,1.85,2.28,1.62,1.56,1.22,0.83,1.659,Intensive Multi-Area Support,Social Sciences
+KE-P0541,9,High,3.08,3.43,2.71,2.94,3.6,3.73,3.45,0.92,3.113,STEM Analytical Cohort,STEM
+KE-P0542,9,Medium,3.72,3.25,3.18,3.82,2.21,3.3,3.81,0.77,3.327,Social and Civic Leaders,Social Sciences
+KE-P0543,7,High,3.38,2.57,3.83,2.73,2.76,3.42,3.37,0.95,2.994,Creative and Applied Makers,Arts and Sports Science
+KE-P0544,10,Medium,1.36,1.73,1.8,2.01,1.5,1.79,1.0,0.69,1.599,Intensive Multi-Area Support,Social Sciences
+KE-P0545,8,Medium,2.93,3.19,2.54,2.88,3.45,3.29,3.28,0.98,3.08,STEM Analytical Cohort,STEM
+KE-P0546,9,High,3.51,2.63,2.68,3.07,2.74,3.48,3.9,0.87,2.987,Social and Civic Leaders,Social Sciences
+KE-P0547,8,High,2.92,2.71,4.0,3.05,2.89,3.34,3.28,0.89,3.012,Creative and Applied Makers,Arts and Sports Science
+KE-P0548,8,High,2.09,1.44,1.42,1.7,1.22,1.71,1.23,0.77,1.467,Intensive Multi-Area Support,Social Sciences
+KE-P0549,10,High,2.58,3.16,2.79,2.94,3.86,3.3,2.97,0.95,2.931,STEM Analytical Cohort,STEM
+KE-P0550,7,Medium,4.0,2.8,3.03,3.7,2.24,3.49,3.87,0.95,3.304,Social and Civic Leaders,Social Sciences
+KE-P0551,12,Medium,3.25,2.88,4.0,3.49,3.1,3.02,3.11,0.91,3.264,Creative and Applied Makers,Arts and Sports Science
+KE-P0552,10,High,1.68,1.71,2.21,1.87,2.13,1.07,1.63,0.72,1.669,Intensive Multi-Area Support,STEM
+KE-P0553,10,Low,2.23,3.74,2.26,2.85,3.71,3.84,2.75,0.98,3.207,STEM Analytical Cohort,STEM
+KE-P0554,8,Low,3.83,3.11,2.77,3.4,2.33,2.81,3.74,0.98,3.299,Social and Civic Leaders,Social Sciences
+KE-P0555,10,Low,3.13,2.89,3.44,3.05,3.0,2.57,3.44,0.94,3.228,Creative and Applied Makers,Arts and Sports Science
+KE-P0556,10,Low,1.0,1.9,1.91,2.12,1.38,1.08,1.66,0.76,1.657,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0557,7,Low,2.81,4.0,2.93,3.48,3.75,3.29,3.14,0.95,3.51,STEM Analytical Cohort,STEM
+KE-P0558,8,Medium,4.0,2.36,2.9,4.0,2.63,3.48,3.75,0.96,3.303,Social and Civic Leaders,Social Sciences
+KE-P0559,8,Medium,3.06,2.46,3.91,2.54,2.72,3.08,4.0,0.92,3.11,Creative and Applied Makers,Arts and Sports Science
+KE-P0560,12,Medium,1.79,1.85,1.51,1.85,2.23,1.58,1.83,0.81,1.806,Intensive Multi-Area Support,STEM
+KE-P0561,12,Low,2.36,3.89,2.74,3.0,3.47,3.16,3.06,0.93,3.252,STEM Analytical Cohort,STEM
+KE-P0562,12,Medium,4.0,3.35,3.32,4.0,2.4,3.08,3.66,0.88,3.401,Social and Civic Leaders,Social Sciences
+KE-P0563,12,High,3.47,2.92,4.0,3.31,2.53,3.28,3.29,0.85,3.094,Creative and Applied Makers,Arts and Sports Science
+KE-P0564,9,Medium,1.76,1.86,1.95,1.91,1.59,1.64,1.16,0.7,1.696,Intensive Multi-Area Support,Social Sciences
+KE-P0565,8,High,2.78,3.82,2.7,3.1,3.64,3.67,3.16,1.0,3.104,STEM Analytical Cohort,STEM
+KE-P0566,12,Low,3.82,3.5,3.01,3.74,2.43,2.77,3.3,0.87,3.385,Social and Civic Leaders,Social Sciences
+KE-P0567,11,High,3.42,2.54,3.96,3.38,2.77,3.62,3.15,0.89,3.1,Creative and Applied Makers,Arts and Sports Science
+KE-P0568,7,High,1.44,1.78,1.13,1.47,1.47,2.07,1.57,0.69,1.483,Intensive Multi-Area Support,STEM
+KE-P0569,12,High,2.44,4.0,2.51,2.62,4.0,3.8,3.58,0.88,3.115,STEM Analytical Cohort,STEM
+KE-P0570,11,Medium,3.34,2.84,3.0,3.91,3.14,2.68,3.86,0.86,3.253,Social and Civic Leaders,Social Sciences
+KE-P0571,11,High,3.56,2.56,3.66,2.82,2.37,3.01,3.27,0.94,2.884,Creative and Applied Makers,Arts and Sports Science
+KE-P0572,12,Low,1.79,2.01,1.91,2.06,1.92,1.41,1.05,0.77,1.823,Intensive Multi-Area Support,STEM
+KE-P0573,10,High,2.37,4.0,3.14,3.55,3.72,3.67,3.06,0.97,3.191,STEM Analytical Cohort,STEM
+KE-P0574,12,Low,3.44,2.04,2.66,3.36,3.14,3.74,3.18,0.97,3.234,Social and Civic Leaders,Social Sciences
+KE-P0575,12,Low,3.59,2.23,3.78,2.83,3.02,2.63,3.47,0.87,3.232,Creative and Applied Makers,Arts and Sports Science
+KE-P0576,12,Medium,1.74,1.43,1.64,1.84,2.11,1.47,1.19,0.79,1.631,Intensive Multi-Area Support,Social Sciences
+KE-P0577,12,Low,2.76,3.38,3.37,2.79,3.59,3.55,3.72,0.85,3.474,STEM Analytical Cohort,Arts and Sports Science
+KE-P0578,11,High,3.88,3.43,2.94,3.43,2.51,3.26,4.0,0.89,3.182,Social and Civic Leaders,Social Sciences
+KE-P0579,10,High,3.55,2.27,3.47,2.86,3.23,3.02,3.59,0.91,2.984,Creative and Applied Makers,Arts and Sports Science
+KE-P0580,8,Medium,1.93,1.32,2.01,1.65,2.09,1.36,1.24,0.79,1.657,Intensive Multi-Area Support,Social Sciences
+KE-P0581,11,Low,2.82,3.9,2.77,2.57,4.0,3.77,3.61,0.9,3.516,STEM Analytical Cohort,STEM
+KE-P0582,8,Medium,3.92,2.86,3.24,4.0,2.76,2.74,4.0,0.94,3.36,Social and Civic Leaders,Social Sciences
+KE-P0583,12,Low,3.12,2.82,3.45,3.32,2.36,2.93,3.57,0.95,3.236,Creative and Applied Makers,Arts and Sports Science
+KE-P0584,10,Medium,1.63,1.69,1.79,1.89,1.53,1.54,1.0,0.72,1.581,Intensive Multi-Area Support,Social Sciences
+KE-P0585,9,Low,2.87,3.73,2.65,2.8,3.44,3.35,3.11,0.93,3.292,STEM Analytical Cohort,STEM
+KE-P0586,7,High,3.92,2.75,2.59,3.38,3.48,2.86,3.44,0.94,3.043,Social and Civic Leaders,Social Sciences
+KE-P0587,11,Medium,3.41,2.86,3.77,3.07,2.82,2.91,3.57,0.95,3.201,Creative and Applied Makers,Arts and Sports Science
+KE-P0588,8,Low,1.59,1.5,2.12,2.19,1.98,1.07,1.77,0.79,1.833,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0589,9,Low,2.53,3.88,3.02,2.65,3.83,3.76,2.88,0.92,3.383,STEM Analytical Cohort,STEM
+KE-P0590,7,Low,3.89,2.56,2.64,3.76,2.94,3.39,3.34,0.94,3.378,Social and Civic Leaders,Social Sciences
+KE-P0591,8,High,3.05,2.22,3.79,3.34,3.0,3.0,3.37,0.88,2.954,Creative and Applied Makers,Arts and Sports Science
+KE-P0592,7,Low,1.63,1.18,1.7,1.84,1.09,1.35,1.62,0.76,1.562,Intensive Multi-Area Support,Social Sciences
+KE-P0593,9,High,2.71,3.53,3.17,2.65,3.78,3.35,3.21,0.95,3.04,STEM Analytical Cohort,STEM
+KE-P0594,11,High,3.39,2.8,3.26,4.0,2.66,3.21,4.0,0.97,3.165,Social and Civic Leaders,Social Sciences
+KE-P0595,10,Medium,3.11,2.51,4.0,2.7,3.13,3.1,3.66,0.89,3.173,Creative and Applied Makers,Arts and Sports Science
+KE-P0596,9,Low,1.41,1.94,1.73,1.78,1.48,1.66,1.19,0.73,1.679,Intensive Multi-Area Support,STEM
+KE-P0597,9,High,2.61,4.0,2.43,2.37,3.11,3.06,3.61,0.93,2.876,STEM Analytical Cohort,STEM
+KE-P0598,10,Medium,3.95,2.96,2.92,3.78,3.01,3.24,4.0,0.94,3.409,Social and Civic Leaders,Social Sciences
+KE-P0599,10,High,3.11,2.55,3.68,3.37,2.68,2.76,3.6,0.9,2.952,Creative and Applied Makers,Arts and Sports Science
+KE-P0600,11,High,1.69,2.07,2.07,1.91,1.08,1.45,1.71,0.7,1.626,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0601,9,High,3.44,3.8,2.71,2.7,3.85,3.15,3.85,1.0,3.189,STEM Analytical Cohort,STEM
+KE-P0602,9,Medium,4.0,2.38,2.96,4.0,2.88,2.9,3.4,0.89,3.217,Social and Civic Leaders,Social Sciences
+KE-P0603,10,Medium,3.12,3.16,3.32,3.2,2.41,2.71,2.9,0.87,2.974,Creative and Applied Makers,Social Sciences
+KE-P0604,12,High,2.05,1.58,1.44,2.21,1.87,1.63,2.11,0.8,1.749,Intensive Multi-Area Support,Social Sciences
+KE-P0605,9,High,3.0,3.56,2.89,2.97,3.86,3.29,3.24,0.89,3.096,STEM Analytical Cohort,STEM
+KE-P0606,12,High,3.16,3.1,2.45,3.83,2.8,3.3,3.52,0.92,3.007,Social and Civic Leaders,Social Sciences
+KE-P0607,8,Medium,3.44,2.92,4.0,3.07,2.82,2.73,3.63,0.93,3.23,Creative and Applied Makers,Arts and Sports Science
+KE-P0608,8,Medium,1.54,1.66,1.71,2.1,1.77,1.87,1.54,0.71,1.741,Intensive Multi-Area Support,Social Sciences
+KE-P0609,9,Medium,2.62,3.98,3.43,2.8,3.84,3.33,2.91,0.9,3.273,STEM Analytical Cohort,STEM
+KE-P0610,10,High,3.18,3.21,2.23,3.72,2.35,2.93,4.0,0.92,2.934,Social and Civic Leaders,Social Sciences
+KE-P0611,10,Medium,3.01,2.52,3.67,2.99,2.85,3.57,2.93,0.9,3.077,Creative and Applied Makers,Arts and Sports Science
+KE-P0612,12,Medium,1.51,1.78,1.91,2.08,1.6,1.32,1.86,0.8,1.723,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0613,11,High,3.07,4.0,2.83,3.34,3.81,3.43,3.2,0.93,3.214,STEM Analytical Cohort,STEM
+KE-P0614,7,Medium,3.64,3.29,2.99,3.83,2.82,4.0,3.26,0.87,3.404,Social and Civic Leaders,Social Sciences
+KE-P0615,8,Medium,2.89,2.63,3.97,2.86,2.64,3.04,3.35,0.92,3.054,Creative and Applied Makers,Arts and Sports Science
+KE-P0616,8,Medium,1.93,1.7,2.06,2.23,1.58,1.55,1.27,0.74,1.76,Intensive Multi-Area Support,Social Sciences
+KE-P0617,8,Low,2.64,4.0,2.8,3.11,3.35,3.93,3.07,0.87,3.435,STEM Analytical Cohort,STEM
+KE-P0618,9,Medium,3.67,3.55,2.78,3.7,2.64,3.16,3.37,0.92,3.267,Social and Civic Leaders,Social Sciences
+KE-P0619,7,Medium,3.62,2.79,3.57,2.9,2.63,3.02,3.9,0.89,3.204,Creative and Applied Makers,Arts and Sports Science
+KE-P0620,12,High,1.57,2.03,2.06,2.07,2.09,1.75,1.0,0.8,1.706,Intensive Multi-Area Support,STEM
+KE-P0621,11,Low,2.32,3.94,2.19,2.76,3.59,3.27,3.1,0.98,3.176,STEM Analytical Cohort,STEM
+KE-P0622,11,Medium,3.59,2.96,2.61,3.74,2.8,2.9,3.21,0.93,3.116,Social and Civic Leaders,Social Sciences
+KE-P0623,11,Medium,3.64,2.68,3.76,3.05,2.82,3.07,2.74,0.85,3.109,Creative and Applied Makers,Social Sciences
+KE-P0624,9,Low,1.35,1.55,1.86,2.09,1.58,1.21,1.93,0.82,1.736,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0625,10,Low,2.42,3.9,2.52,2.94,4.0,4.0,3.43,0.94,3.482,STEM Analytical Cohort,STEM
+KE-P0626,8,High,3.7,2.85,3.31,3.79,2.43,2.71,3.75,0.92,3.059,Social and Civic Leaders,Social Sciences
+KE-P0627,9,Medium,3.11,3.01,3.77,2.96,2.8,2.89,3.57,0.96,3.159,Creative and Applied Makers,Arts and Sports Science
+KE-P0628,10,High,1.26,1.65,1.85,1.95,1.76,1.61,1.64,0.8,1.591,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0629,9,Medium,2.65,3.89,2.62,2.86,3.6,3.64,3.22,0.95,3.211,STEM Analytical Cohort,STEM
+KE-P0630,8,Medium,3.79,2.32,2.91,3.82,2.77,3.02,3.24,0.94,3.124,Social and Civic Leaders,Social Sciences
+KE-P0631,8,Low,3.22,2.75,3.82,3.0,2.67,2.71,3.64,0.87,3.272,Creative and Applied Makers,Arts and Sports Science
+KE-P0632,10,Low,1.65,1.62,1.62,1.54,2.23,1.44,1.69,0.86,1.768,Intensive Multi-Area Support,STEM
+KE-P0633,8,Medium,3.04,3.71,2.68,2.65,3.96,3.67,3.05,0.88,3.251,STEM Analytical Cohort,STEM
+KE-P0634,9,Low,3.4,3.1,2.94,3.86,2.45,2.76,3.89,0.91,3.36,Social and Civic Leaders,Social Sciences
+KE-P0635,11,High,3.57,2.58,3.83,3.21,3.02,3.24,3.41,0.93,3.102,Creative and Applied Makers,Arts and Sports Science
+KE-P0636,9,Low,1.93,1.47,1.65,2.3,1.3,1.79,1.48,0.67,1.788,Intensive Multi-Area Support,Social Sciences
+KE-P0637,10,Low,3.14,2.97,2.1,3.06,3.86,3.31,3.24,0.8,3.252,STEM Analytical Cohort,STEM
+KE-P0638,9,Low,4.0,2.87,2.89,3.81,2.85,3.19,3.04,1.0,3.398,Social and Civic Leaders,Social Sciences
+KE-P0639,12,Low,3.66,2.31,3.8,2.93,3.12,2.35,3.35,0.81,3.228,Creative and Applied Makers,Arts and Sports Science
+KE-P0640,12,Medium,1.51,1.36,1.82,1.72,1.27,1.79,1.64,0.79,1.587,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0641,11,High,2.75,3.63,2.66,3.05,3.05,3.62,3.29,0.93,2.992,STEM Analytical Cohort,STEM
+KE-P0642,8,Low,3.76,2.03,2.77,4.0,2.7,3.11,3.61,0.93,3.297,Social and Civic Leaders,Social Sciences
+KE-P0643,10,Low,3.5,2.63,4.0,3.5,3.1,3.7,3.3,0.98,3.56,Creative and Applied Makers,Arts and Sports Science
+KE-P0644,9,Low,1.36,1.61,2.02,1.75,1.53,1.87,1.29,0.84,1.714,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0645,9,Medium,2.38,4.0,3.0,2.87,3.58,3.35,3.16,0.93,3.191,STEM Analytical Cohort,STEM
+KE-P0646,12,Low,4.0,3.39,2.96,3.55,2.54,3.15,3.29,0.85,3.432,Social and Civic Leaders,Social Sciences
+KE-P0647,10,Low,3.93,2.79,3.65,3.24,2.45,2.67,3.26,0.98,3.299,Creative and Applied Makers,Social Sciences
+KE-P0648,10,High,1.52,1.0,2.16,1.81,1.0,1.5,1.66,0.78,1.445,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0649,12,Low,3.34,3.54,2.71,2.69,3.24,3.77,3.34,0.94,3.394,STEM Analytical Cohort,STEM
+KE-P0650,8,Medium,3.93,2.59,2.6,3.81,3.05,3.68,3.84,0.91,3.357,Social and Civic Leaders,Social Sciences
+KE-P0651,12,Low,3.38,2.7,3.59,3.01,2.4,2.96,3.99,0.94,3.305,Creative and Applied Makers,Arts and Sports Science
+KE-P0652,7,Low,1.32,1.48,1.55,1.88,1.81,1.8,2.25,0.82,1.814,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0653,12,High,2.86,4.0,2.64,2.56,4.0,3.8,3.13,0.94,3.12,STEM Analytical Cohort,STEM
+KE-P0654,12,High,4.0,3.05,2.46,3.87,2.65,3.53,3.91,0.98,3.185,Social and Civic Leaders,Social Sciences
+KE-P0655,10,Low,2.96,2.46,4.0,2.82,2.34,3.16,3.34,0.99,3.162,Creative and Applied Makers,Arts and Sports Science
+KE-P0656,9,High,1.69,1.55,1.69,2.38,1.61,1.48,1.26,0.76,1.582,Intensive Multi-Area Support,Social Sciences
+KE-P0657,8,Low,2.51,4.0,2.16,2.86,3.88,3.6,2.98,0.96,3.299,STEM Analytical Cohort,STEM
+KE-P0658,7,Low,3.53,2.79,3.1,3.94,2.5,3.56,3.63,0.95,3.457,Social and Civic Leaders,Social Sciences
+KE-P0659,12,Medium,3.76,3.04,4.0,3.06,3.04,3.06,3.14,0.92,3.3,Creative and Applied Makers,Arts and Sports Science
+KE-P0660,10,High,1.68,1.68,1.76,1.67,1.7,1.21,1.94,0.75,1.58,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0661,11,Low,2.87,3.97,2.88,2.48,3.95,3.59,3.01,0.89,3.413,STEM Analytical Cohort,STEM
+KE-P0662,9,Medium,3.7,2.41,3.42,4.0,2.84,3.13,3.54,0.95,3.291,Social and Civic Leaders,Social Sciences
+KE-P0663,8,Low,3.83,2.53,3.56,3.46,2.26,2.7,3.43,0.82,3.265,Creative and Applied Makers,Social Sciences
+KE-P0664,12,Medium,1.93,1.76,1.63,2.28,1.93,1.57,1.36,0.87,1.78,Intensive Multi-Area Support,Social Sciences
+KE-P0665,12,Medium,3.02,3.88,3.11,2.99,3.55,3.52,3.51,0.83,3.369,STEM Analytical Cohort,STEM
+KE-P0666,10,Low,3.71,3.21,2.75,4.0,3.12,3.18,3.43,0.9,3.51,Social and Civic Leaders,Social Sciences
+KE-P0667,10,High,4.0,3.26,3.94,2.82,2.84,3.07,3.13,0.9,3.13,Creative and Applied Makers,Arts and Sports Science
+KE-P0668,9,Medium,2.0,1.0,2.05,2.31,1.33,2.11,1.29,0.78,1.727,Intensive Multi-Area Support,Social Sciences
+KE-P0669,12,High,2.71,3.71,2.51,3.11,3.95,3.48,2.79,0.95,3.021,STEM Analytical Cohort,STEM
+KE-P0670,10,High,3.93,2.73,3.46,3.33,2.03,2.98,3.81,0.86,3.022,Social and Civic Leaders,Arts and Sports Science
+KE-P0671,7,Low,3.01,2.99,4.0,3.11,3.03,2.87,3.39,0.94,3.36,Creative and Applied Makers,Arts and Sports Science
+KE-P0672,8,Medium,1.2,1.0,1.67,2.18,1.58,1.86,1.0,0.78,1.499,Intensive Multi-Area Support,Social Sciences
+KE-P0673,8,High,3.0,3.39,2.96,2.87,4.0,2.85,3.61,0.91,3.078,STEM Analytical Cohort,STEM
+KE-P0674,12,High,3.31,2.64,2.98,4.0,3.22,3.63,3.31,0.97,3.134,Social and Civic Leaders,Social Sciences
+KE-P0675,12,Low,3.42,2.5,3.84,2.79,2.81,2.78,3.19,0.92,3.2,Creative and Applied Makers,Arts and Sports Science
+KE-P0676,10,High,1.79,1.44,2.21,1.82,1.41,1.8,1.46,0.76,1.619,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0677,12,Medium,2.04,3.81,2.15,2.53,3.3,3.19,3.04,0.91,2.866,STEM Analytical Cohort,STEM
+KE-P0678,8,Low,4.0,2.87,2.33,3.82,2.8,3.1,3.58,0.92,3.375,Social and Civic Leaders,Social Sciences
+KE-P0679,10,Medium,3.53,2.23,3.83,3.45,3.22,3.26,3.66,0.98,3.311,Creative and Applied Makers,Arts and Sports Science
+KE-P0680,8,Medium,2.18,1.46,1.51,1.82,2.43,1.13,1.36,0.69,1.699,Intensive Multi-Area Support,Social Sciences
+KE-P0681,10,High,2.84,3.44,2.67,2.31,3.89,3.87,3.08,0.92,2.999,STEM Analytical Cohort,STEM
+KE-P0682,12,Medium,3.75,2.85,2.89,4.0,3.07,2.96,3.51,0.96,3.29,Social and Civic Leaders,Social Sciences
+KE-P0683,10,Medium,2.87,2.11,3.97,3.15,2.58,2.83,3.27,0.86,2.969,Creative and Applied Makers,Arts and Sports Science
+KE-P0684,8,Low,1.81,1.15,1.72,1.63,1.06,1.86,1.34,0.77,1.585,Intensive Multi-Area Support,Social Sciences
+KE-P0685,7,Medium,2.35,3.58,2.93,3.68,3.11,3.44,3.32,0.9,3.201,STEM Analytical Cohort,STEM
+KE-P0686,9,Low,4.0,2.54,2.95,3.64,3.07,3.0,3.49,0.96,3.403,Social and Civic Leaders,Social Sciences
+KE-P0687,12,Low,2.99,2.72,3.35,2.67,2.91,2.7,3.34,0.92,3.102,Creative and Applied Makers,Arts and Sports Science
+KE-P0688,12,Low,1.43,1.75,1.86,2.03,1.87,1.7,1.96,0.81,1.89,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0689,9,High,2.64,4.0,2.78,2.78,3.78,3.83,3.34,1.0,3.142,STEM Analytical Cohort,STEM
+KE-P0690,10,Low,4.0,2.96,2.59,3.75,2.72,3.41,3.79,0.92,3.483,Social and Civic Leaders,Social Sciences
+KE-P0691,7,High,3.34,2.92,3.64,3.51,2.19,3.44,3.49,0.95,3.058,Creative and Applied Makers,Arts and Sports Science
+KE-P0692,9,Low,1.71,1.6,1.97,2.14,1.4,1.91,1.17,0.76,1.785,Intensive Multi-Area Support,Social Sciences
+KE-P0693,12,Medium,3.05,4.0,2.84,2.78,3.97,3.3,3.73,0.93,3.381,STEM Analytical Cohort,STEM
+KE-P0694,12,High,3.34,2.44,2.91,3.84,3.29,2.89,3.61,0.86,3.029,Social and Civic Leaders,Social Sciences
+KE-P0695,7,Low,3.15,3.21,3.56,3.18,2.92,2.99,3.66,0.84,3.401,Creative and Applied Makers,Arts and Sports Science
+KE-P0696,8,Low,2.1,2.08,1.81,2.63,1.38,1.72,1.93,0.74,2.047,Intensive Multi-Area Support,Social Sciences
+KE-P0697,12,Medium,2.39,3.32,3.32,2.74,3.64,3.17,3.48,0.89,3.151,STEM Analytical Cohort,STEM
+KE-P0698,12,Low,3.65,2.89,2.58,3.75,3.12,3.33,3.64,0.92,3.444,Social and Civic Leaders,Social Sciences
+KE-P0699,7,Low,3.18,3.3,3.66,3.06,2.83,3.3,3.83,0.9,3.474,Creative and Applied Makers,Arts and Sports Science
+KE-P0700,8,Medium,1.69,1.6,1.12,1.42,1.32,1.43,1.14,0.8,1.389,Intensive Multi-Area Support,Social Sciences
+KE-P0701,10,Medium,2.8,3.74,2.32,2.89,2.91,3.45,3.22,0.94,3.047,STEM Analytical Cohort,STEM
+KE-P0702,8,High,3.33,2.87,2.59,3.56,2.92,3.8,3.62,0.87,3.079,Social and Civic Leaders,Social Sciences
+KE-P0703,10,Low,3.36,2.98,4.0,3.82,2.59,3.08,3.96,0.97,3.569,Creative and Applied Makers,Arts and Sports Science
+KE-P0704,11,Low,1.01,1.5,2.25,2.77,1.71,1.49,1.2,0.87,1.789,Intensive Multi-Area Support,Social Sciences
+KE-P0705,8,Medium,3.02,3.55,2.64,2.99,3.86,3.23,3.02,0.85,3.187,STEM Analytical Cohort,STEM
+KE-P0706,12,High,4.0,2.7,3.04,4.0,2.77,3.17,3.66,0.91,3.168,Social and Civic Leaders,Social Sciences
+KE-P0707,8,Low,3.67,2.79,3.74,3.31,3.17,2.6,3.96,0.92,3.486,Creative and Applied Makers,Arts and Sports Science
+KE-P0708,11,Medium,1.68,1.8,1.63,2.19,1.39,1.16,1.2,0.79,1.579,Intensive Multi-Area Support,Social Sciences
+KE-P0709,12,High,2.52,4.0,3.06,3.3,3.74,3.58,2.84,0.98,3.127,STEM Analytical Cohort,STEM
+KE-P0710,10,Low,3.91,2.97,3.41,3.62,2.66,3.3,3.32,0.9,3.479,Social and Civic Leaders,Social Sciences
+KE-P0711,7,Low,3.45,2.6,4.0,2.55,3.14,3.2,3.33,0.85,3.341,Creative and Applied Makers,Arts and Sports Science
+KE-P0712,7,Low,1.0,1.26,2.11,1.88,1.85,1.41,1.71,0.72,1.683,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0713,10,Low,2.51,3.77,2.5,2.44,3.65,3.53,3.58,0.98,3.297,STEM Analytical Cohort,STEM
+KE-P0714,9,High,4.0,3.02,3.0,3.43,2.74,3.38,4.0,0.94,3.199,Social and Civic Leaders,Social Sciences
+KE-P0715,12,Medium,3.67,2.39,3.8,3.13,3.15,2.96,3.48,0.93,3.226,Creative and Applied Makers,Arts and Sports Science
+KE-P0716,11,Low,1.26,1.98,1.54,1.32,1.5,2.11,1.68,0.8,1.709,Intensive Multi-Area Support,STEM
+KE-P0717,8,Medium,2.81,3.75,2.24,2.22,3.76,3.89,3.3,0.96,3.139,STEM Analytical Cohort,STEM
+KE-P0718,7,High,4.0,2.9,2.86,3.55,3.31,3.36,3.32,0.85,3.162,Social and Civic Leaders,Social Sciences
+KE-P0719,12,High,3.68,2.39,4.0,2.17,3.23,3.15,3.54,0.89,3.007,Creative and Applied Makers,Arts and Sports Science
+KE-P0720,11,Low,2.17,1.71,1.53,1.38,1.55,1.6,1.04,0.76,1.647,Intensive Multi-Area Support,Social Sciences
+KE-P0721,12,High,2.63,3.8,2.92,3.35,3.97,3.28,3.31,0.93,3.157,STEM Analytical Cohort,STEM
+KE-P0722,8,Medium,3.4,2.92,3.46,3.81,2.22,3.21,3.24,0.95,3.18,Social and Civic Leaders,Social Sciences
+KE-P0723,8,Medium,3.46,2.65,3.8,2.94,2.8,2.77,3.08,0.96,3.071,Creative and Applied Makers,Arts and Sports Science
+KE-P0724,9,High,1.48,1.55,1.89,2.0,1.15,1.1,1.32,0.78,1.424,Intensive Multi-Area Support,Social Sciences
+KE-P0725,9,High,2.58,3.69,3.34,2.35,3.47,4.0,3.19,0.89,3.07,STEM Analytical Cohort,STEM
+KE-P0726,12,High,4.0,2.82,2.8,3.86,2.5,2.89,3.57,0.86,3.045,Social and Civic Leaders,Social Sciences
+KE-P0727,8,Low,3.3,2.81,4.0,3.34,2.68,3.15,3.65,0.92,3.439,Creative and Applied Makers,Arts and Sports Science
+KE-P0728,8,Low,1.46,1.19,1.95,1.39,1.42,1.0,1.1,0.72,1.427,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0729,12,Low,3.13,4.0,2.53,3.12,3.97,3.45,2.78,0.92,3.447,STEM Analytical Cohort,STEM
+KE-P0730,10,High,3.77,2.43,3.01,3.88,2.83,3.28,3.82,0.9,3.124,Social and Civic Leaders,Social Sciences
+KE-P0731,12,Low,3.36,2.58,3.72,3.4,2.19,3.26,3.31,0.86,3.273,Creative and Applied Makers,Arts and Sports Science
+KE-P0732,8,High,1.68,1.05,1.56,1.65,1.43,1.36,1.98,0.85,1.453,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0733,11,High,2.19,3.96,2.96,3.06,3.5,3.43,2.98,0.91,2.997,STEM Analytical Cohort,STEM
+KE-P0734,8,High,3.44,2.77,2.45,3.74,2.33,3.26,3.4,0.92,2.903,Social and Civic Leaders,Social Sciences
+KE-P0735,9,Low,3.62,3.18,3.14,2.75,2.71,3.14,3.0,0.85,3.231,Creative and Applied Makers,Social Sciences
+KE-P0736,10,Medium,1.64,1.53,1.91,2.03,1.6,1.66,1.52,0.79,1.699,Intensive Multi-Area Support,Social Sciences
+KE-P0737,12,High,2.13,4.0,2.04,2.58,3.63,3.7,2.3,0.93,2.766,STEM Analytical Cohort,STEM
+KE-P0738,9,Low,4.0,3.1,2.69,3.71,2.52,3.08,3.29,0.87,3.359,Social and Civic Leaders,Social Sciences
+KE-P0739,8,Low,3.43,2.74,4.0,3.06,3.01,3.26,2.98,0.86,3.372,Creative and Applied Makers,Arts and Sports Science
+KE-P0740,10,Low,1.53,1.49,1.6,2.17,2.09,1.66,1.53,0.8,1.81,Intensive Multi-Area Support,Social Sciences
+KE-P0741,7,Medium,2.24,3.81,2.99,2.71,3.33,3.44,3.18,0.88,3.1,STEM Analytical Cohort,STEM
+KE-P0742,9,High,4.0,2.66,2.55,3.77,2.97,3.21,3.75,0.87,3.109,Social and Civic Leaders,Social Sciences
+KE-P0743,10,Low,3.75,2.87,4.0,3.11,3.05,2.74,3.35,0.97,3.431,Creative and Applied Makers,Arts and Sports Science
+KE-P0744,7,Medium,2.07,1.16,1.87,1.77,1.29,1.69,1.84,0.78,1.67,Intensive Multi-Area Support,Social Sciences
+KE-P0745,11,Low,2.7,3.95,2.59,3.02,4.0,2.88,3.44,0.85,3.387,STEM Analytical Cohort,STEM
+KE-P0746,7,Medium,4.0,2.61,2.53,4.0,2.81,2.9,3.22,0.9,3.153,Social and Civic Leaders,Social Sciences
+KE-P0747,8,High,2.94,2.38,3.93,2.71,2.93,3.45,3.46,0.91,2.959,Creative and Applied Makers,Arts and Sports Science
+KE-P0748,11,Medium,2.21,1.14,2.16,2.22,1.76,1.99,1.58,0.73,1.866,Intensive Multi-Area Support,Social Sciences
+KE-P0749,7,Medium,3.13,4.0,3.03,2.91,3.49,3.56,3.48,0.98,3.371,STEM Analytical Cohort,STEM
+KE-P0750,8,High,3.67,2.89,2.51,4.0,2.47,3.44,3.26,0.96,3.018,Social and Civic Leaders,Social Sciences
+KE-P0751,10,Low,3.4,2.47,4.0,2.82,3.02,2.92,2.98,0.85,3.242,Creative and Applied Makers,Arts and Sports Science
+KE-P0752,7,Low,1.47,1.91,2.07,2.39,2.0,1.44,1.44,0.74,1.908,Intensive Multi-Area Support,STEM
+KE-P0753,10,Low,2.6,3.25,2.7,2.51,3.69,4.0,3.05,0.94,3.27,STEM Analytical Cohort,STEM
+KE-P0754,8,Low,4.0,2.88,2.99,3.69,2.63,2.91,3.85,0.82,3.443,Social and Civic Leaders,Social Sciences
+KE-P0755,7,Medium,3.59,2.28,4.0,2.89,2.43,3.17,3.78,0.88,3.163,Creative and Applied Makers,Arts and Sports Science
+KE-P0756,12,Medium,1.82,1.0,1.4,2.29,1.43,1.04,1.29,0.71,1.467,Intensive Multi-Area Support,Social Sciences
+KE-P0757,8,High,2.75,3.69,2.75,2.88,4.0,3.63,3.34,0.99,3.127,STEM Analytical Cohort,STEM
+KE-P0758,12,High,3.68,2.42,3.26,3.84,2.74,3.01,3.41,0.95,3.035,Social and Civic Leaders,Social Sciences
+KE-P0759,12,High,3.6,2.94,4.0,3.17,2.84,2.95,3.86,0.88,3.17,Creative and Applied Makers,Arts and Sports Science
+KE-P0760,12,Low,1.71,1.26,1.6,1.83,1.26,1.84,1.1,0.76,1.59,Intensive Multi-Area Support,Social Sciences
+KE-P0761,10,Low,2.84,3.26,2.57,2.98,3.83,3.44,3.4,0.92,3.348,STEM Analytical Cohort,STEM
+KE-P0762,12,High,3.8,2.88,3.18,3.6,2.55,3.0,3.5,0.98,3.055,Social and Civic Leaders,Social Sciences
+KE-P0763,12,Medium,3.47,2.36,3.72,3.11,2.53,2.78,3.9,0.87,3.124,Creative and Applied Makers,Arts and Sports Science
+KE-P0764,11,Medium,1.89,1.88,1.58,1.63,1.42,1.27,1.54,0.75,1.601,Intensive Multi-Area Support,Social Sciences
+KE-P0765,10,Medium,2.91,4.0,2.95,3.05,3.11,3.63,3.72,0.78,3.339,STEM Analytical Cohort,STEM
+KE-P0766,8,Medium,4.0,2.75,2.65,4.0,3.21,3.43,3.49,0.86,3.361,Social and Civic Leaders,Social Sciences
+KE-P0767,10,Medium,3.34,2.96,3.78,2.91,3.65,3.32,3.85,0.83,3.401,Creative and Applied Makers,Arts and Sports Science
+KE-P0768,8,Medium,1.39,1.52,1.5,2.38,1.92,1.44,2.04,0.76,1.741,Intensive Multi-Area Support,Social Sciences
+KE-P0769,8,Low,3.58,3.84,2.87,3.32,4.0,3.65,3.16,0.96,3.663,STEM Analytical Cohort,STEM
+KE-P0770,12,Low,3.56,2.85,2.57,3.27,2.72,3.58,3.88,0.91,3.365,Social and Civic Leaders,Social Sciences
+KE-P0771,8,Low,3.82,2.53,3.32,2.35,2.45,3.24,3.31,0.92,3.153,Creative and Applied Makers,Arts and Sports Science
+KE-P0772,12,Low,2.09,1.17,1.94,2.06,1.24,2.01,1.41,0.74,1.788,Intensive Multi-Area Support,Social Sciences
+KE-P0773,7,High,3.43,3.96,2.98,3.31,3.5,3.87,3.05,0.9,3.271,STEM Analytical Cohort,STEM
+KE-P0774,7,High,3.72,2.61,3.15,3.88,2.55,3.4,3.52,0.89,3.098,Social and Civic Leaders,Social Sciences
+KE-P0775,9,High,3.31,2.84,4.0,2.89,3.05,2.93,3.3,0.83,3.029,Creative and Applied Makers,Arts and Sports Science
+KE-P0776,8,Medium,1.89,1.5,1.86,2.21,1.36,1.19,1.52,0.78,1.647,Intensive Multi-Area Support,Social Sciences
+KE-P0777,11,Medium,2.72,4.0,1.95,3.24,3.94,3.64,2.2,0.99,3.099,STEM Analytical Cohort,STEM
+KE-P0778,12,High,3.49,2.65,2.85,3.92,2.89,3.47,3.84,0.92,3.136,Social and Civic Leaders,Social Sciences
+KE-P0779,8,High,3.42,2.37,3.67,3.27,3.05,3.22,3.35,0.95,3.033,Creative and Applied Makers,Arts and Sports Science
+KE-P0780,12,High,1.25,1.82,1.72,2.41,1.04,2.13,1.39,0.74,1.596,Intensive Multi-Area Support,Social Sciences
+KE-P0781,12,High,2.86,3.59,2.68,2.68,3.49,3.65,2.93,0.89,2.969,STEM Analytical Cohort,STEM
+KE-P0782,8,Low,3.39,2.65,3.29,3.55,2.48,3.26,3.49,1.0,3.317,Social and Civic Leaders,Social Sciences
+KE-P0783,9,High,3.25,2.8,4.0,3.28,2.87,2.95,4.0,0.9,3.142,Creative and Applied Makers,Arts and Sports Science
+KE-P0784,7,Medium,1.47,1.31,1.28,2.15,1.0,1.6,1.44,0.87,1.464,Intensive Multi-Area Support,Social Sciences
+KE-P0785,8,Medium,2.25,3.53,2.66,2.84,3.54,3.48,2.82,0.95,3.017,STEM Analytical Cohort,STEM
+KE-P0786,9,High,3.1,2.79,2.72,4.0,3.23,3.1,4.0,0.89,3.113,Social and Civic Leaders,Social Sciences
+KE-P0787,9,Low,3.01,3.22,4.0,3.0,3.01,3.08,3.48,0.83,3.42,Creative and Applied Makers,Arts and Sports Science
+KE-P0788,7,High,1.52,1.69,1.76,2.17,1.62,1.34,1.1,0.75,1.52,Intensive Multi-Area Support,Social Sciences
+KE-P0789,8,Medium,2.64,3.9,2.48,2.72,4.0,3.54,2.99,0.93,3.181,STEM Analytical Cohort,STEM
+KE-P0790,12,High,4.0,2.89,3.08,3.57,3.01,3.9,3.36,0.85,3.231,Social and Civic Leaders,Social Sciences
+KE-P0791,8,Medium,3.35,2.96,3.87,2.68,2.77,3.18,3.38,0.93,3.17,Creative and Applied Makers,Arts and Sports Science
+KE-P0792,12,Low,1.95,1.57,1.79,2.15,1.24,1.31,1.42,0.74,1.715,Intensive Multi-Area Support,Social Sciences
+KE-P0793,11,Low,2.56,4.0,3.35,2.79,3.73,3.44,3.53,1.0,3.51,STEM Analytical Cohort,STEM
+KE-P0794,9,Low,3.27,2.94,2.51,4.0,2.83,2.95,3.53,0.9,3.305,Social and Civic Leaders,Social Sciences
+KE-P0795,12,Medium,3.46,3.01,3.56,3.55,3.28,2.74,3.52,0.99,3.303,Creative and Applied Makers,Arts and Sports Science
+KE-P0796,9,Medium,1.97,1.4,2.04,2.8,1.53,1.41,1.55,0.77,1.814,Intensive Multi-Area Support,Social Sciences
+KE-P0797,8,Low,2.64,3.93,2.32,2.7,3.93,2.97,3.47,0.83,3.294,STEM Analytical Cohort,STEM
+KE-P0798,10,Low,3.28,2.65,2.99,4.0,2.72,3.13,3.77,0.87,3.381,Social and Civic Leaders,Social Sciences
+KE-P0799,9,High,3.34,2.34,3.92,2.96,2.56,3.05,3.55,0.96,2.948,Creative and Applied Makers,Arts and Sports Science
+KE-P0800,11,Low,1.12,1.48,1.57,2.16,1.73,1.75,1.29,0.8,1.665,Intensive Multi-Area Support,Social Sciences
+KE-P0801,7,Medium,2.34,3.28,2.32,2.89,3.9,2.61,3.6,0.94,2.991,STEM Analytical Cohort,STEM
+KE-P0802,11,High,3.33,2.83,3.23,3.98,3.03,2.79,3.48,0.86,3.077,Social and Civic Leaders,Social Sciences
+KE-P0803,8,Medium,3.82,2.89,4.0,2.86,2.58,2.96,3.91,0.88,3.289,Creative and Applied Makers,Arts and Sports Science
+KE-P0804,12,Low,1.64,1.53,1.81,1.7,1.46,1.55,1.5,0.81,1.679,Intensive Multi-Area Support,Social Sciences
+KE-P0805,8,Low,3.33,3.55,2.58,2.65,3.76,3.34,3.27,0.99,3.372,STEM Analytical Cohort,STEM
+KE-P0806,8,Medium,3.04,2.95,2.76,3.94,2.43,3.56,3.87,0.94,3.221,Social and Civic Leaders,Social Sciences
+KE-P0807,12,Medium,3.54,2.48,3.71,3.23,2.57,3.43,3.4,0.93,3.194,Creative and Applied Makers,Arts and Sports Science
+KE-P0808,11,Low,2.23,1.29,1.82,2.22,1.79,1.5,1.34,0.75,1.829,Intensive Multi-Area Support,Social Sciences
+KE-P0809,12,Medium,3.23,3.72,2.72,2.77,3.91,3.55,2.9,0.88,3.257,STEM Analytical Cohort,STEM
+KE-P0810,8,Medium,3.2,2.55,3.14,4.0,2.91,3.37,3.56,0.95,3.247,Social and Civic Leaders,Social Sciences
+KE-P0811,12,High,3.39,3.24,3.87,3.4,3.06,3.22,2.9,0.95,3.132,Creative and Applied Makers,Social Sciences
+KE-P0812,12,Medium,1.56,1.37,1.36,1.9,1.51,1.21,1.06,0.78,1.424,Intensive Multi-Area Support,Social Sciences
+KE-P0813,10,Medium,3.06,3.86,3.05,2.87,3.68,3.22,2.73,1.0,3.21,STEM Analytical Cohort,STEM
+KE-P0814,9,Low,4.0,2.38,2.95,3.77,2.62,3.08,3.71,0.95,3.376,Social and Civic Leaders,Social Sciences
+KE-P0815,9,High,3.42,2.66,3.85,3.28,2.94,3.02,3.49,0.92,3.075,Creative and Applied Makers,Arts and Sports Science
+KE-P0816,7,Medium,1.46,1.75,1.48,1.78,1.68,1.26,1.03,0.76,1.491,Intensive Multi-Area Support,STEM
+KE-P0817,9,Medium,2.29,3.41,2.93,2.84,4.0,3.14,3.17,0.95,3.111,STEM Analytical Cohort,STEM
+KE-P0818,11,Medium,3.45,3.11,3.05,3.32,2.69,3.32,3.42,0.84,3.194,Social and Civic Leaders,Social Sciences
+KE-P0819,8,Low,3.38,3.36,3.78,3.47,2.57,3.06,3.73,0.9,3.502,Creative and Applied Makers,Arts and Sports Science
+KE-P0820,12,High,1.51,1.72,2.37,1.99,1.35,1.54,2.26,0.77,1.729,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0821,9,Low,2.62,3.46,2.15,3.01,3.9,3.38,3.2,0.87,3.258,STEM Analytical Cohort,STEM
+KE-P0822,10,Low,3.84,2.94,2.74,4.0,2.45,3.29,3.85,0.91,3.466,Social and Civic Leaders,Social Sciences
+KE-P0823,9,High,3.24,2.27,4.0,2.95,2.96,3.2,3.31,0.89,2.976,Creative and Applied Makers,Arts and Sports Science
+KE-P0824,7,Low,2.0,1.16,2.44,1.68,1.15,1.64,2.16,0.66,1.835,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0825,12,High,2.76,3.94,2.71,3.01,3.48,3.32,3.16,0.87,3.037,STEM Analytical Cohort,STEM
+KE-P0826,9,Medium,3.79,2.68,2.76,3.9,2.15,3.13,4.0,0.86,3.201,Social and Civic Leaders,Social Sciences
+KE-P0827,9,Medium,3.69,2.72,3.72,2.6,2.84,3.44,3.38,0.9,3.199,Creative and Applied Makers,Arts and Sports Science
+KE-P0828,11,Low,1.9,1.6,1.33,1.93,1.95,1.59,1.0,0.78,1.695,Intensive Multi-Area Support,Social Sciences
+KE-P0829,7,High,2.74,3.25,2.2,3.19,3.48,3.23,3.19,0.9,2.888,STEM Analytical Cohort,STEM
+KE-P0830,12,High,3.83,2.74,2.54,3.65,2.83,3.21,3.58,1.0,3.037,Social and Civic Leaders,Social Sciences
+KE-P0831,11,Medium,3.52,2.96,3.85,3.07,2.67,3.23,3.47,0.91,3.253,Creative and Applied Makers,Arts and Sports Science
+KE-P0832,11,Low,1.65,1.49,2.68,1.7,1.3,1.81,1.32,0.75,1.793,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0833,10,Medium,2.47,3.95,2.85,2.81,3.91,2.94,2.99,0.92,3.131,STEM Analytical Cohort,STEM
+KE-P0834,10,High,3.45,2.28,2.81,4.0,3.08,3.04,3.82,0.94,3.051,Social and Civic Leaders,Social Sciences
+KE-P0835,8,Medium,3.67,2.59,3.36,3.02,2.5,2.78,3.41,0.88,3.047,Creative and Applied Makers,Arts and Sports Science
+KE-P0836,10,Low,1.64,1.71,1.69,2.02,1.5,1.88,1.44,0.76,1.782,Intensive Multi-Area Support,Social Sciences
+KE-P0837,8,Low,2.69,3.75,2.46,2.64,3.93,3.18,3.1,0.98,3.263,STEM Analytical Cohort,STEM
+KE-P0838,9,Low,3.69,3.05,2.72,3.48,2.22,3.59,3.26,0.95,3.301,Social and Civic Leaders,Social Sciences
+KE-P0839,10,Low,3.0,3.1,4.0,2.49,2.47,3.23,3.65,0.94,3.291,Creative and Applied Makers,Arts and Sports Science
+KE-P0840,12,Low,1.43,2.1,1.84,1.53,1.42,1.24,1.98,0.73,1.731,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0841,7,Low,2.95,3.66,2.52,2.33,3.88,3.89,2.93,0.85,3.324,STEM Analytical Cohort,STEM
+KE-P0842,12,High,4.0,2.31,3.27,3.53,2.37,3.27,3.29,0.87,2.991,Social and Civic Leaders,Social Sciences
+KE-P0843,7,Medium,3.41,1.97,4.0,3.01,2.41,2.69,3.8,0.93,3.041,Creative and Applied Makers,Arts and Sports Science
+KE-P0844,12,Low,2.02,1.3,1.89,2.03,1.71,1.94,1.28,0.75,1.825,Intensive Multi-Area Support,Social Sciences
+KE-P0845,7,High,2.62,3.78,2.91,2.4,4.0,3.16,3.11,0.99,2.983,STEM Analytical Cohort,STEM
+KE-P0846,9,Low,3.9,2.9,2.55,3.49,2.98,3.02,3.45,0.96,3.344,Social and Civic Leaders,Social Sciences
+KE-P0847,8,Low,2.99,2.78,3.91,3.0,2.64,2.83,3.18,0.92,3.199,Creative and Applied Makers,Arts and Sports Science
+KE-P0848,8,High,1.4,1.79,1.73,1.58,1.43,1.48,1.8,0.74,1.521,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0849,10,High,2.72,4.0,2.85,3.4,4.0,3.23,3.5,1.0,3.216,STEM Analytical Cohort,STEM
+KE-P0850,10,High,4.0,3.1,3.19,3.71,2.45,3.09,3.1,0.98,3.073,Social and Civic Leaders,Social Sciences
+KE-P0851,11,Medium,3.22,3.09,3.53,3.32,2.65,2.61,3.99,0.96,3.201,Creative and Applied Makers,Arts and Sports Science
+KE-P0852,12,High,1.66,1.51,1.93,1.96,1.26,1.48,2.09,0.89,1.614,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0853,10,Medium,3.27,3.94,2.6,2.66,3.48,3.33,3.85,1.0,3.304,STEM Analytical Cohort,STEM
+KE-P0854,11,Low,4.0,2.51,3.17,3.73,2.05,3.29,3.35,0.87,3.315,Social and Civic Leaders,Social Sciences
+KE-P0855,10,High,3.22,2.55,3.89,2.98,2.24,3.46,3.2,0.85,2.923,Creative and Applied Makers,Arts and Sports Science
+KE-P0856,7,Low,1.5,1.47,2.24,1.98,1.67,1.68,1.57,0.78,1.817,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0857,10,Low,2.22,3.73,3.05,4.0,3.34,3.63,3.03,1.0,3.45,STEM Analytical Cohort,STEM
+KE-P0858,10,Medium,3.39,2.99,2.48,3.7,2.69,3.52,3.28,0.94,3.15,Social and Civic Leaders,Social Sciences
+KE-P0859,7,Low,3.31,2.78,4.0,2.62,3.04,2.83,3.83,0.92,3.361,Creative and Applied Makers,Arts and Sports Science
+KE-P0860,8,High,1.54,1.32,2.05,2.28,1.34,1.26,1.71,0.69,1.561,Intensive Multi-Area Support,Social Sciences
+KE-P0861,10,Low,2.41,3.48,2.58,2.5,3.12,3.16,3.39,0.87,3.096,STEM Analytical Cohort,STEM
+KE-P0862,10,High,3.7,3.38,2.89,3.9,2.42,3.85,3.44,0.9,3.2,Social and Civic Leaders,Social Sciences
+KE-P0863,7,High,3.7,2.65,3.91,2.92,2.72,3.11,3.67,0.87,3.078,Creative and Applied Makers,Arts and Sports Science
+KE-P0864,9,Medium,1.37,1.32,1.38,1.42,1.59,1.88,1.76,0.64,1.531,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0865,11,High,2.73,3.47,2.74,2.77,3.88,3.49,2.63,0.88,2.946,STEM Analytical Cohort,STEM
+KE-P0866,11,High,3.8,2.83,2.48,3.34,2.72,2.78,3.1,0.89,2.857,Social and Civic Leaders,Social Sciences
+KE-P0867,10,High,3.15,2.44,3.69,3.0,2.58,3.02,3.39,0.91,2.887,Creative and Applied Makers,Arts and Sports Science
+KE-P0868,11,High,1.86,1.75,2.19,2.15,1.57,1.47,1.38,0.72,1.679,Intensive Multi-Area Support,Social Sciences
+KE-P0869,9,Medium,2.8,4.0,2.48,2.89,3.5,3.56,3.04,0.89,3.181,STEM Analytical Cohort,STEM
+KE-P0870,12,Low,3.6,2.95,2.87,3.67,2.78,3.08,3.94,0.86,3.434,Social and Civic Leaders,Social Sciences
+KE-P0871,12,Low,3.24,2.28,3.8,2.5,3.02,3.23,3.74,0.9,3.272,Creative and Applied Makers,Arts and Sports Science
+KE-P0872,11,High,1.34,1.26,2.26,2.33,1.54,1.45,1.91,0.73,1.641,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0873,12,High,2.87,4.0,2.45,3.15,3.86,3.49,2.9,0.89,3.083,STEM Analytical Cohort,STEM
+KE-P0874,8,Medium,3.89,2.37,2.94,3.96,3.0,2.78,3.99,0.99,3.276,Social and Civic Leaders,Social Sciences
+KE-P0875,11,Low,3.42,2.39,3.8,2.99,2.88,3.01,3.58,0.9,3.311,Creative and Applied Makers,Arts and Sports Science
+KE-P0876,12,Low,1.68,1.36,1.7,1.73,2.08,2.04,1.67,0.83,1.839,Intensive Multi-Area Support,STEM
+KE-P0877,9,Medium,3.04,3.85,2.25,2.82,3.6,3.16,2.75,0.95,3.067,STEM Analytical Cohort,STEM
+KE-P0878,8,Medium,3.9,2.45,2.68,4.0,2.44,3.25,3.54,0.94,3.18,Social and Civic Leaders,Social Sciences
+KE-P0879,11,Low,3.04,2.73,3.95,3.07,2.82,3.1,4.0,1.0,3.406,Creative and Applied Makers,Arts and Sports Science
+KE-P0880,12,High,1.41,1.0,1.98,1.96,1.82,1.69,1.52,0.82,1.544,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0881,12,High,3.18,3.38,2.46,2.87,3.73,3.43,3.33,0.98,3.037,STEM Analytical Cohort,STEM
+KE-P0882,8,Medium,4.0,2.97,2.64,3.76,2.68,3.35,3.72,1.0,3.303,Social and Civic Leaders,Social Sciences
+KE-P0883,7,Low,3.16,2.82,4.0,2.82,2.84,2.72,3.52,0.86,3.282,Creative and Applied Makers,Arts and Sports Science
+KE-P0884,7,Low,1.91,1.54,1.52,2.15,1.55,1.89,1.16,0.78,1.758,Intensive Multi-Area Support,Social Sciences
+KE-P0885,7,Low,3.03,3.67,2.32,2.89,4.0,3.84,3.07,0.87,3.423,STEM Analytical Cohort,STEM
+KE-P0886,7,High,3.67,2.66,3.03,3.77,2.47,3.53,3.64,0.93,3.09,Social and Civic Leaders,Social Sciences
+KE-P0887,7,Medium,2.78,1.97,3.47,2.86,2.97,2.3,3.98,0.91,2.904,Creative and Applied Makers,Arts and Sports Science
+KE-P0888,10,Medium,2.01,1.23,1.95,1.93,1.75,1.53,1.64,0.82,1.72,Intensive Multi-Area Support,Social Sciences
+KE-P0889,9,Medium,2.6,3.87,2.13,3.11,4.0,3.13,3.17,0.97,3.144,STEM Analytical Cohort,STEM
+KE-P0890,11,Medium,3.81,2.85,2.78,3.67,2.67,3.21,3.25,0.91,3.177,Social and Civic Leaders,Social Sciences
+KE-P0891,10,High,3.77,2.57,3.53,2.95,2.59,2.6,3.54,0.86,2.925,Creative and Applied Makers,Arts and Sports Science
+KE-P0892,10,Medium,1.41,1.55,1.34,1.38,1.7,1.02,1.21,0.67,1.373,Intensive Multi-Area Support,STEM
+KE-P0893,12,Low,2.65,3.93,2.73,3.62,4.0,3.22,2.84,1.0,3.449,STEM Analytical Cohort,STEM
+KE-P0894,7,Low,4.0,2.98,2.92,3.88,2.26,3.25,3.62,0.86,3.437,Social and Civic Leaders,Social Sciences
+KE-P0895,10,Low,3.14,3.15,3.86,3.62,2.28,2.84,3.04,0.84,3.29,Creative and Applied Makers,Arts and Sports Science
+KE-P0896,10,High,1.35,1.59,1.88,1.7,1.0,2.04,1.41,0.7,1.489,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0897,9,Medium,2.88,3.86,2.6,2.94,3.35,3.73,2.9,0.9,3.18,STEM Analytical Cohort,STEM
+KE-P0898,11,Medium,3.99,3.16,3.38,4.0,2.6,2.74,4.0,0.98,3.41,Social and Civic Leaders,Social Sciences
+KE-P0899,10,High,3.1,2.98,3.8,3.45,2.65,3.59,3.74,0.99,3.164,Creative and Applied Makers,Arts and Sports Science
+KE-P0900,10,Medium,1.46,1.62,1.51,2.15,1.77,2.32,1.64,0.8,1.781,Intensive Multi-Area Support,Social Sciences
+KE-P0901,11,Medium,2.66,3.96,2.59,2.93,3.75,3.39,3.22,0.91,3.214,STEM Analytical Cohort,STEM
+KE-P0902,11,Medium,3.69,3.12,2.95,3.9,2.26,3.33,3.76,0.89,3.287,Social and Civic Leaders,Social Sciences
+KE-P0903,9,Medium,3.93,2.01,4.0,3.21,2.96,3.05,3.67,0.94,3.261,Creative and Applied Makers,Arts and Sports Science
+KE-P0904,10,Low,1.38,1.59,1.75,1.57,1.72,1.43,1.05,0.73,1.574,Intensive Multi-Area Support,STEM
+KE-P0905,10,Low,2.56,4.0,2.75,3.31,3.5,3.76,4.0,0.95,3.582,STEM Analytical Cohort,STEM
+KE-P0906,10,Medium,4.0,3.01,2.47,3.98,2.79,3.12,3.33,0.94,3.243,Social and Civic Leaders,Social Sciences
+KE-P0907,7,High,3.01,3.34,3.93,2.63,2.65,2.92,4.0,0.86,3.051,Creative and Applied Makers,Arts and Sports Science
+KE-P0908,9,Medium,1.57,1.34,1.95,1.74,1.16,1.54,1.41,0.73,1.53,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0909,7,Low,2.64,4.0,2.6,2.56,3.56,3.52,2.8,1.0,3.252,STEM Analytical Cohort,STEM
+KE-P0910,8,Medium,4.0,3.23,3.02,3.17,3.16,2.94,3.37,0.92,3.27,Social and Civic Leaders,Social Sciences
+KE-P0911,9,Medium,3.71,3.02,4.0,2.91,2.7,3.1,3.46,0.94,3.271,Creative and Applied Makers,Arts and Sports Science
+KE-P0912,8,High,1.85,1.68,1.04,1.94,1.47,1.65,1.27,0.69,1.479,Intensive Multi-Area Support,Social Sciences
+KE-P0913,8,Medium,2.94,3.69,2.87,2.7,4.0,3.8,3.29,0.92,3.327,STEM Analytical Cohort,STEM
+KE-P0914,11,Low,4.0,2.92,2.97,4.0,3.13,2.82,3.28,0.87,3.468,Social and Civic Leaders,Social Sciences
+KE-P0915,10,High,2.85,2.68,4.0,2.99,2.64,3.34,3.54,0.92,2.991,Creative and Applied Makers,Arts and Sports Science
+KE-P0916,11,Medium,1.95,1.46,2.42,1.77,2.1,1.31,1.66,0.73,1.81,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0917,11,Medium,3.14,3.66,2.79,2.7,3.98,3.3,3.71,0.88,3.326,STEM Analytical Cohort,STEM
+KE-P0918,10,Low,3.4,3.09,2.72,3.8,2.6,2.81,3.58,0.97,3.3,Social and Civic Leaders,Social Sciences
+KE-P0919,7,Medium,3.6,2.77,4.0,2.68,2.7,3.12,3.46,0.89,3.19,Creative and Applied Makers,Arts and Sports Science
+KE-P0920,12,Low,1.24,1.0,2.05,1.97,1.77,1.47,1.29,0.76,1.619,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0921,12,High,3.06,3.73,2.94,2.6,3.65,3.48,3.57,0.94,3.125,STEM Analytical Cohort,STEM
+KE-P0922,8,Medium,4.0,2.4,2.94,3.85,2.89,2.96,4.0,0.91,3.291,Social and Civic Leaders,Social Sciences
+KE-P0923,12,High,2.97,2.7,3.81,3.83,3.11,3.01,3.47,0.95,3.108,Creative and Applied Makers,Arts and Sports Science
+KE-P0924,8,Medium,1.9,1.0,1.99,1.91,1.11,1.86,2.17,0.79,1.706,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0925,8,Medium,3.13,4.0,2.45,2.34,3.9,3.43,2.79,0.93,3.149,STEM Analytical Cohort,STEM
+KE-P0926,12,Low,4.0,2.76,2.66,3.73,2.69,2.62,3.56,0.84,3.303,Social and Civic Leaders,Social Sciences
+KE-P0927,11,Medium,3.5,2.23,4.0,2.88,2.64,3.09,3.24,0.91,3.083,Creative and Applied Makers,Arts and Sports Science
+KE-P0928,12,Medium,1.38,1.33,1.92,1.56,1.12,1.67,1.49,0.77,1.496,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0929,8,Low,2.9,3.82,2.88,2.93,3.1,2.98,3.78,0.93,3.359,STEM Analytical Cohort,STEM
+KE-P0930,9,Medium,4.0,2.7,2.88,3.66,3.44,3.28,3.44,0.83,3.343,Social and Civic Leaders,Social Sciences
+KE-P0931,8,Low,3.89,2.65,4.0,3.26,2.66,3.2,3.32,0.85,3.447,Creative and Applied Makers,Arts and Sports Science
+KE-P0932,8,High,1.95,1.45,1.96,2.02,1.69,1.13,1.32,0.74,1.563,Intensive Multi-Area Support,Social Sciences
+KE-P0933,10,Medium,2.55,3.93,3.06,3.3,3.6,3.59,3.33,0.96,3.337,STEM Analytical Cohort,STEM
+KE-P0934,8,High,3.54,3.35,3.18,4.0,3.06,3.36,3.29,0.9,3.227,Social and Civic Leaders,Social Sciences
+KE-P0935,9,Medium,2.8,2.82,3.85,2.99,3.16,2.86,3.42,0.9,3.129,Creative and Applied Makers,Arts and Sports Science
+KE-P0936,7,Low,1.05,1.42,1.05,1.72,1.76,1.73,1.32,0.76,1.507,Intensive Multi-Area Support,STEM
+KE-P0937,11,Medium,2.48,3.8,3.58,3.45,3.72,3.55,2.91,0.89,3.356,STEM Analytical Cohort,STEM
+KE-P0938,11,Medium,3.91,2.64,3.17,4.0,2.8,3.23,3.1,0.95,3.264,Social and Civic Leaders,Social Sciences
+KE-P0939,11,High,2.96,2.57,4.0,3.31,2.66,2.88,3.29,0.84,2.941,Creative and Applied Makers,Arts and Sports Science
+KE-P0940,9,High,1.41,1.02,2.0,2.02,1.67,1.31,1.14,0.76,1.434,Intensive Multi-Area Support,Social Sciences
+KE-P0941,10,High,2.82,3.76,2.61,3.41,3.83,4.0,3.58,1.0,3.258,STEM Analytical Cohort,STEM
+KE-P0942,9,Medium,3.48,2.98,2.77,3.3,3.15,3.11,3.28,0.89,3.153,Social and Civic Leaders,Social Sciences
+KE-P0943,12,Medium,3.06,2.49,3.83,3.52,2.6,3.5,3.75,0.92,3.25,Creative and Applied Makers,Arts and Sports Science
+KE-P0944,8,Medium,1.82,1.5,2.19,2.07,1.0,1.69,1.74,0.75,1.716,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0945,9,Medium,2.84,3.62,2.29,2.43,3.24,3.7,2.45,0.9,2.939,STEM Analytical Cohort,STEM
+KE-P0946,9,Medium,3.57,2.72,2.34,3.92,2.32,3.54,3.41,0.91,3.117,Social and Civic Leaders,Social Sciences
+KE-P0947,8,High,3.3,2.77,3.91,2.87,2.9,3.14,3.27,0.92,3.007,Creative and Applied Makers,Arts and Sports Science
+KE-P0948,12,Medium,1.96,1.71,2.08,1.95,1.22,1.36,1.6,0.81,1.697,Intensive Multi-Area Support,Social Sciences
+KE-P0949,7,Medium,3.64,4.0,2.35,2.67,4.0,3.44,3.21,0.88,3.33,STEM Analytical Cohort,STEM
+KE-P0950,11,Medium,4.0,2.95,2.67,3.5,2.79,3.21,3.85,0.94,3.281,Social and Civic Leaders,Social Sciences
+KE-P0951,10,Low,3.22,2.54,3.85,2.83,2.76,3.0,3.23,0.93,3.215,Creative and Applied Makers,Arts and Sports Science
+KE-P0952,11,High,1.49,1.25,1.69,1.97,1.52,1.73,1.77,0.83,1.55,Intensive Multi-Area Support,Social Sciences
+KE-P0953,8,High,2.89,3.48,2.62,2.6,4.0,4.0,3.4,0.97,3.12,STEM Analytical Cohort,STEM
+KE-P0954,8,High,3.88,2.91,2.42,3.78,2.44,3.28,3.58,1.0,3.025,Social and Civic Leaders,Social Sciences
+KE-P0955,9,High,3.57,2.79,3.82,3.5,2.79,3.1,3.51,0.88,3.132,Creative and Applied Makers,Arts and Sports Science
+KE-P0956,11,Medium,1.61,1.0,1.34,2.0,1.97,1.7,1.28,0.69,1.557,Intensive Multi-Area Support,Social Sciences
+KE-P0957,9,Medium,3.04,3.63,2.89,3.02,3.84,3.51,3.32,0.92,3.321,STEM Analytical Cohort,STEM
+KE-P0958,11,Low,3.61,2.51,2.18,3.75,3.16,3.42,3.67,0.87,3.345,Social and Civic Leaders,Social Sciences
+KE-P0959,10,Medium,3.6,2.66,4.0,2.71,2.58,2.75,3.06,0.85,3.051,Creative and Applied Makers,Arts and Sports Science
+KE-P0960,7,Medium,1.63,1.29,1.0,2.22,1.0,1.78,1.51,0.87,1.49,Intensive Multi-Area Support,Social Sciences
+KE-P0961,12,High,3.1,3.65,2.49,3.35,3.26,3.56,3.16,0.91,3.063,STEM Analytical Cohort,STEM
+KE-P0962,12,High,3.91,2.86,3.04,3.84,2.83,3.23,3.4,0.91,3.136,Social and Civic Leaders,Social Sciences
+KE-P0963,8,High,3.09,2.47,3.8,2.96,2.81,3.27,3.35,0.91,2.952,Creative and Applied Makers,Arts and Sports Science
+KE-P0964,8,Low,1.64,1.32,1.82,2.2,1.56,1.67,1.29,0.86,1.725,Intensive Multi-Area Support,Social Sciences
+KE-P0965,11,Low,2.61,3.3,2.96,2.87,3.61,3.34,3.76,0.95,3.368,STEM Analytical Cohort,STEM
+KE-P0966,11,Medium,3.96,2.85,2.98,4.0,2.62,2.76,3.86,0.93,3.29,Social and Civic Leaders,Social Sciences
+KE-P0967,8,Medium,3.33,2.84,3.79,3.01,2.76,2.82,3.86,0.83,3.201,Creative and Applied Makers,Arts and Sports Science
+KE-P0968,12,High,2.31,1.76,1.27,1.83,1.45,1.72,1.2,0.76,1.566,Intensive Multi-Area Support,Social Sciences
+KE-P0969,12,Medium,2.76,3.58,2.44,3.18,3.19,3.64,3.44,0.92,3.176,STEM Analytical Cohort,STEM
+KE-P0970,11,Low,3.82,3.15,2.69,3.62,2.55,3.55,3.99,0.84,3.506,Social and Civic Leaders,Social Sciences
+KE-P0971,11,High,3.6,2.95,4.0,3.12,2.79,3.34,3.71,1.0,3.191,Creative and Applied Makers,Arts and Sports Science
+KE-P0972,11,High,1.89,1.55,1.45,1.73,1.07,1.54,1.78,0.76,1.494,Intensive Multi-Area Support,Social Sciences
+KE-P0973,9,High,3.11,3.9,2.58,2.93,3.84,3.54,3.25,0.89,3.142,STEM Analytical Cohort,STEM
+KE-P0974,8,Low,3.67,3.48,3.27,3.36,1.99,3.22,3.87,0.88,3.429,Social and Civic Leaders,Arts and Sports Science
+KE-P0975,7,Low,3.61,2.72,3.85,3.23,2.64,2.91,3.7,0.9,3.399,Creative and Applied Makers,Arts and Sports Science
+KE-P0976,11,Low,2.17,1.71,1.99,1.89,1.76,1.5,1.58,0.71,1.89,Intensive Multi-Area Support,Social Sciences
+KE-P0977,8,Medium,3.11,3.89,3.29,3.62,3.93,3.52,2.92,0.98,3.469,STEM Analytical Cohort,STEM
+KE-P0978,12,Low,3.86,2.96,3.42,3.55,2.42,3.13,3.85,0.94,3.479,Social and Civic Leaders,Social Sciences
+KE-P0979,7,Low,3.03,2.93,3.54,2.75,2.77,2.83,3.77,0.91,3.243,Creative and Applied Makers,Arts and Sports Science
+KE-P0980,7,Medium,2.13,1.43,1.76,2.26,1.47,2.05,1.66,0.64,1.823,Intensive Multi-Area Support,Social Sciences
+KE-P0981,9,Medium,3.15,4.0,2.99,2.33,3.5,3.32,2.95,1.0,3.177,STEM Analytical Cohort,STEM
+KE-P0982,11,Medium,3.8,2.79,3.07,3.97,1.7,3.01,3.18,0.93,3.074,Social and Civic Leaders,Social Sciences
+KE-P0983,8,Medium,3.21,2.7,3.28,2.91,3.13,3.42,3.72,0.83,3.196,Creative and Applied Makers,Arts and Sports Science
+KE-P0984,12,Medium,1.98,1.72,1.76,1.29,1.79,1.42,1.6,0.76,1.651,Intensive Multi-Area Support,STEM
+KE-P0985,10,High,3.26,3.76,2.7,3.37,3.5,3.74,3.14,0.88,3.185,STEM Analytical Cohort,STEM
+KE-P0986,9,Medium,3.8,3.01,3.31,4.0,2.61,2.9,3.5,0.85,3.304,Social and Civic Leaders,Social Sciences
+KE-P0987,11,Medium,3.23,2.6,4.0,2.34,2.58,2.78,3.86,0.84,3.056,Creative and Applied Makers,Arts and Sports Science
+KE-P0988,8,Low,1.67,1.46,2.11,2.08,1.54,1.43,1.0,0.77,1.694,Intensive Multi-Area Support,Social Sciences
+KE-P0989,8,Low,2.96,3.33,2.33,2.98,3.8,3.2,3.03,0.84,3.245,STEM Analytical Cohort,STEM
+KE-P0990,7,Low,4.0,2.41,3.06,3.79,3.09,2.96,3.62,0.83,3.44,Social and Civic Leaders,Social Sciences
+KE-P0991,9,Medium,2.72,2.88,3.36,2.93,3.1,3.22,3.3,0.82,3.073,Creative and Applied Makers,Arts and Sports Science
+KE-P0992,10,High,1.75,1.9,1.6,1.66,1.34,1.77,1.87,0.7,1.614,Intensive Multi-Area Support,Arts and Sports Science
+KE-P0993,10,Medium,2.35,4.0,2.65,2.98,3.49,3.65,3.49,0.94,3.23,STEM Analytical Cohort,STEM
+KE-P0994,8,Low,4.0,2.7,2.82,3.87,2.84,3.27,3.21,0.93,3.406,Social and Civic Leaders,Social Sciences
+KE-P0995,11,High,3.19,2.53,3.91,2.71,2.46,2.22,4.0,0.93,2.853,Creative and Applied Makers,Arts and Sports Science
+KE-P0996,11,Low,1.56,1.3,1.0,1.68,1.71,1.88,1.69,0.77,1.623,Intensive Multi-Area Support,Social Sciences
+KE-P0997,7,Low,3.19,3.7,3.03,2.78,3.44,3.2,2.88,0.96,3.333,STEM Analytical Cohort,STEM
+KE-P0998,12,Low,3.58,2.49,3.11,3.9,2.99,3.35,3.37,0.91,3.419,Social and Civic Leaders,Social Sciences
+KE-P0999,7,Medium,3.34,2.42,3.57,2.8,3.41,2.88,3.87,0.88,3.184,Creative and Applied Makers,Arts and Sports Science
+KE-P1000,7,Low,1.87,1.77,2.09,2.02,1.91,1.71,2.01,0.68,2.007,Intensive Multi-Area Support,Arts and Sports Science

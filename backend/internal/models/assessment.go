@@ -1,6 +1,8 @@
 package models
 
 import (
+	"fmt"
+	"strings"
 	"time"
 
 	"gorm.io/datatypes"
@@ -11,10 +13,10 @@ type CompetencyArea string
 const (
 	CommunicationCollaboration CompetencyArea = "Communication and Collaboration"
 	CriticalThinking           CompetencyArea = "Critical Thinking and Problem Solving"
-	CreativityImagination      CompetencyArea = "Creativity and Imagination"
+	CreativityImagination      CompetencyArea = "Imagination and Creativity"
 	Citizenship                CompetencyArea = "Citizenship"
 	DigitalLiteracy            CompetencyArea = "Digital Literacy"
-	SelfEfficacy               CompetencyArea = "Self-efficacy"
+	SelfEfficacy               CompetencyArea = "Self-Efficacy"
 	LearningToLearn            CompetencyArea = "Learning to Learn"
 )
 
@@ -43,6 +45,70 @@ type AssessmentPayload struct {
 	ActionableIntervention string         `json:"Actionable_Intervention" validate:"required"`
 	PedagogicalTags        []string       `json:"Pedagogical_Tags,omitempty"`
 	ObservationText        string         `json:"Observation_Text,omitempty"`
+}
+
+type ExtractionPayload struct {
+	NationalLearnerID string         `json:"national_learner_id"`
+	StudentName       string         `json:"student_name"`
+	Grade             string         `json:"grade"`
+	SchoolTier        string         `json:"school_tier"`
+	ResourceLevel     string         `json:"resource_level"`
+	LearningArea      string         `json:"learning_area"`
+	Competency        CompetencyArea `json:"kicd_core_competency"`
+	MasteryLevel      MasteryLevel   `json:"cba_mastery_level"`
+	EngagementScore   MasteryLevel   `json:"engagement_score"`
+	IdentifiedGap     string         `json:"identified_gap"`
+	ObservedStrength  string         `json:"observed_strength"`
+}
+
+func (p ExtractionPayload) Validate() error {
+	for _, field := range []struct {
+		name  string
+		value string
+	}{
+		{"national_learner_id", p.NationalLearnerID},
+		{"student_name", p.StudentName},
+		{"grade", p.Grade},
+		{"learning_area", p.LearningArea},
+	} {
+		if strings.TrimSpace(field.value) == "" {
+			return fmt.Errorf("%s is required", field.name)
+		}
+	}
+	if !contains([]string{"Primary", "Junior Secondary", "Senior Secondary"}, p.SchoolTier) {
+		return fmt.Errorf("invalid school_tier: %q", p.SchoolTier)
+	}
+	if !contains([]string{"Low", "Medium", "High"}, p.ResourceLevel) {
+		return fmt.Errorf("invalid resource_level: %q", p.ResourceLevel)
+	}
+	if !containsCompetency(p.Competency) {
+		return fmt.Errorf("invalid kicd_core_competency: %q", p.Competency)
+	}
+	if p.MasteryLevel < MasteryBeginning || p.MasteryLevel > MasteryExceeding {
+		return fmt.Errorf("cba_mastery_level must be from 1 to 4")
+	}
+	if p.EngagementScore < MasteryBeginning || p.EngagementScore > MasteryExceeding {
+		return fmt.Errorf("engagement_score must be from 1 to 4")
+	}
+	return nil
+}
+
+func contains(values []string, target string) bool {
+	for _, value := range values {
+		if value == target {
+			return true
+		}
+	}
+	return false
+}
+
+func containsCompetency(target CompetencyArea) bool {
+	for _, competency := range CoreCompetencies {
+		if competency == target {
+			return true
+		}
+	}
+	return false
 }
 
 type Learner struct {

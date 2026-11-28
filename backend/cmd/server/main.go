@@ -21,7 +21,7 @@ func main() {
 		log.Fatalf("migrate database: %v", err)
 	}
 
-	predictor, err := services.NewONNXPredictor(cfg.ONNXModelPath)
+	predictor, err := services.NewONNXPredictor(cfg.ONNXModelPath, cfg.ONNXRuntimeLibraryPath)
 	if err != nil {
 		log.Fatalf("load ONNX model: %v", err)
 	}

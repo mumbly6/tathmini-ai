@@ -1,230 +1,322 @@
-import os
+"""Train synthetic development models and export numeric-input ONNX artifacts.
+
+Scores from generated fixtures are smoke-test metrics, not estimates of field
+performance. Use educator-labelled, governed data before operational deployment.
+"""
+
+import json
+from pathlib import Path
 
 import joblib
+import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
-from sklearn.compose import ColumnTransformer
-from sklearn.metrics import accuracy_score, silhouette_score
+from sklearn.metrics import (
+    accuracy_score,
+    brier_score_loss,
+    f1_score,
+    roc_auc_score,
+    silhouette_score,
+)
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import LabelEncoder, OneHotEncoder, StandardScaler
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from skl2onnx import convert_sklearn, update_registered_converter
+from skl2onnx.common.data_types import FloatTensorType
+from skl2onnx.common.shape_calculator import calculate_linear_classifier_output_shapes
+from onnxmltools.convert.xgboost.operator_converters.XGBoost import convert_xgboost
 from xgboost import XGBClassifier
 
+ROOT = Path(__file__).resolve().parents[1]
+OBSERVATIONS_PATH = ROOT / "tathmini_ml_training_3000.csv"
+PROFILES_PATH = ROOT / "tathmini_learner_profiles_1000.csv"
+MODELS_DIR = ROOT / "models"
+SEED = 42
 
-DATASET_PATH = "tathmini_ml_training_3000.csv"
-MODELS_DIR = "models"
+update_registered_converter(
+    XGBClassifier,
+    "TathminiXGBoostClassifier",
+    calculate_linear_classifier_output_shapes,
+    convert_xgboost,
+    options={"nocl": [True, False], "zipmap": [True, False, "columns"]},
+)
+
+
+def encoded_matrix(
+    frame: pd.DataFrame,
+    categorical: list[str],
+    numeric: list[str],
+) -> tuple[np.ndarray, OneHotEncoder, list[str]]:
+    encoder = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
+    encoded = encoder.fit_transform(frame[categorical])
+    values = np.hstack(
+        [encoded, frame[numeric].astype(np.float32).to_numpy()]
+    ).astype(np.float32)
+    feature_names = list(encoder.get_feature_names_out(categorical)) + numeric
+    return values, encoder, feature_names
+
+
+def train_xgb(
+    name: str,
+    frame: pd.DataFrame,
+    target_column: str,
+    categorical: list[str],
+    numeric: list[str],
+    output_classes: list[str] | None = None,
+) -> dict:
+    matrix, encoder, feature_names = encoded_matrix(frame, categorical, numeric)
+    target_values = frame[target_column].to_numpy()
+    labels = sorted(np.unique(target_values).tolist())
+    class_to_index = {label: index for index, label in enumerate(labels)}
+    target = np.array([class_to_index[value] for value in target_values], dtype=np.int64)
+    train_indices, test_indices = train_test_split(
+        np.arange(len(frame)),
+        test_size=0.2,
+        random_state=SEED,
+        stratify=target,
+    )
+    classifier = XGBClassifier(
+        n_estimators=180,
+        max_depth=4,
+        learning_rate=0.06,
+        subsample=0.85,
+        colsample_bytree=0.9,
+        objective="binary:logistic" if len(labels) == 2 else "multi:softprob",
+        eval_metric="logloss" if len(labels) == 2 else "mlogloss",
+        random_state=SEED,
+        n_jobs=2,
+    )
+    classifier.fit(matrix[train_indices], target[train_indices])
+    probabilities = classifier.predict_proba(matrix[test_indices])
+    predictions = probabilities.argmax(axis=1)
+    truth = target[test_indices]
+    metrics = {
+        "accuracy": float(accuracy_score(truth, predictions)),
+        "macro_f1": float(f1_score(truth, predictions, average="macro")),
+    }
+    if len(labels) == 2:
+        metrics["roc_auc"] = float(roc_auc_score(truth, probabilities[:, 1]))
+        metrics["brier_score"] = float(brier_score_loss(truth, probabilities[:, 1]))
+    else:
+        metrics["roc_auc_ovr"] = float(
+            roc_auc_score(truth, probabilities, multi_class="ovr", labels=np.arange(len(labels)))
+        )
+
+    model_path = MODELS_DIR / f"{name}.onnx"
+    initial_type = [("float_input", FloatTensorType([None, matrix.shape[1]]))]
+    graph = convert_sklearn(
+        classifier,
+        name,
+        initial_types=initial_type,
+        target_opset={"": 15, "ai.onnx.ml": 3},
+        options={id(classifier): {"zipmap": False}},
+    )
+    model_path.write_bytes(graph.SerializeToString())
+    joblib.dump(
+        {
+            "model": classifier,
+            "encoder": encoder,
+            "categorical_features": categorical,
+            "numeric_features": numeric,
+            "features": feature_names,
+            "classes": [str(label) for label in labels],
+            "test_x": matrix[test_indices],
+            "test_y": truth,
+            "test_rows": frame.iloc[test_indices].reset_index(drop=True),
+            "metrics": metrics,
+        },
+        MODELS_DIR / f"{name}.joblib",
+    )
+    print(
+        f"{name}: accuracy={metrics['accuracy']:.3f}, "
+        f"macro-F1={metrics['macro_f1']:.3f}, "
+        f"rows={len(train_indices)}/{len(test_indices)}"
+    )
+    return {
+        "onnx_path": str(model_path.relative_to(ROOT)),
+        "input_name": "float_input",
+        "input_dim": int(matrix.shape[1]),
+        "feature_names": feature_names,
+        "categorical_features": {
+            column: [str(value) for value in values]
+            for column, values in zip(categorical, encoder.categories_)
+        },
+        "numeric_features": numeric,
+        "classes": output_classes or [str(label) for label in labels],
+        "metrics": metrics,
+    }
+
+
+def train_cluster_model(profiles: pd.DataFrame) -> dict:
+    features = [
+        "score_communication",
+        "score_critical_thinking",
+        "score_creativity",
+        "score_citizenship",
+        "score_digital_literacy",
+        "score_learning_to_learn",
+        "score_self_efficacy",
+        "attendance_rate",
+    ]
+    matrix = profiles[features].astype(np.float32).to_numpy()
+    pipeline = Pipeline([
+        ("scaler", StandardScaler()),
+        ("kmeans", KMeans(n_clusters=4, random_state=SEED, n_init=20)),
+    ])
+    clusters = pipeline.fit_predict(matrix)
+    scaled = pipeline.named_steps["scaler"].transform(matrix)
+    silhouette = float(silhouette_score(scaled, clusters))
+    mapping = {}
+    for cluster, group in profiles.assign(cluster=clusters).groupby("cluster"):
+        mapping[str(int(cluster))] = str(group["true_archetype"].mode().iloc[0])
+
+    graph = convert_sklearn(
+        pipeline,
+        "tathmini_kmeans_archetypes",
+        initial_types=[("float_input", FloatTensorType([None, len(features)]))],
+        target_opset={"": 15, "ai.onnx.ml": 3},
+    )
+    (MODELS_DIR / "kmeans_archetypes.onnx").write_bytes(graph.SerializeToString())
+    joblib.dump(
+        {
+            "pipeline": pipeline,
+            "features": features,
+            "cluster_names": mapping,
+            "test_x": matrix,
+            "test_clusters": clusters,
+            "silhouette": silhouette,
+        },
+        MODELS_DIR / "kmeans_archetypes.joblib",
+    )
+    print(f"kmeans_archetypes: silhouette={silhouette:.3f}; cluster map={mapping}")
+    return {
+        "onnx_path": "models/kmeans_archetypes.onnx",
+        "input_name": "float_input",
+        "input_dim": len(features),
+        "feature_names": features,
+        "cluster_names": mapping,
+        "metrics": {"silhouette": silhouette},
+    }
 
 
 def main() -> None:
-    os.makedirs(MODELS_DIR, exist_ok=True)
-    df = pd.read_csv(DATASET_PATH)
-    print(f"Loaded {len(df)} rows from {DATASET_PATH}\n")
-
-    cluster_features = [
-        "resource_normalized_score",
-        "cba_mastery_level",
-        "engagement_score",
-        "attendance_rate",
-        "mastery_delta",
-    ]
-
-    cluster_pipeline = Pipeline([
-        ("scaler", StandardScaler()),
-        ("kmeans", KMeans(n_clusters=4, random_state=42, n_init=10)),
-    ])
-
-    df["cluster_id"] = cluster_pipeline.fit_predict(df[cluster_features])
-    scaled_cluster_features = cluster_pipeline.named_steps["scaler"].transform(
-        df[cluster_features]
-    )
-    sil_score = silhouette_score(scaled_cluster_features, df["cluster_id"])
-
-    cluster_order = (
-        df.groupby("cluster_id")["resource_normalized_score"]
-        .mean()
-        .sort_values()
-        .index.tolist()
-    )
-    tier_labels = {
-        cluster_order[0]: "Tier 1 (Bottom 25% - Intensive Support)",
-        cluster_order[1]: "Tier 2 (25th-50th Percentile - Developing)",
-        cluster_order[2]: "Tier 3 (50th-75th Percentile - Proficient)",
-        cluster_order[3]: "Tier 4 (Top 25% - Advanced Cohort)",
+    MODELS_DIR.mkdir(exist_ok=True)
+    observations = pd.read_csv(OBSERVATIONS_PATH)
+    profiles = pd.read_csv(PROFILES_PATH)
+    manifest = {
+        "artifact_notice": (
+            "Synthetic development data only. Do not use for student decisions."
+        ),
+        "models": {},
     }
-    df["percentile_cluster"] = df["cluster_id"].map(tier_labels)
 
-    print(f"[1] K-Means Clustering Silhouette Score: {sil_score:.3f}")
-    print(
-        df.groupby("percentile_cluster")[
-            ["resource_normalized_score", "cba_mastery_level"]
-        ].mean()
+    cohorts = {}
+    grade_groups = {
+        int(grade): group["resource_normalized_score"].to_numpy()
+        for grade, group in observations.groupby("grade_num")
+    }
+    for (grade, subject), group in observations.groupby(["grade_num", "learning_area"]):
+        cohort_size = len(group)
+        if cohort_size >= 30:
+            sample = group["resource_normalized_score"].to_numpy()
+            source = "grade_and_subject"
+        else:
+            sample = grade_groups[int(grade)]
+            source = "grade_fallback"
+        cohorts[f"G{grade}::{subject}"] = {
+            "percentiles": np.percentile(sample, np.arange(101)).round(4).tolist(),
+            "source": source,
+            "cohort_sample_size": cohort_size,
+            "reference_sample_size": len(sample),
+        }
+    (MODELS_DIR / "cohort_percentile_lookup.json").write_text(
+        json.dumps(cohorts, indent=2), encoding="utf-8"
     )
-    print()
+    print(f"cohort percentiles: {len(cohorts)} grade/subject groups")
 
-    joblib.dump(
-        {
-            "pipeline": cluster_pipeline,
-            "tier_labels": tier_labels,
-            "features": cluster_features,
-        },
-        f"{MODELS_DIR}/kmeans_competency_clusters.joblib",
-    )
+    manifest["models"]["kmeans_archetypes"] = train_cluster_model(profiles)
 
-    risk_cat_cols = [
+    risk_categorical = [
         "school_tier",
         "resource_level",
         "learning_area",
         "kicd_core_competency",
     ]
-    risk_num_cols = [
+    risk_numeric = [
         "grade_num",
         "prev_year_2_mastery",
         "prev_year_1_mastery",
+        "mastery_delta",
         "engagement_score",
         "attendance_rate",
         "observation_count",
     ]
-
-    risk_preprocessor = ColumnTransformer([
-        ("cat", OneHotEncoder(handle_unknown="ignore"), risk_cat_cols),
-        ("num", "passthrough", risk_num_cols),
-    ])
-    X_risk = df[risk_cat_cols + risk_num_cols]
-    y_risk = df["at_risk_flag"]
-    X_tr, X_te, y_tr, y_te = train_test_split(
-        X_risk,
-        y_risk,
-        test_size=0.2,
-        random_state=42,
-        stratify=y_risk,
+    manifest["models"]["xgb_early_warning"] = train_xgb(
+        "xgb_early_warning",
+        observations,
+        "at_risk_flag",
+        risk_categorical,
+        risk_numeric,
+        ["On-Track (0)", "At-Risk (1)"],
     )
 
-    risk_model = Pipeline([
-        ("prep", risk_preprocessor),
-        (
-            "xgb",
-            XGBClassifier(
-                n_estimators=150,
-                max_depth=4,
-                learning_rate=0.08,
-                random_state=42,
-            ),
-        ),
-    ])
-    risk_model.fit(X_tr, y_tr)
-    risk_preds = risk_model.predict(X_te)
-    print(
-        "[2] XGBoost Early-Warning At-Risk Accuracy: "
-        f"{accuracy_score(y_te, risk_preds)*100:.2f}%"
-    )
-    joblib.dump(risk_model, f"{MODELS_DIR}/xgb_early_warning.joblib")
-
-    sec_df = df[df["grade_num"] >= 7].copy()
-    path_cat_cols = [
-        "school_tier",
-        "resource_level",
-        "learning_area",
-        "kicd_core_competency",
-    ]
-    path_num_cols = [
+    profile_cat = ["resource_level"]
+    profile_numeric = [
+        "score_communication",
+        "score_critical_thinking",
+        "score_creativity",
+        "score_citizenship",
+        "score_digital_literacy",
+        "score_learning_to_learn",
+        "score_self_efficacy",
+        "attendance_rate",
         "grade_num",
-        "cba_mastery_level",
-        "engagement_score",
-        "resource_normalized_score",
-        "mastery_delta",
+        "resource_normalized_index",
     ]
-
-    path_le = LabelEncoder()
-    y_path = path_le.fit_transform(sec_df["senior_pathway_fit"])
-    X_path = sec_df[path_cat_cols + path_num_cols]
-    X_tr_p, X_te_p, y_tr_p, y_te_p = train_test_split(
-        X_path,
-        y_path,
-        test_size=0.2,
-        random_state=42,
-        stratify=y_path,
+    manifest["models"]["xgb_pathway_fit"] = train_xgb(
+        "xgb_pathway_fit",
+        profiles,
+        "senior_pathway_fit",
+        profile_cat,
+        profile_numeric,
     )
 
-    path_preprocessor = ColumnTransformer([
-        ("cat", OneHotEncoder(handle_unknown="ignore"), path_cat_cols),
-        ("num", "passthrough", path_num_cols),
-    ])
-    path_model = Pipeline([
-        ("prep", path_preprocessor),
-        (
-            "xgb",
-            XGBClassifier(
-                n_estimators=150,
-                max_depth=4,
-                learning_rate=0.08,
-                random_state=42,
-            ),
-        ),
-    ])
-    path_model.fit(X_tr_p, y_tr_p)
-    path_preds = path_model.predict(X_te_p)
-    print(
-        "[3] XGBoost Senior Pathway Fit Accuracy: "
-        f"{accuracy_score(y_te_p, path_preds)*100:.2f}%"
-    )
-    joblib.dump(
-        {"model": path_model, "label_encoder": path_le},
-        f"{MODELS_DIR}/xgb_pathway_fit.joblib",
-    )
-
-    risk_df = df[df["at_risk_flag"] == 1].copy()
-    int_cat_cols = [
+    intervention_categorical = [
         "school_tier",
         "resource_level",
         "learning_area",
         "kicd_core_competency",
     ]
-    int_num_cols = [
+    intervention_numeric = [
         "grade_num",
         "cba_mastery_level",
         "engagement_score",
         "attendance_rate",
     ]
-
-    int_le = LabelEncoder()
-    y_int = int_le.fit_transform(risk_df["recommended_intervention"])
-    X_int = risk_df[int_cat_cols + int_num_cols]
-    X_tr_i, X_te_i, y_tr_i, y_te_i = train_test_split(
-        X_int,
-        y_int,
-        test_size=0.2,
-        random_state=42,
-        stratify=y_int,
+    manifest["models"]["xgb_intervention"] = train_xgb(
+        "xgb_intervention",
+        observations,
+        "recommended_intervention",
+        intervention_categorical,
+        intervention_numeric,
+        INTERVENTION_CLASSES,
     )
 
-    int_preprocessor = ColumnTransformer([
-        ("cat", OneHotEncoder(handle_unknown="ignore"), int_cat_cols),
-        ("num", "passthrough", int_num_cols),
-    ])
-    int_model = Pipeline([
-        ("prep", int_preprocessor),
-        (
-            "xgb",
-            XGBClassifier(
-                n_estimators=150,
-                max_depth=4,
-                learning_rate=0.08,
-                random_state=42,
-            ),
-        ),
-    ])
-    int_model.fit(X_tr_i, y_tr_i)
-    int_preds = int_model.predict(X_te_i)
-    print(
-        "[4] XGBoost Intervention Accuracy: "
-        f"{accuracy_score(y_te_i, int_preds)*100:.2f}%"
+    (MODELS_DIR / "feature_manifest.json").write_text(
+        json.dumps(manifest, indent=2), encoding="utf-8"
     )
-    joblib.dump(
-        {"model": int_model, "label_encoder": int_le},
-        f"{MODELS_DIR}/xgb_intervention.joblib",
-    )
+    print("Wrote ONNX, parity-test bundles, cohort percentiles, and feature manifest.")
 
-    print("\nAll 4 trained models saved cleanly inside ./models/")
+
+INTERVENTION_CLASSES = [
+    "1-on-1 Remediation",
+    "Enrichment & Peer Leadership",
+    "Local Visual Aids",
+    "Parental SMS Follow-up",
+    "Peer Pairing",
+    "Practical Group Task",
+    "Structured Revision Log",
+]
 
 
 if __name__ == "__main__":
