@@ -11,3 +11,4 @@ frontend/out/
 /models/
 __pycache__/
 *.py[cod]
+/tests/extraction/benchmark_results.csv

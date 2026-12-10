@@ -49,7 +49,18 @@ COMPETENCIES = [
         "pathway": "Social Sciences",
         "gap": "hesitated to share findings and listen to teammates",
         "strength": "organized group roles and explained ideas clearly to peers",
-        "sw_behavior": "alieleza mawazo kwa wenzake na kushirikiana nao",
+        "evidence": [
+            "did not take a group role and could not explain a finding after support",
+            "shared one idea only after prompting and often missed teammates' points",
+            "listened to teammates, took a fair role, and explained the group finding",
+            "coordinated the group discussion, resolved a disagreement, and coached peers",
+        ],
+        "evidence_sw": [
+            "hakuchukua jukumu la kikundi wala kueleza matokeo hata baada ya kusaidiwa",
+            "alitoa wazo moja baada ya kuombwa na hakufuata mawazo ya wenzake",
+            "alisikiliza wenzake, akatekeleza jukumu lake, na kueleza matokeo ya kikundi",
+            "aliongoza majadiliano, akatatua kutokubaliana, na kuwasaidia wenzake",
+        ],
     },
     {
         "en": "Critical Thinking and Problem Solving",
@@ -58,7 +69,18 @@ COMPETENCIES = [
         "pathway": "STEM",
         "gap": "struggled to solve multi-step equations and check the reasoning",
         "strength": "tested alternative solutions and explained each logical step",
-        "sw_behavior": "alitumia hatua za mantiki kutatua hesabu",
+        "evidence": [
+            "could not identify the information needed to begin solving the problem",
+            "tried one calculation with prompts but could not explain why it worked",
+            "compared the evidence, solved the problem, and checked the result independently",
+            "tested an alternative solution, justified it with evidence, and extended the problem",
+        ],
+        "evidence_sw": [
+            "hakuweza kutambua taarifa za kuanzia kutatua tatizo",
+            "alijaribu hesabu moja kwa maelekezo lakini hakuweza kueleza sababu yake",
+            "alilinganisha ushahidi, akatatua tatizo, na kukagua jibu bila msaada",
+            "alijaribu njia nyingine, akaitetea kwa ushahidi, na kuongeza changamoto",
+        ],
     },
     {
         "en": "Imagination and Creativity",
@@ -67,7 +89,18 @@ COMPETENCIES = [
         "pathway": "Arts and Sports Science",
         "gap": "found it difficult to develop an original design from the materials",
         "strength": "designed an original model from locally available materials",
-        "sw_behavior": "alitengeneza mfano wa kipekee kwa kutumia vifaa vilivyopatikana",
+        "evidence": [
+            "could not suggest an idea or adapt the example even with guidance",
+            "changed one part of the example after prompts but did not develop the design",
+            "created an original design and completed the task independently",
+            "developed an original design beyond the task and showed peers how to adapt it",
+        ],
+        "evidence_sw": [
+            "hakuweza kutoa wazo au kubadilisha mfano hata baada ya kusaidiwa",
+            "alibadilisha sehemu moja ya mfano baada ya maelekezo lakini hakukamilisha ubunifu",
+            "alibuni wazo jipya na kukamilisha kazi bila msaada",
+            "alibuni zaidi ya mahitaji ya kazi na kuwaonyesha wenzake jinsi ya kuboresha",
+        ],
     },
     {
         "en": "Citizenship",
@@ -76,7 +109,18 @@ COMPETENCIES = [
         "pathway": "Social Sciences",
         "gap": "struggled to connect community rules with civic responsibility",
         "strength": "proposed fair community rules and helped with the school cleanup",
-        "sw_behavior": "alipendekeza kanuni za haki na kusaidia usafi wa shule",
+        "evidence": [
+            "could not identify a fair way to share the class materials after guidance",
+            "named one community responsibility after prompting but could not apply it",
+            "explained a fair community rule and followed it during the activity",
+            "organized a fair group decision and helped peers consider community impact",
+        ],
+        "evidence_sw": [
+            "hakuweza kutaja njia ya haki ya kugawana vifaa hata baada ya kusaidiwa",
+            "alitaja wajibu mmoja wa jamii baada ya kuombwa lakini hakuweza kuutumia",
+            "alieleza kanuni ya haki ya jamii na kuifuata wakati wa shughuli",
+            "aliongoza uamuzi wa haki na kuwasaidia wenzake kufikiria athari kwa jamii",
+        ],
     },
     {
         "en": "Digital Literacy",
@@ -85,7 +129,18 @@ COMPETENCIES = [
         "pathway": "STEM",
         "gap": "needed support saving files and using spreadsheet formulas",
         "strength": "used spreadsheet tools accurately and organized digital files",
-        "sw_behavior": "alitumia programu ya kompyuta na kuhifadhi faili vizuri",
+        "evidence": [
+            "could not open the learning tool or save the task even with step-by-step help",
+            "entered some information with prompts but could not save or retrieve the file",
+            "used the digital tool to complete the task and saved the file independently",
+            "used the tool's advanced feature and showed peers how to save their work safely",
+        ],
+        "evidence_sw": [
+            "hakuweza kufungua kifaa cha kujifunzia au kuhifadhi kazi hata kwa maelekezo",
+            "aliingiza taarifa kwa maelekezo lakini hakuweza kuhifadhi au kupata faili",
+            "alitumia kifaa kukamilisha kazi na kuhifadhi faili bila msaada",
+            "alitumia kipengele cha ziada na kuwaonyesha wenzake jinsi ya kuhifadhi kazi salama",
+        ],
     },
     {
         "en": "Learning to Learn",
@@ -94,7 +149,18 @@ COMPETENCIES = [
         "pathway": "STEM",
         "gap": "did not review feedback or plan independent revision",
         "strength": "reviewed correction notes and kept a structured revision log",
-        "sw_behavior": "alikagua maoni ya mwalimu na kupanga muda wa kujisomea",
+        "evidence": [
+            "did not use the correction notes to begin revising even after teacher guidance",
+            "reviewed one correction with prompts but did not plan how to practise it",
+            "used feedback to correct the work and planned independent practice",
+            "tracked progress across tasks, adjusted a study plan, and shared the strategy",
+        ],
+        "evidence_sw": [
+            "hakutumia maelezo ya marekebisho kuanza kujifunza hata baada ya kusaidiwa",
+            "alikagua marekebisho moja kwa maelekezo lakini hakupanga mazoezi",
+            "alitumia maoni kurekebisha kazi na kupanga mazoezi binafsi",
+            "alifuatilia maendeleo, akabadilisha mpango wa kujifunza, na kushiriki mbinu",
+        ],
     },
     {
         "en": "Self-Efficacy",
@@ -103,7 +169,18 @@ COMPETENCIES = [
         "pathway": "Arts and Sports Science",
         "gap": "lost confidence after an early mistake and stopped attempting the task",
         "strength": "persisted after setbacks and presented confidently despite nerves",
-        "sw_behavior": "aliendelea kujaribu baada ya kushindwa na akazungumza kwa kujiamini",
+        "evidence": [
+            "stopped attempting after the first mistake despite step-by-step encouragement",
+            "resumed the task after reassurance but needed frequent encouragement to continue",
+            "continued after a mistake and completed the task independently",
+            "persisted through several setbacks, completed an extension, and encouraged peers",
+        ],
+        "evidence_sw": [
+            "aliacha kujaribu baada ya kosa la kwanza licha ya kutiwa moyo hatua kwa hatua",
+            "alianza tena baada ya kutiwa moyo lakini alihitaji kuhamasishwa mara nyingi",
+            "aliendelea baada ya kosa na kukamilisha kazi bila msaada",
+            "aliendelea baada ya changamoto kadhaa, akakamilisha kazi ya ziada, na kuwatia moyo wenzake",
+        ],
     },
 ]
 RESOURCES = {
@@ -137,16 +214,6 @@ def intervention_for(resource: str, mastery: int, competency: str) -> str:
     if competency == "Learning to Learn":
         return "Structured Revision Log"
     return "Peer Pairing"
-
-
-def mastery_note(level: int) -> str:
-    cues = {
-        1: "could not begin the core task and could not continue even after step-by-step guidance",
-        2: "made partial progress but needed frequent teacher prompts and left one part unfinished",
-        3: "completed the lesson objectives independently and checked the work",
-        4: "completed extension challenges independently and then mentored classmates",
-    }
-    return cues[level]
 
 
 llm_rows = []
@@ -185,19 +252,25 @@ for index in range(1, TOTAL_OBSERVATIONS + 1):
         )
     intervention = intervention_for(resource, mastery, competency["en"])
     gap = competency["gap"] if at_risk else "None"
-    strength = competency["strength"]
+    strength = competency["strength"] if mastery >= 3 else "Developing the assessed competency with support"
 
-    # This fixture is purpose-built synthetic prose. No competency label or
-    # mastery number is given in Task A, avoiding direct answer leakage.
+    # Each note describes one competency and one mastery-consistent performance.
+    # Do not append contradictory strengths to a learner who did not demonstrate them.
+    evidence_index = mastery - 1
+    swahili = index % 3 == 0
+    evidence = competency["evidence_sw"][evidence_index] if swahili else competency["evidence"][evidence_index]
     note = (
         f"In {grade} {subject} at a {resource.lower()}-resource {school_tier} school "
-        f"({RESOURCES[resource]}), {student_name} ({learner_id}) "
-        f"{mastery_note(mastery)}. "
-        f"The learner {competency['gap'] if at_risk else competency['strength']}. "
-        f"During group work, they {competency['strength']}."
+        f"({RESOURCES[resource]}), {student_name} ({learner_id}) was observed during "
+        f"the assessed activity: {evidence}."
     )
-    if index % 3 == 0:
-        note += f" Kwa Kiswahili: {competency['sw_behavior']}."
+    mastery_cue = {
+        1: "The learner could not complete the core objective even after step-by-step support.",
+        2: "The learner made partial progress and needed frequent prompts to continue.",
+        3: "The learner completed the standard objective independently.",
+        4: "The learner completed an extension task and supported peers.",
+    }[mastery]
+    note += f" {mastery_cue}"
     record = {
         "national_learner_id": learner_id,
         "student_name": student_name,

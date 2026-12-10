@@ -17,6 +17,18 @@ class BenchmarkSamplingTests(unittest.TestCase):
         self.assertEqual(len(counts), 28)
         self.assertEqual(set(counts), {SAMPLES_PER_COMPETENCY_MASTERY})
 
+    def test_each_stratum_covers_resource_and_language_groups(self):
+        sample = build_sample(pd.read_csv(DATASET_PATH))
+        for _, group in sample.groupby(["competency", "mastery"]):
+            self.assertEqual(
+                group["resource_level"].value_counts().to_dict(),
+                {"Low": 2, "Medium": 2, "High": 1},
+            )
+            self.assertEqual(
+                group["has_swahili"].value_counts().to_dict(),
+                {0: 3, 1: 2},
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

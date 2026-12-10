@@ -4,6 +4,7 @@ Passing this audit is a software smoke test only, not evidence of field accuracy
 """
 
 import json
+import csv
 import sys
 import time
 import urllib.error
@@ -25,6 +26,7 @@ from contracts.tathmini_contract import (  # noqa: E402
 OLLAMA_URL = "http://localhost:11434/api/chat"
 DATASET_PATH = ROOT / "tathmini_llm_dataset_3000.csv"
 SAMPLES_PER_COMPETENCY_MASTERY = 5
+RESULTS_PATH = ROOT / "tests" / "extraction" / "benchmark_results.csv"
 
 SYSTEM_PROMPT = """
 You extract a learner assessment from one teacher observation. Return only the
@@ -56,7 +58,9 @@ Choose exactly one primary competency based on the demonstrated behavior:
 - Self-Efficacy: confidence, persistence, resilience after setbacks.
 Self-efficacy is confidence/resilience; learning to learn is study/reflection
 behavior. Do not confuse these. Ignore unrelated behaviors when choosing the
-primary competency.
+primary competency. Each observation is written to focus on one assessed
+competency. Do not select a different competency because of the subject name,
+resource level, or general behavior that is not described as the assessed task.
 
 Engagement is separate from mastery: 1=withdrawn, 2=participates with prompting,
 3=active participation, 4=initiative/leadership. Output integer scores 1-4.
@@ -74,13 +78,29 @@ def build_sample(frame: pd.DataFrame) -> pd.DataFrame:
     )
     groups = []
     for (competency, mastery), group in examples.groupby(["competency", "mastery"]):
-        if len(group) < SAMPLES_PER_COMPETENCY_MASTERY:
-            raise ValueError(
-                f"Insufficient examples for {competency}, mastery {mastery}: {len(group)}"
-            )
-        groups.append(
-            group.sample(n=SAMPLES_PER_COMPETENCY_MASTERY, random_state=42)
-        )
+        # Keep the 140-example run balanced across resource and language
+        # subgroups as well as competency x mastery.
+        pair_quotas = [
+            ("Low", 0), ("Low", 1),
+            ("Medium", 0), ("Medium", 1),
+            ("High", 0),
+        ]
+        if len(pair_quotas) != SAMPLES_PER_COMPETENCY_MASTERY:
+            raise RuntimeError("benchmark subgroup quotas do not match sample size")
+        selected = []
+        for resource, has_swahili in pair_quotas:
+            candidates = group[
+                (group["resource_level"] == resource)
+                & (group["has_swahili"] == has_swahili)
+            ]
+            if candidates.empty:
+                raise ValueError(
+                    "Missing benchmark stratum: "
+                    f"{competency}, mastery={mastery}, "
+                    f"resource={resource}, has_swahili={has_swahili}"
+                )
+            selected.append(candidates.sample(n=1, random_state=42 + len(selected)))
+        groups.extend(selected)
     return pd.concat(groups).sample(frac=1, random_state=42).reset_index(drop=True)
 
 
@@ -101,6 +121,7 @@ def main() -> int:
     subgroups: list[dict] = []
     latencies_ms: list[float] = []
     failures: list[str] = []
+    result_rows: list[dict] = []
 
     print(
         f"Auditing {total} synthetic rows across competency x mastery strata "
@@ -108,6 +129,21 @@ def main() -> int:
     )
     for index, row in sample.iterrows():
         truth = row["truth"]
+        result = {
+            "national_learner_id": truth["national_learner_id"],
+            "resource_level": row["resource_level"],
+            "has_swahili": int(row["has_swahili"]),
+            "expected_competency": truth["kicd_core_competency"],
+            "predicted_competency": "",
+            "competency_correct": "",
+            "expected_mastery": int(truth["cba_mastery_level"]),
+            "predicted_mastery": "",
+            "mastery_correct": "",
+            "json_valid": False,
+            "schema_valid": False,
+            "latency_ms": "",
+            "error": "",
+        }
         request_data = {
             "model": "llama3.2:1b",
             "messages": [
@@ -127,15 +163,29 @@ def main() -> int:
             request_started = time.perf_counter()
             with urllib.request.urlopen(request, timeout=120) as response:
                 body = json.loads(response.read().decode("utf-8"))
-            latencies_ms.append((time.perf_counter() - request_started) * 1000)
+            latency = (time.perf_counter() - request_started) * 1000
+            result["latency_ms"] = round(latency, 2)
+            latencies_ms.append(latency)
             raw_output = body["message"]["content"]
             prediction = json.loads(raw_output)
+            result["json_valid"] = True
             syntax_valid += 1
             valid, prediction, reason = validate_and_sanitize_extraction(prediction)
             if not valid:
                 failures.append(f"{truth['national_learner_id']} schema error: {reason}")
+                result["error"] = reason
                 continue
             schema_valid += 1
+            result["schema_valid"] = True
+            result["predicted_competency"] = prediction["kicd_core_competency"]
+            result["competency_correct"] = (
+                prediction["kicd_core_competency"] == truth["kicd_core_competency"]
+            )
+            result["predicted_mastery"] = int(prediction["cba_mastery_level"])
+            result["mastery_correct"] = (
+                int(prediction["cba_mastery_level"])
+                == int(truth["cba_mastery_level"])
+            )
             comp_truth.append(truth["kicd_core_competency"])
             comp_pred.append(prediction["kicd_core_competency"])
             mastery_truth.append(int(truth["cba_mastery_level"]))
@@ -154,6 +204,11 @@ def main() -> int:
             })
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
             failures.append(f"sample {index} request/response error: {exc}")
+            result["error"] = str(exc)
+        finally:
+            result_rows.append(result)
+            if (index + 1) % 10 == 0:
+                print(f"Processed {index + 1}/{total} observations")
 
     comp_accuracy = float(np.mean(np.array(comp_truth) == np.array(comp_pred))) if comp_truth else 0.0
     comp_macro_f1 = (
@@ -192,8 +247,27 @@ def main() -> int:
     english_comp = subgroup_accuracy(audit["swahili"] == 0, "comp_correct") if len(audit) else 0.0
     swahili_mastery = subgroup_accuracy(audit["swahili"] == 1, "mastery_correct") if len(audit) else 0.0
     english_mastery = subgroup_accuracy(audit["swahili"] == 0, "mastery_correct") if len(audit) else 0.0
-    resource_gap = max(abs(low_comp - high_comp), abs(low_mastery - high_mastery))
-    language_gap = max(abs(swahili_comp - english_comp), abs(swahili_mastery - english_mastery))
+    resource_counts = (
+        audit["resource"].value_counts().to_dict() if len(audit) else {}
+    )
+    language_counts = (
+        audit["swahili"].value_counts().to_dict() if len(audit) else {}
+    )
+    resource_groups_present = all(
+        resource_counts.get(resource, 0) > 0
+        for resource in ("Low", "Medium", "High")
+    )
+    language_groups_present = (
+        language_counts.get(0, 0) > 0 and language_counts.get(1, 0) > 0
+    )
+    resource_gap = (
+        max(abs(low_comp - high_comp), abs(low_mastery - high_mastery))
+        if resource_groups_present else float("inf")
+    )
+    language_gap = (
+        max(abs(swahili_comp - english_comp), abs(swahili_mastery - english_mastery))
+        if language_groups_present else float("inf")
+    )
     latency_p99 = float(np.percentile(latencies_ms, 99)) if latencies_ms else float("inf")
 
     confusion = pd.crosstab(
@@ -215,6 +289,13 @@ def main() -> int:
         ("mastery MAE", mastery_mae <= 0.12),
         ("resource competency gap", resource_gap <= 5.0),
         ("resource/language subgroup sample size", len(audit) == total),
+        (
+            "minimum subgroup support",
+            resource_groups_present
+            and language_groups_present
+            and min(resource_counts.values()) >= 20
+            and min(language_counts.values()) >= 20,
+        ),
         ("Swahili/English subgroup gap", language_gap <= 5.0),
         ("request p99 latency <= 60s", latency_p99 <= 60000),
     ]
@@ -238,11 +319,25 @@ def main() -> int:
         f"Swahili={swahili_mastery:.1f}% max resource gap={resource_gap:.1f}%"
     )
     print(
+        "Subgroup audited rows: "
+        f"Low={resource_counts.get('Low', 0)}, "
+        f"Medium={resource_counts.get('Medium', 0)}, "
+        f"High={resource_counts.get('High', 0)}, "
+        f"English={language_counts.get(0, 0)}, "
+        f"Swahili={language_counts.get(1, 0)}"
+    )
+    print(
         f"Language gap: competency={abs(swahili_comp-english_comp):.1f}% "
         f"mastery={abs(swahili_mastery-english_mastery):.1f}% "
         f"maximum={language_gap:.1f}% (threshold 5.0%)"
     )
     print(f"Request latency p99: {latency_p99:.0f} ms")
+    RESULTS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with RESULTS_PATH.open("w", newline="", encoding="utf-8") as output:
+        writer = csv.DictWriter(output, fieldnames=list(result_rows[0]))
+        writer.writeheader()
+        writer.writerows(result_rows)
+    print(f"Per-row predictions and errors: {RESULTS_PATH}")
     for name, passed in gates:
         print(f"[{'PASS' if passed else 'FAIL'}] {name}")
     if failures:
